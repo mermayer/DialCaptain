@@ -3,7 +3,7 @@
 # DialCaptain
 
 
-### Dein Drehring für Roon, BluOS, WiiM und Infrarot
+### Dein Drehring für Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos
 
 <img src="docs/assets/tap-dial.webp" alt="Philips Hue Tap Dial" width="300">
 
@@ -28,8 +28,12 @@ die Einstellungen der anderen bleiben erhalten.
 - **WiiM:** Player und WiiM-Home-Presets wählen; die eigene WiiM-Lautstärke kann
   ausdrücklich für den Ring aktiviert werden.
 - **Infrarot:** Zehn Befehle der Originalfernbedienung lernen und Drehring sowie kurze/lange Tasten zuordnen. Benötigt optionale IR-Module direkt am ESP.
+- **RME Bridge:** Den aktiven RME-DAC-Ausgang direkt über WLAN regeln, mit dB-Schritten, optionalem Höchstpegel und Tasten für Mute, AutoDark oder DAC-Power. [RME-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#rme).
+- **Sonos:** Einen S1- oder S2-Raum suchen und direkt steuern. Lautstärke, Play/Pause und drei Sonos-Favoriten oder gespeicherte Playlists aus Listen. Optional die bestehende Gruppe regeln. [Sonos-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#sonos).
 
-**IR im Entwicklungsstand 0.3.0-dev.2:** Zehn Lernplätze, Drehring und kurze/lange Tasten mit optionalen IR-Modulen direkt am ESP. [Anschlüsse und IR-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#infrared). Die Softwareprüfungen sind abgeschlossen; der Test mit echten IR-Modulen steht noch aus. Das aktuelle lokale USB-Paket führt eine Neuinstallation aus. Aktuelle Sicherungen verwenden Format 2.
+**Sonos im Entwicklungsstand 0.5.0-dev.4:** Sonos ist im Gerätetest: Suche, Listen und Lautstärke wurden an S1 und S2 geprüft. Favoriten- und Wiedergabetests an S2 waren erfolgreich; für den abschließenden S1-Favoritentest fehlt noch ein funktionierender, aktueller Eintrag. Gruppenlautstärke wurde noch nicht mit mehreren Lautsprechern getestet. Alte Favoriten können sichtbar sein, obwohl ihre Streams nicht mehr funktionieren. Ein öffentlicher Firmware-Release oder Online-Installer ist weiterhin nicht freigegeben.
+
+**Optionales IR:** Zehn Lernplätze, Drehring und kurze/lange Tasten mit optionalen IR-Modulen direkt am ESP. [Anschlüsse und IR-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#infrared). Die Softwareprüfungen sind abgeschlossen; der Test mit echten IR-Modulen steht noch aus. Das aktuelle lokale USB-Paket führt eine Neuinstallation aus. Aktuelle Sicherungen verwenden Format 2.
 
 **Lange Batterielaufzeit:** Philips Hue nennt für den Tap Dial mit einer CR2032
 **mindestens zwei Jahre**. Das ist eine [Herstellerangabe](https://www.philips-hue.com/de-de/p/hue-tap-dial-switch/8719514440999);
@@ -41,13 +45,14 @@ stabiles **5-V-USB-Netzteil genügt**. Ein leistungsstarkes Schnellladegerät is
 nicht erforderlich. Konkrete Verbrauchswerte wurden noch nicht gemessen.
 
 Eine Hue Bridge, RoonPilot oder ein zusätzlicher Computer-Dienst sind nicht
-nötig. Roon benötigt einen Roon Server; BluOS und WiiM werden direkt gesteuert.
+nötig. Roon benötigt einen Roon Server; BluOS, WiiM und Sonos werden direkt
+gesteuert. Für das RME-Profil werden RME Bridge und DAC benötigt.
 DialCaptain überträgt Steuerbefehle und spielt selbst keine Musik ab.
 
 ## Einrichtung
 
 Die vollständige Anleitung erklärt die USB-Installation, WLAN-Einrichtung,
-Roon-Serverwahl, Erstkopplung des Tap Dial, die vier Betriebsarten sowie
+Roon-Serverwahl, Erstkopplung des Tap Dial, die sechs Betriebsarten sowie
 Dateisicherung und Wiederherstellung. Die Webkonfiguration wird bei Bedarf
 aktiviert: standardmäßig Taste 4 acht Sekunden halten und loslassen,
 alternativ BOOT am laufenden ESP drei Sekunden halten. Bernsteinfarbenes
@@ -64,7 +69,7 @@ Presets – und welcher Zugriff nötig ist, hängt von der jeweiligen API ab.
 
 Für jedes weitere System muss eine passende Anbindung umgesetzt und am Gerät
 getestet werden. Dafür fehlen derzeit vor allem geeignete Testgeräte.
-**Aktuell verfügbar sind Roon, BluOS, WiiM und Infrarot.** Die Erweiterbarkeit bedeutet
+**Der Entwicklungsstand umfasst sechs Profile: Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos.** Die Erweiterbarkeit bedeutet
 keine bereits vorhandene Unterstützung beliebiger Netzwerkgeräte.
 
 ## Stand der Projektseiten

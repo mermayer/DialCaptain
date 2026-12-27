@@ -1,4 +1,70 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="robots" content="noindex,nofollow"><title>DialCaptain — USB installation</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/foundation.css"><link rel="stylesheet" href="../assets/project.css?v=dc-0302"><script>if(new URLSearchParams(location.search).get("lang")==="de")location.replace("../de/firmware/");</script></head>
-<body><header class="site-header"><div class="header-inner"><a class="brand" href="../"><img src="../assets/favicon.svg" width="30" height="30" alt=""><span>Dial<em>Captain</em></span></a><div></div><div class="header-actions"><a class="language-link" href="../de/firmware/" lang="de">Deutsch</a><a class="header-link" href="https://github.com/mermayer/DialCaptain">GitHub home</a></div></div></header>
-<main class="page-width"><section class="guide-intro"><h1>USB installation</h1><p>Setup will use the USB Web Installer. No public DialCaptain installer has been released yet.</p><div class="notice"><strong>Not published yet</strong><p>This project page explains installation and setup. It does not offer firmware files as separate downloads. The local development installer remains independent.</p></div><p>The documentation describes development build <strong>0.5.0-dev.4</strong> with six profiles, including Sonos in device testing. This does not release a public installation package. A local USB installer identifies its own package version and contents, which may differ from the app under test. <a class="inline-link" href="../guide/#sonos">Sonos setup and test status</a>.</p><div class="actions"><a class="button secondary video-guide-link" href="../video/dialcaptain-installation-en.html"><span aria-hidden="true">▶</span>Watch the installation video</a><a class="button primary" href="../guide/#usb">Complete USB setup guide</a><a class="button secondary" href="../">Project overview</a><a class="button secondary" href="https://github.com/mermayer/DialCaptain">GitHub home</a></div><p class="media-caption">Free for private, noncommercial use. <a class="inline-link" href="../license/">License terms and third-party rights</a></p></section></main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07090a">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XYxB0JL21XxsLGOBAP2Fqlg/yNCl8u6oOb2yBgJ17uE='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; connect-src 'none'; form-action 'none'">
+<meta name="description" content="Preview the DialCaptain USB installer for the ESP32-C6 Zero with 8 MB. Installation and device access are locked.">
+<title>DialCaptain — USB installer · Preview</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/foundation.css">
+<link rel="stylesheet" href="../assets/project.css?v=dc-0601">
+<script>if(new URLSearchParams(location.search).get("lang")==="de")location.replace("../de/firmware/");</script>
+</head>
+<body class="project-page usb-page"><a class="skip-link" href="#main">Skip to content</a><svg class="icon-sprite" aria-hidden="true"><symbol id="i-usb" viewBox="0 0 24 24"><path d="M12 3v15M9 6l3-3 3 3M12 11l-5 4H4M12 14l5 4h3"/><circle cx="4" cy="15" r="1"/><rect x="19" y="17" width="2" height="2"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v16M12 5C8 2 4 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-1-1-5-2-9 1Z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19v2h16v-2"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 21v-4c-4 1-4-2-6-2M15 21v-4c0-1-.5-2-1-2 4-.5 6-2 6-6 0-1-.5-3-1-3 .5-1 .5-3 0-3-2 0-3 1-4 1-2-.5-4-.5-6 0-1 0-2-1-4-1-.5 0-.5 2 0 3-.5 0-1 2-1 3 0 4 2 5.5 6 6-.5 0-1 1-1 2"/></symbol></svg>
+<header class="site-header">
+<div class="header-inner"><a class="brand" href="../" aria-label="DialCaptain"><img src="../assets/favicon.svg" alt="" width="30" height="30"><span>Dial<em>Captain</em></span></a>
+<nav aria-label="Main navigation"><a href="../">Project overview</a><a href="../guide/#usb">USB guide</a><a href="../guide/#backup">Backup</a><a href="../license/">Licence</a></nav>
+<div class="header-actions"><a class="language-link" href="../de/firmware/" lang="de">Deutsch</a><a class="header-link" href="https://github.com/mermayer/DialCaptain" aria-label="GitHub home"><svg aria-hidden="true"><use href="#i-github"></use></svg><span>GitHub home</span></a>
+<details class="mobile-menu">
+<summary>Menu</summary>
+<div class="mobile-links"><a href="../">Project overview</a><a href="../guide/#usb">USB guide</a><a href="../guide/#backup">Backup</a><a href="../license/">Licence</a>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main id="main" class="page-width usb-main">
+<header class="usb-head">
+<p class="usb-eyebrow">DialCaptain <span>·</span> ESP32-C6 Zero <span>·</span> 8 MB</p>
+<h1>USB installer</h1>
+<p>Compare the two installation options. This preview cannot access your device or backup files.</p>
+</header>
+<div class="usb-layout">
+<section class="usb-box" id="preview" aria-labelledby="usb-title">
+<div class="usb-title-row"><h2 id="usb-title">Firmware over USB</h2><span class="usb-badge"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>Locked</span></div>
+<p id="usb-state">No firmware has been released yet. You can leave your device unplugged for this preview.</p>
+<fieldset class="usb-choices">
+<legend>Installation type</legend>
+<input id="update" type="radio" name="route" value="update" checked aria-controls="update-info">
+<label for="update"><strong>Update firmware only</strong><span>For a compatible DialCaptain you already use.</span></label>
+<input id="clean" type="radio" name="route" value="clean" aria-controls="clean-info">
+<label for="clean"><strong>Clean installation</strong><span>For a new device or a fresh start. Erases all data on the ESP.</span></label>
+<div class="usb-details" aria-live="polite">
+<div id="update-info"><strong>Keep your settings</strong><p>Wi-Fi, Tap Dial pairing, profiles and learned IR commands are retained. If the update is incompatible, the check stops without erasing anything.</p></div>
+<div id="clean-info"><strong>Full erase after confirmation</strong><p>Export a backup first. You can check a file for the same ESP before installation and confirm the restore after the restart. Without a file, set up Wi-Fi and pairing again.</p></div>
+</div>
+</fieldset>
+<button class="button usb-locked" type="button" disabled aria-describedby="usb-state"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>Check device · locked</button>
+</section>
+<aside class="usb-prep">
+<h2>Before installing</h2>
+<ol>
+<li><strong>Check your board</strong><p>Use a Waveshare ESP32-C6 Zero with 8 MB of flash and a USB-C data cable. A charging-only cable will not work.</p></li>
+<li><strong>Back up first</strong><p>If your device is set up, pause playback and export your settings. Keep the file private.</p><a class="inline-link" href="../guide/#backup">How to back up →</a></li>
+<li><strong>Prepare your browser</strong><p>Once released, use Chrome or Edge on a computer. Close any other apps using the same USB port.</p></li>
+</ol>
+</aside>
+</div>
+<section class="usb-next">
+<h2>After the restart</h2>
+<p>After an update, carry on listening with your existing settings. After a clean installation, the USB assistant helps you restore a backup or set up 2.4 GHz Wi-Fi, choose a Roon Server if needed and pair your Tap Dial.</p>
+<div class="actions"><a class="button primary" href="../guide/#usb"><svg aria-hidden="true"><use href="#i-book"></use></svg>Read the USB guide</a><a class="button secondary video-guide-link" href="../video/dialcaptain-installation-en.html"><span aria-hidden="true">▶</span>Earlier walkthrough</a></div>
+</section>
+<footer class="usb-footer"><span>Documentation · 0.6.0-dev.1</span><a href="../">Project page</a><a href="../license/">Licence</a><a href="https://github.com/mermayer/DialCaptain">GitHub home</a></footer>
+</main>
+</body>
+</html>

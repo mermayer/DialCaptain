@@ -7,17 +7,17 @@ That license does not reduce independent third-party rights.
 
 The project-page layout and chapter navigation follow the owner's RoonPilot
 design, Senior Coder. Product images, the Roon screenshot and STL designs were
-supplied by the owner. Screenshots show the DialCaptain device UI; the enclosure
+supplied by the owner. Device screenshots use fictional data. The enclosure
 previews are rendered from the supplied STL designs. Rights in these works
 remain with their respective owners.
 
-Philips Hue, Roon, BluOS and WiiM are names/trademarks of their respective owners.
+Philips Hue, Roon, BluOS, WiiM, RME and Sonos are names or trademarks of their respective owners.
 DialCaptain is an independent hobby project. This documentation repository
 does not distribute device firmware, firmware source or development tools.
 
-The firmware and the separately supplied local USB installer use independently
-licensed components, including ESP-IDF, ESP Zigbee SDK, cJSON and ESP Web Tools.
-They retain their respective licenses. This documentation-only repository does
-not ship those SDKs or installer packages. The component copyright notices and
-applicable complete license texts must accompany their corresponding authorized
-distribution; the DialCaptain license does not replace them.
+The firmware and USB installer use independently licensed components, including
+ESP-IDF, ESP Zigbee SDK, cJSON and [esptool-js](https://github.com/espressif/esptool-js).
+The public USB preview contains no firmware or installation software.
+The component copyright notices and applicable licence texts must accompany
+their corresponding authorised distributions. The DialCaptain licence does
+not replace those terms.

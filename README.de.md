@@ -9,17 +9,17 @@
 
 **Deutsch** · [English](README.md)
 
-**[Projektseite](https://mermayer.github.io/DialCaptain/de/)** · **[Vollständige Anleitung](https://mermayer.github.io/DialCaptain/de/guide/)** · **[Gehäuse & STL-Dateien](https://mermayer.github.io/DialCaptain/de/#enclosure)**
+**[Projektseite](https://mermayer.github.io/DialCaptain/de/)** · **[Vollständige Anleitung](https://mermayer.github.io/DialCaptain/de/guide/)** · **[Gehäuse & STL-Dateien](https://mermayer.github.io/DialCaptain/de/#enclosure)** · **[USB-Installer · Vorschau](https://mermayer.github.io/DialCaptain/de/firmware/)**
 
 
 <a href="https://mermayer.github.io/DialCaptain/video/dialcaptain-installation-de.html"><img src="docs/assets/video-guide-de.svg" alt="Installationsvideo ansehen – Deutsch" width="330"></a>
 
 </div>
 
+**Entwicklungsstand 0.6.0-dev.1** · Der USB-Installer ist als Vorschau verfügbar. Die Installation bleibt gesperrt. Es gibt noch keine öffentliche Firmware.
+
 DialCaptain verbindet einen **Philips Hue Tap Dial RDM002** mit einem
-**ESP32-C6 Zero mit 8 MB**. Der Ring regelt die Lautstärke; vier Tasten lassen
-sich für kurze und lange Aktionen belegen. Es ist eine Betriebsart aktiv;
-die Einstellungen der anderen bleiben erhalten.
+**ESP32-C6 Zero mit 8 MB**. Mit dem Ring regelst du die Lautstärke. Die vier Tasten lassen sich für kurze und lange Tastendrücke belegen. Du kannst sechs Einzelprofile einrichten und zusätzlich Wiedergabe und Lautstärke auf zwei Geräte verteilen.
 
 - **Roon:** Zone, Wiedergabe und Lautstärke sowie drei Favoriten aus Playlists
   oder Meine Live-Radiosender. Konfiguration im Zahnrad der Roon-Erweiterung.
@@ -31,9 +31,15 @@ die Einstellungen der anderen bleiben erhalten.
 - **RME Bridge:** Den aktiven RME-DAC-Ausgang direkt über WLAN regeln, mit dB-Schritten, optionalem Höchstpegel und Tasten für Mute, AutoDark oder DAC-Power. [RME-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#rme).
 - **Sonos:** Einen S1- oder S2-Raum suchen und direkt steuern. Lautstärke, Play/Pause und drei Sonos-Favoriten oder gespeicherte Playlists aus Listen. Optional die bestehende Gruppe regeln. [Sonos-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#sonos).
 
-**Sonos im Entwicklungsstand 0.5.0-dev.4:** Sonos ist im Gerätetest: Suche, Listen und Lautstärke wurden an S1 und S2 geprüft. Favoriten- und Wiedergabetests an S2 waren erfolgreich; für den abschließenden S1-Favoritentest fehlt noch ein funktionierender, aktueller Eintrag. Gruppenlautstärke wurde noch nicht mit mehreren Lautsprechern getestet. Alte Favoriten können sichtbar sein, obwohl ihre Streams nicht mehr funktionieren. Ein öffentlicher Firmware-Release oder Online-Installer ist weiterhin nicht freigegeben.
+## Neu in 0.6
 
-**Optionales IR:** Zehn Lernplätze, Drehring und kurze/lange Tasten mit optionalen IR-Modulen direkt am ESP. [Anschlüsse und IR-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#infrared). Die Softwareprüfungen sind abgeschlossen; der Test mit echten IR-Modulen steht noch aus. Das aktuelle lokale USB-Paket führt eine Neuinstallation aus. Aktuelle Sicherungen verwenden Format 2.
+- **[Wiedergabe und Lautstärke trennen](https://mermayer.github.io/DialCaptain/de/guide/#split)** – Steuere zum Beispiel die Wiedergabe in Sonos und die Lautstärke über die RME Bridge. Fünf Kombinationen sind möglich.
+- **[Schnellwahl am Tap Dial](https://mermayer.github.io/DialCaptain/de/guide/#quick)** – Zwei oder drei Profile hinterlegen. Die gewählte Taste drei Sekunden halten, loslassen, drehen und mit derselben Taste kurz bestätigen.
+- **[Eingabetest und Diagnose](https://mermayer.github.io/DialCaptain/de/guide/#activity)** – Zwei Minuten lang Belegungen prüfen, ohne dass der Tap Dial Audiobefehle sendet. Die letzten 48 Eingaben lassen sich separat als Diagnose speichern.
+- **[Lautstärke begrenzen](https://mermayer.github.io/DialCaptain/de/guide/#limits)** – Optionale Obergrenzen für BluOS, WiiM und Sonos ergänzen die Einstellung für die RME Bridge.
+- **[Sonos](https://mermayer.github.io/DialCaptain/de/guide/#sonos)** – Playlists an die Warteschlange anfügen, auf Wunsch sofort starten und eine wiedergefundene Geräteadresse übernehmen.
+
+Die [IR-Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#infrared) zeigt Anschlüsse und Lernschritte. Die Erprobung mit echten IR-Modulen und die vollständige Prüfung der neuen Funktionen an den Geräten stehen noch aus.
 
 **Lange Batterielaufzeit:** Philips Hue nennt für den Tap Dial mit einer CR2032
 **mindestens zwei Jahre**. Das ist eine [Herstellerangabe](https://www.philips-hue.com/de-de/p/hue-tap-dial-switch/8719514440999);
@@ -51,13 +57,9 @@ DialCaptain überträgt Steuerbefehle und spielt selbst keine Musik ab.
 
 ## Einrichtung
 
-Die vollständige Anleitung erklärt die USB-Installation, WLAN-Einrichtung,
-Roon-Serverwahl, Erstkopplung des Tap Dial, die sechs Betriebsarten sowie
-Dateisicherung und Wiederherstellung. Die Webkonfiguration wird bei Bedarf
-aktiviert: standardmäßig Taste 4 acht Sekunden halten und loslassen,
-alternativ BOOT am laufenden ESP drei Sekunden halten. Bernsteinfarbenes
-Blinken zeigt den aktiven Webserver; nach zehn Minuten ohne Bedienung
-schließt er. Die Audiosteuerung läuft weiter.
+Der [USB-Installer](https://mermayer.github.io/DialCaptain/de/firmware/) zeigt die beiden Wege für die spätere Freigabe. Ein kompatibles Update erhält WLAN, Kopplung, Profile und IR-Befehle. Eine bestätigte Neuinstallation löscht den gesamten ESP. [Vorher eine Sicherung für denselben ESP exportieren](https://mermayer.github.io/DialCaptain/de/guide/#backup) und privat aufbewahren. Die Vorschau greift weder auf USB-Geräte noch auf Dateien zu.
+
+Die [Anleitung](https://mermayer.github.io/DialCaptain/de/guide/#usb) führt durch Installation, WLAN, Roon-Serverwahl und Erstkopplung. Bei eingerichtetem Gerät öffnest du die Webkonfiguration standardmäßig mit Taste 4 am Tap Dial (acht Sekunden halten und loslassen) oder BOOT am laufenden ESP (drei Sekunden). Die LED am ESP blinkt bernsteinfarben. Nach zehn Minuten ohne Bedienung schließt die Seite. Die Audiosteuerung läuft weiter.
 
 ## Weitere Geräte und zukünftige Erweiterungen
 
@@ -69,18 +71,11 @@ Presets – und welcher Zugriff nötig ist, hängt von der jeweiligen API ab.
 
 Für jedes weitere System muss eine passende Anbindung umgesetzt und am Gerät
 getestet werden. Dafür fehlen derzeit vor allem geeignete Testgeräte.
-**Der Entwicklungsstand umfasst sechs Profile: Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos.** Die Erweiterbarkeit bedeutet
-keine bereits vorhandene Unterstützung beliebiger Netzwerkgeräte.
+Derzeit stehen die oben aufgeführten Geräte und Kombinationen zur Auswahl.
 
-## Stand der Projektseiten
+## Projektseiten
 
-Die [deutschen](https://mermayer.github.io/DialCaptain/de/) und
-[englischen](https://mermayer.github.io/DialCaptain/) Projektseiten sind öffentlich
-erreichbar. Dieses Repository ist öffentlich und enthält nur Benutzeranleitungen und Medien. Es gibt noch keinen
-öffentlichen DialCaptain-Firmware-Release oder freigegebenen Online-Installer.
-Dieses Repository enthält ausschließlich Projektseiten, Benutzeranleitungen,
-Bilder und Gehäuse-STL-Dateien. Keine Firmwarequellen, Firmwaredownloads,
-Tests, Entwicklungswerkzeuge oder Programminterna.
+Dieses Repository enthält die [deutschen](https://mermayer.github.io/DialCaptain/de/) und [englischen](https://mermayer.github.io/DialCaptain/) Anleitungen, Projektseiten, Medien und STL-Dateien für das Gehäuse.
 
 ## Gehäuse
 

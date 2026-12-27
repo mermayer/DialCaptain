@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#07090a"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Philips Hue Tap Dial und ESP32-C6: Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos. USB-Einrichtung, Konfiguration und druckbares Gehäuse."><title>DialCaptain — Dein Drehring für Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/foundation.css"><link rel="stylesheet" href="../assets/project.css?v=dc-0302"><script src="../assets/navigation.js" defer></script><script src="../assets/project.js" defer></script></head>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#07090a"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Philips Hue Tap Dial mit ESP32-C6 für Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos. Profilschnellwahl, getrennte Steuerung und USB-Vorschau."><title>DialCaptain — Dein Drehring für Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/foundation.css"><link rel="stylesheet" href="../assets/project.css?v=dc-0601"><script src="../assets/navigation.js" defer></script><script src="../assets/project.js" defer></script></head>
 <body class="project-page"><a class="skip-link" href="#main">Zum Inhalt</a><svg class="icon-sprite" aria-hidden="true"><symbol id="i-usb" viewBox="0 0 24 24"><path d="M12 3v15M9 6l3-3 3 3M12 11l-5 4H4M12 14l5 4h3"/><circle cx="4" cy="15" r="1"/><rect x="19" y="17" width="2" height="2"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v16M12 5C8 2 4 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-1-1-5-2-9 1Z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19v2h16v-2"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 21v-4c-4 1-4-2-6-2M15 21v-4c0-1-.5-2-1-2 4-.5 6-2 6-6 0-1-.5-3-1-3 .5-1 .5-3 0-3-2 0-3 1-4 1-2-.5-4-.5-6 0-1 0-2-1-4-1-.5 0-.5 2 0 3-.5 0-1 2-1 3 0 4 2 5.5 6 6-.5 0-1 1-1 2"/></symbol></svg>
 <header class="site-header">
 <div class="header-inner"><a class="brand" href="#overview" aria-label="DialCaptain"><img src="../assets/favicon.svg" alt="" width="30" height="30"><span>Dial<em>Captain</em></span></a>
@@ -21,9 +21,9 @@
 <p>Ein Philips Hue Tap Dial. Ein kleiner ESP32-C6. Und deine Lieblingsmusik in Roon, auf BluOS, WiiM oder Sonos, am RME-DAC oder per optionalem Infrarot – direkt per Drehring und vier frei belegbaren Tasten.</p>
 <ul class="power-highlights" aria-label="Batterie und Stromversorgung"><li><strong>Mindestens 2 Jahre*</strong><span>Batterielaufzeit laut Philips Hue</span></li><li><strong>Kleines 5-V-USB-Netzteil</strong><span>Stromversorgung für den ESP</span></li></ul>
 <p class="power-footnote">* <a href="https://www.philips-hue.com/de-de/p/hue-tap-dial-switch/8719514440999">Herstellerangabe zum Tap Dial</a>. Die tatsächliche Laufzeit hängt von der Nutzung ab; für DialCaptain liegt noch keine Langzeitmessung vor.</p>
-<div class="hero-actions"><a class="button secondary video-guide-link" href="../video/dialcaptain-installation-de.html"><span aria-hidden="true">▶</span>Installationsvideo ansehen</a><a class="button primary" href="../firmware/?lang=de" ><svg aria-hidden="true"><use href="#i-usb"></use></svg>USB-Installation</a><a class="button secondary" href="guide/" ><svg aria-hidden="true"><use href="#i-book"></use></svg>Anleitung lesen</a><a class="button secondary" href="#hardware" ><svg aria-hidden="true"><use href="#i-arrow"></use></svg>Benötigte Hardware</a><a class="button secondary" href="#enclosure" ><svg aria-hidden="true"><use href="#i-download"></use></svg>Gehäuse & STL</a>
+<div class="hero-actions"><a class="button secondary video-guide-link" href="../video/dialcaptain-installation-de.html"><span aria-hidden="true">▶</span>Installationsvideo ansehen</a><a class="button primary" href="firmware/" ><svg aria-hidden="true"><use href="#i-usb"></use></svg>USB-Installer · Vorschau</a><a class="button secondary" href="guide/" ><svg aria-hidden="true"><use href="#i-book"></use></svg>Anleitung lesen</a><a class="button secondary" href="#hardware" ><svg aria-hidden="true"><use href="#i-arrow"></use></svg>Benötigte Hardware</a><a class="button secondary" href="#enclosure" ><svg aria-hidden="true"><use href="#i-download"></use></svg>Gehäuse & STL</a>
 </div>
-<div class="release-note"><strong>Entwicklungsstand · 0.5.0-dev.4</strong><br>Früher RoonPilot Light. Sonos ist im Gerätetest; ein öffentlicher Firmware-Release und Online-Installer sind noch nicht freigegeben.</div>
+<div class="release-note"><strong>Entwicklungsstand · 0.6.0-dev.1</strong><br>Der USB-Installer zeigt den Ablauf. Die Installation bleibt gesperrt, bis eine öffentliche Firmware freigegeben ist.</div>
 <div class="license-summary">Kostenlos für private, nicht kommerzielle Nutzung. <a href="license/">Lizenzbedingungen →</a></div>
 <aside class="project-support" aria-label="DialCaptain unterstützen"><p>Ein freiwilliges Dankeschön für die Arbeit an DialCaptain.</p><div class="support-links support-links-prominent"><a class="button" href="https://buy.stripe.com/6oU3cw0eV0hC5nbdlX2Fa00"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8h13v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4ZM17 9h2a3 3 0 0 1 0 6h-2M7 3v2m4-3v3m4-2v2"/></svg>Send Me a Coffee</a><a class="button" href="https://buymeacoffee.com/mermayer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8h13v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4ZM17 9h2a3 3 0 0 1 0 6h-2M7 3v2m4-3v3m4-2v2"/></svg>Buy Me a Coffee</a></div></aside>
 </div>
@@ -37,8 +37,8 @@
 <div class="section-heading">
 <p class="section-number">01</p>
 <div>
-<h2>Sechs Profile für deine Musik.</h2>
-<p>Eine Betriebsart ist aktiv. Die Einstellungen der anderen bleiben gespeichert.</p>
+<h2>Sechs Profile. Fünf Kombinationen.</h2>
+<p>Nutze ein einzelnes Profil oder teile Wiedergabe und Lautstärke auf zwei Geräte auf. Alle Einstellungen bleiben beim Wechsel gespeichert.</p>
 </div>
 </div>
 <div class="mode-grid">
@@ -56,13 +56,14 @@
 </article>
 <article><h3>Infrarot</h3><p>Bis zu zehn Befehle deiner Audiofernbedienung lernen. Drehring und kurze/lange Tasten direkt zuordnen. Benötigt zusätzliche IR-Module am ESP; im normalen Betrieb auch ohne WLAN.</p><a href="guide/#infrared">Anschließen und einrichten →</a></article>
 <article><h3>RME Bridge</h3><p>Den aktiven Ausgang deines RME-DAC direkt über die Bridge im WLAN regeln. Mit dB-Schritten, optionalem Höchstpegel und Tasten für Mute, AutoDark und DAC-Power. Ohne Roon oder RoonPilot.</p><a href="guide/#rme">So richtest du es ein →</a></article>
-<article><h3>Sonos</h3><p>Einen Raum im S1- oder S2-System direkt steuern. Raum suchen, Lautstärkeschritte wählen und Sonos-Favoriten oder gespeicherte Playlists den Tasten zuordnen.</p><a href="guide/#sonos">So richtest du es ein →</a></article>
+<article><h3>Sonos</h3><p>Einen S1- oder S2-Raum wählen, auf Wunsch die Gruppenlautstärke regeln und Playlists anfügen oder direkt ab dem ersten neuen Titel abspielen.</p><a href="guide/#sonos">So richtest du es ein →</a></article>
 </div>
+<div class="profile-highlights"><article><h3>Geräte kombinieren</h3><p>Ein Platz für getrennte Steuerung. BluOS und Sonos lassen sich mit Infrarot oder der RME Bridge verbinden. WiiM lässt sich mit Infrarot kombinieren.</p><a class="inline-link" href="guide/#split">Anleitung öffnen →</a></article><article><h3>Schnellwahl</h3><p>Wähle zwei oder drei eingerichtete Profile direkt am Tap Dial aus. Deine normalen kurzen und langen Tastendrücke bleiben erhalten.</p><a class="inline-link" href="guide/#quick">Anleitung öffnen →</a></article><article><h3>Eingabetest</h3><p>Prüfe Tasten und Ring, bevor du Musik abspielst. Bei einem Aussetzer kannst du die letzten 48 Eingaben als Diagnose speichern.</p><a class="inline-link" href="guide/#activity">Anleitung öffnen →</a></article></div>
 <div class="scope-note">
 <p><strong>Ohne Zusatzrechner.</strong> Die Firmware läuft auf dem ESP. Keine Hue Bridge, kein Raspberry Pi, Docker, MQTT oder dauerhaft laufender PC nötig. Roon benötigt weiterhin einen Roon Server.</p>
 <p><strong>Steuert Musik, spielt sie aber nicht ab.</strong> Der ESP überträgt keine Musik, ist kein Roon-Audio-Endpunkt und ersetzt weder deinen Player noch einen DAC. Ein Tap Dial gehört zu genau einem Zigbee-Netz.</p>
 </div>
-<aside class="notice" id="future-integrations" aria-labelledby="future-integrations-title"><h3 id="future-integrations-title">Offen für weitere Audiogeräte.</h3><p>DialCaptain lässt sich grundsätzlich auch für weitere Netzwerk-Player, Verstärker und andere Audiogeräte erweitern, wenn sie eine vom ESP erreichbare <strong>REST-API</strong> mit geeigneten Steuerbefehlen bereitstellen. Damit ist das Konzept auch auf andere Hersteller übertragbar.</p><p>Für jedes weitere System braucht es eine passende Anbindung und Tests am Gerät. Welche Funktionen möglich sind – etwa Lautstärke, Play/Pause, Quellen oder Presets – und welcher Zugriff erforderlich ist, bestimmt die jeweilige API.</p><p><strong>Im Entwicklungsstand stehen sechs Profile zur Verfügung: Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos.</strong> Weitere Anbindungen sind eine Perspektive für zukünftige Erweiterungen. Dafür fehlen derzeit vor allem geeignete Testgeräte; ein Netzwerkanschluss allein bedeutet noch keine automatische Unterstützung.</p></aside>
+<aside class="notice" id="future-integrations" aria-labelledby="future-integrations-title"><h3 id="future-integrations-title">Offen für weitere Audiogeräte.</h3><p>DialCaptain lässt sich grundsätzlich auch für weitere Netzwerk-Player, Verstärker und andere Audiogeräte erweitern, wenn sie eine vom ESP erreichbare <strong>REST-API</strong> mit geeigneten Steuerbefehlen bereitstellen. Damit ist das Konzept auch auf andere Hersteller übertragbar.</p><p>Für jedes weitere System braucht es eine passende Anbindung und Tests am Gerät. Welche Funktionen möglich sind – etwa Lautstärke, Play/Pause, Quellen oder Presets – und welcher Zugriff erforderlich ist, bestimmt die jeweilige API.</p><p>Für weitere Anbindungen brauchen wir vor allem passende Testgeräte.</p></aside>
 </section>
 <section id="hardware" class="content-section page-width">
 <div class="section-heading">
@@ -88,29 +89,29 @@
 <p class="section-number">03</p>
 <div>
 <h2>Vom USB-Kabel zur Musik.</h2>
-<p>Die Ersteinrichtung läuft im Browser direkt über USB. Ein Setup-WLAN oder die Adresse 192.168.4.1 werden dafür nicht benötigt.</p>
+<p>So läuft die Einrichtung nach der Freigabe ab. Sie erfolgt direkt über USB im Browser. Dein Computer bleibt im normalen Heimnetz.</p>
 </div>
 </div>
 <div class="steps-grid">
 <article>
-<h3>Firmware installieren</h3>
-<p>Chrome oder Edge öffnen, ESP per USB-Datenkabel verbinden und im Installer auswählen.</p>
+<h3>ESP vorbereiten</h3>
+<p>Vorhandene Einstellungen sichern. Chrome oder Edge am Computer öffnen und den ESP mit einem USB-Datenkabel verbinden.</p>
 </article>
 <article>
-<h3>USB-Einrichtung starten</h3>
-<p>Installer-Dialog schließen. Neu einrichten oder eine Sicherung desselben ESP direkt wiederherstellen.</p>
+<h3>Installation wählen</h3>
+<p>Ein kompatibles Gerät aktualisieren oder neu installieren. Den ESP prüfen und erst dann den Vorgang bestätigen.</p>
 </article>
 <article>
-<h3>WLAN verbinden</h3>
-<p>Dein 2,4-GHz-WLAN auswählen. Für Roon zusätzlich den Server wählen und die Erweiterung freigeben.</p>
+<h3>Einrichtung</h3>
+<p>Nach einer Neuinstallation die Sicherung desselben ESP prüfen und bestätigen oder das 2,4-GHz-WLAN einrichten.</p>
 </article>
 <article>
 <h3>Koppeln & belegen</h3>
-<p>Webkonfiguration öffnen, Tap Dial koppeln und Roon, BluOS, WiiM, Infrarot, RME Bridge und Sonos mit den gewünschten Aktionen einrichten.</p>
+<p>Bei der Ersteinrichtung den Tap Dial koppeln, Profile auswählen und Tasten belegen. Für Roon zuerst den Server wählen und die Erweiterung aktivieren.</p>
 </article>
 </div>
-<div class="notice"><strong>USB-Neuinstallation:</strong> Das aktuelle lokale Paket installiert Firmware und Speicheraufteilung gemeinsam und entfernt die bisherigen Einstellungen. Danach neu einrichten oder eine aktuelle Sicherung im Format 2 wiederherstellen.</div>
-<div class="actions"><a class="button primary" href="../firmware/?lang=de" ><svg aria-hidden="true"><use href="#i-usb"></use></svg>USB-Installation ansehen</a><a class="button secondary" href="guide/#usb" ><svg aria-hidden="true"><use href="#i-book"></use></svg>Jeden Schritt nachlesen</a>
+<div class="notice"><strong>Update oder Neuinstallation?</strong> Ein kompatibles Update behält WLAN, Kopplung, Profile und IR-Befehle. Eine Neuinstallation löscht nach deiner Bestätigung den gesamten ESP. Bei einem ungeeigneten Update wird nichts automatisch gelöscht.</div>
+<div class="actions"><a class="button primary" href="firmware/" ><svg aria-hidden="true"><use href="#i-usb"></use></svg>USB-Installer · Vorschau</a><a class="button secondary" href="guide/#usb" ><svg aria-hidden="true"><use href="#i-book"></use></svg>Jeden Schritt nachlesen</a>
 </div>
 </section>
 <section id="configuration" class="content-section page-width">
@@ -118,10 +119,10 @@
 <p class="section-number">04</p>
 <div>
 <h2>So, wie es für dich passt.</h2>
-<p>Vier Tasten, kurze und lange Aktionen und ein eigener Drehring. Die Profile bleiben voneinander getrennt.</p>
+<p>Sieh dir die Einstellungen für die sechs Einzelprofile, die getrennte Steuerung, die Schnellwahl und den Eingabetest an.</p>
 </div>
 </div>
-<div class="screenshot-tabs" role="tablist" aria-label="Betriebsarten"><button role="tab" id="tab-roon" aria-controls="panel-roon" aria-selected="true" tabindex="0">Roon</button><button role="tab" id="tab-bluos" aria-controls="panel-bluos" aria-selected="false" tabindex="-1">BluOS</button><button role="tab" id="tab-wiim" aria-controls="panel-wiim" aria-selected="false" tabindex="-1">WiiM</button><button role="tab" id="tab-ir" aria-controls="panel-ir" aria-selected="false" tabindex="-1">IR</button><button role="tab" id="tab-rme" aria-controls="panel-rme" aria-selected="false" tabindex="-1">RME Bridge</button><button role="tab" id="tab-sonos" aria-controls="panel-sonos" aria-selected="false" tabindex="-1">Sonos</button>
+<div class="screenshot-tabs" role="tablist" aria-label="Profile und Bedienung"><button role="tab" id="tab-roon" aria-controls="panel-roon" aria-selected="true" tabindex="0">Roon</button><button role="tab" id="tab-bluos" aria-controls="panel-bluos" aria-selected="false" tabindex="-1">BluOS</button><button role="tab" id="tab-wiim" aria-controls="panel-wiim" aria-selected="false" tabindex="-1">WiiM</button><button role="tab" id="tab-ir" aria-controls="panel-ir" aria-selected="false" tabindex="-1">IR</button><button role="tab" id="tab-rme" aria-controls="panel-rme" aria-selected="false" tabindex="-1">RME Bridge</button><button role="tab" id="tab-sonos" aria-controls="panel-sonos" aria-selected="false" tabindex="-1">Sonos</button><button role="tab" id="tab-split" aria-controls="panel-split" aria-selected="false" tabindex="-1">Geräte kombinieren</button><button role="tab" id="tab-quick" aria-controls="panel-quick" aria-selected="false" tabindex="-1">Schnellwahl</button><button role="tab" id="tab-activity" aria-controls="panel-activity" aria-selected="false" tabindex="-1">Eingabetest</button>
 </div>
 <div id="panel-roon" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-roon" >
 <div class="screenshot-copy">
@@ -129,7 +130,7 @@
 <p>Erweiterung aktivieren, Zone auswählen und Tasten belegen. Die Sprache lässt sich unabhängig von Roon wählen. Der Batteriestand des Tap Dial erscheint nach seiner ersten Rückmeldung in der Erweiterungs-Statuszeile.</p><a class="inline-link" href="guide/#roon">Zur vollständigen Anleitung →</a>
 </div>
 <figure><button class="media-button" type="button" data-enlarge><img src="../assets/roon-settings.webp" alt="Roon-Konfiguration in DialCaptain" loading="lazy" width="745" height="1000"><span>Zum Vergrößern anklicken</span></button>
-<figcaption class=media-caption>Roon-Erweiterung: Screenshot des Entwicklers.</figcaption>
+<figcaption class="media-caption">Beispiel aus einer früheren Version der Roon-Erweiterung.</figcaption>
 </figure>
 </div>
 <div id="panel-bluos" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-bluos" hidden>
@@ -137,23 +138,22 @@
 <h3>Dein BluOS-Player. Direkt.</h3>
 <p>Player im Netzwerk auswählen oder seine Adresse eintragen. Gespeicherte Presets, Tastenaktionen sowie Empfindlichkeit und dB-Schritte getrennt festlegen.</p><a class="inline-link" href="guide/#bluos">Zur vollständigen Anleitung →</a>
 </div>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/bluos-de.webp" alt="BluOS-Konfiguration in DialCaptain" loading="lazy" width="812" height="1517"><span>Zum Vergrößern anklicken</span></button>
-<figcaption class=media-caption>Vom Gerät aufgenommene Weboberfläche; Betriebsart im Formular vor dem Speichern ausgewählt.</figcaption>
-</figure>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/bluos-de.webp?v=0601" alt="BluOS-Player mit 0,5 dB pro Rastung und optionaler Obergrenze" width="812" height="798" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure>
 </div>
 <div id="panel-wiim" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-wiim" hidden>
 <div class="screenshot-copy">
 <h3>WiiM mit deinen Presets.</h3>
 <p>WiiM finden, Presets aus WiiM Home auswählen und Tasten zuordnen. Die direkte WiiM-Lautstärkeregelung ist eine eigene Option und bei einem neuen Profil zunächst ausgeschaltet.</p><a class="inline-link" href="guide/#wiim">Zur vollständigen Anleitung →</a>
 </div>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/wiim-de.webp" alt="WiiM-Konfiguration in DialCaptain" loading="lazy" width="812" height="1560"><span>Zum Vergrößern anklicken</span></button>
-<figcaption class=media-caption>Vom Gerät aufgenommene Weboberfläche; Betriebsart im Formular vor dem Speichern ausgewählt.</figcaption>
-</figure>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/wiim-de.webp?v=0601" alt="WiiM mit aktivierter Ringsteuerung und einer Obergrenze von 45 %" width="812" height="801" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure>
 </div>
-<div id="panel-ir" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-ir" hidden><div class="screenshot-copy"><h3>Deine Fernbedienung. Gelernt.</h3><p>Zweimal aufnehmen, prüfen und speichern. Zehn Lernplätze für Lautstärke, Wiedergabe, Eingang oder Power. Die IR-Belegung bleibt von den Netzwerkprofilen getrennt.</p><a class="inline-link" href="guide/#infrared">Zur vollständigen IR-Anleitung →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/ir-de.png" alt="IR-Lernplätze in DialCaptain 0.3.0-dev.2" loading="lazy" width="1040" height="1000"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Vorschau der aktuellen Weboberfläche mit Beispieldaten. Der reale IR-Modultest steht noch aus.</figcaption></figure></div>
-<div id="panel-rme" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-rme" hidden><div class="screenshot-copy"><h3>Dein DAC. Direkt.</h3><p>Aktiver DAC-Ausgang, dB-Schritte und ein optionaler Höchstpegel. Mute, AutoDark und Power über die RME Bridge; Wiedergabe bleibt unabhängig.</p><a class="inline-link" href="guide/#rme">Vollständige Anleitung lesen →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/rme-de.png" alt="RME Bridge: Dein DAC. Direkt." width="812" height="1188" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Aktuelle Geräteoberfläche mit Beispieldaten dargestellt.</figcaption></figure></div>
-<div id="panel-sonos" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-sonos" hidden><div class="screenshot-copy"><h3>Dein Sonos-Raum. Dein Regler.</h3><p>S1 oder S2 im Heimnetz wählen. Drei Favoriten aus Sonos-Favoriten oder gespeicherten Playlists, kurze/lange Tasten und optionale Gruppenlautstärke.</p><a class="inline-link" href="guide/#sonos">Vollständige Anleitung lesen →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/sonos-de.png" alt="Sonos: Dein Sonos-Raum. Dein Regler." width="812" height="765" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Aktuelle Geräteoberfläche mit Beispieldaten dargestellt.</figcaption></figure></div>
-<div class="notice"><strong>Die Webseite bleibt nicht ständig offen.</strong> Taste 4 am Tap Dial acht Sekunden halten und loslassen, alternativ BOOT am ESP drei Sekunden halten. Bernsteinfarbenes Blinken zeigt die aktive Webseite. Nach zehn Minuten ohne Bedienung schließt sie; die Audiosteuerung läuft weiter.</div>
+<div id="panel-ir" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-ir" hidden><div class="screenshot-copy"><h3>Deine Fernbedienung. Gelernt.</h3><p>Zweimal aufnehmen, prüfen und speichern. Zehn Lernplätze für Lautstärke, Wiedergabe, Eingang oder Power. Die IR-Belegung bleibt von den Netzwerkprofilen getrennt.</p><a class="inline-link" href="guide/#infrared">Zur vollständigen IR-Anleitung →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/ir-de.png?v=0601" alt="Infrarot mit getrennten Befehlen für Lauter, Leiser und Stumm" width="812" height="924" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure></div>
+<div id="panel-rme" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-rme" hidden><div class="screenshot-copy"><h3>Dein DAC. Direkt.</h3><p>Aktiver DAC-Ausgang, dB-Schritte und ein optionaler Höchstpegel. Mute, AutoDark und Power über die RME Bridge; Wiedergabe bleibt unabhängig.</p><a class="inline-link" href="guide/#rme">Vollständige Anleitung lesen →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/rme-de.png?v=0601" alt="RME Bridge mit Höchstpegel und Stummschaltung auf Taste 4" width="812" height="1189" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure></div>
+<div id="panel-sonos" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-sonos" hidden><div class="screenshot-copy"><h3>Dein Sonos-Raum. Dein Regler.</h3><p>S1 oder S2 im Heimnetz wählen. Drei Favoriten aus Sonos-Favoriten oder gespeicherten Playlists, kurze/lange Tasten und optionale Gruppenlautstärke.</p><a class="inline-link" href="guide/#sonos">Vollständige Anleitung lesen →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/sonos-de.png?v=0601" alt="Sonos-Raum mit einzelnen Lautstärkeschritten und optionaler Gruppenregelung" width="812" height="915" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure></div>
+<div id="panel-split" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-split" hidden><div class="screenshot-copy"><h3>Ein Ring, zwei Geräte.</h3><p>Steuere zum Beispiel mit Taste 1 die Wiedergabe in Sonos. Am Ring regelst du den DAC über die RME Bridge. Taste 4 schaltet den DAC stumm.</p><a class="inline-link" href="guide/#split">Anleitung öffnen →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/split-de.png?v=0601" alt="Sonos für Wiedergabe und RME Bridge für Lautstärke und Stummschaltung" width="812" height="671" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure></div>
+<div id="panel-quick" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-quick" hidden><div class="screenshot-copy"><h3>Das Profil am Tap Dial wechseln.</h3><p>Taste drei Sekunden halten, loslassen und drehen. Die blaue LED am ESP zeigt die Position. Bestätige mit einem kurzen Druck auf dieselbe Taste.</p><a class="inline-link" href="guide/#quick">Anleitung öffnen →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/quick-de.png?v=0601" alt="Taste 2 mit drei gespeicherten Profilen für die Schnellwahl" width="812" height="441" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure></div>
+<div id="panel-activity" class="screenshot-panel" role="tabpanel" aria-labelledby="tab-activity" hidden><div class="screenshot-copy"><h3>Welche Aktion löst die Taste aus?</h3><p>Im Eingabetest siehst du zwei Minuten lang, wie DialCaptain den Ring und die Tasten erkennt. Der Tap Dial sendet dabei keine Befehle an deine Audiogeräte.</p><a class="inline-link" href="guide/#activity">Anleitung öffnen →</a></div><figure><button class="media-button" type="button" data-enlarge><img src="../assets/activity-de.png?v=0601" alt="Zwei Schritte nach links im Eingabetest am Beispiel der RME Bridge" width="812" height="391" loading="lazy"><span>Zum Vergrößern anklicken</span></button><figcaption class="media-caption">Geräteoberfläche mit Beispieldaten.</figcaption></figure></div>
+<div class="notice"><strong>Die Webseite bleibt nicht ständig offen.</strong> Standardmäßig Taste 4 am Tap Dial acht Sekunden halten und loslassen, alternativ BOOT am ESP drei Sekunden halten. Bernsteinfarbenes Blinken zeigt die aktive Webseite. Nach zehn Minuten ohne Bedienung schließt sie; die Audiosteuerung läuft weiter.</div>
 </section>
 <section id="enclosure" class="content-section page-width">
 <div class="section-heading">
@@ -191,11 +191,11 @@
 </details>
 <details>
 <summary>Was bleibt beim Profilwechsel erhalten?</summary>
-<p>Alle sechs Profile bleiben gespeichert. Erst das Speichern aktiviert die neue Betriebsart. Roon-Zone, Autorisierung, Favoriten und die eigenen Zuordnungen aller Profile werden nicht durch einen Wechsel gelöscht.</p>
+<p>Die Einzelprofile, die Kombination und deine Roon-Freigabe bleiben gespeichert. Wechsle in der Webkonfiguration oder bestätige ein Profil per <a href="guide/#quick">Schnellwahl</a>. Die Auswahl gilt auch nach einem Neustart.</p>
 </details>
 <details>
 <summary>Wo sind die Lautstärkeschritte?</summary>
-<p>Roon: 1 bis 4 native Roon-Schritte pro Rastung; die Einheit bestimmt der gewählte Ausgang. BluOS: 0,5 / 1 / 2 dB. WiiM: optional 1 / 2 / 5 Prozentpunkte. IR: 1 bis 3 gelernte Tastenschritte pro Rastung. RME Bridge: 0,5 / 1 / 2 dB. Sonos: 1 / 2 / 5 Prozentpunkte. Empfindlichkeit und Schrittgröße sind getrennte Einstellungen.</p>
+<p>Roon: 1 bis 4 native Roon-Schritte pro Rastung; die Einheit bestimmt der gewählte Ausgang. BluOS: 0,5 / 1 / 2 dB. WiiM: optional 1 / 2 / 5 Prozentpunkte. IR: 1 bis 3 gelernte Tastenschritte pro Rastung. RME Bridge: 0,5 / 1 / 2 dB. Sonos: 1 / 2 / 5 Prozentpunkte. Empfindlichkeit und Schrittgröße sind getrennte Einstellungen. <a href="guide/#limits">Obergrenzen einstellen →</a></p>
 </details>
 <details>
 <summary>Kann ich die Kopplung sichern?</summary>
@@ -203,7 +203,7 @@
 </details>
 <details>
 <summary>Wie weit ist die Entwicklung?</summary>
-<p>Roon, BluOS, WiiM und die direkte RME-Bridge-Steuerung sind am Gerät erprobt. Sonos ist im Gerätetest: Suche, Listen und Lautstärke wurden an S1 und S2 geprüft. Favoriten- und Wiedergabetests an S2 waren erfolgreich; für den abschließenden S1-Favoritentest fehlt noch ein funktionierender, aktueller Eintrag. Gruppenlautstärke wurde noch nicht mit mehreren Lautsprechern getestet. Infrarot ist implementiert und in Software geprüft; Modultest, Reichweite und Funkbelastung sind noch offen. Vollständige Erstkopplung und Restore nach echtem Factory-Flash benötigen ebenfalls Hardwareabnahme. Eversolo und OTA sind nicht implementiert.</p>
+<p>Die Dokumentation beschreibt 0.6.0-dev.1. Die Einzelprofile für Roon, BluOS, RME Bridge und WiiM wurden bereits an Geräten erprobt. Die neuen Funktionen, IR-Module, Sonos-Gruppen und die vollständige Ersteinrichtung brauchen weitere Gerätetests. Der öffentliche USB-Installer bleibt gesperrt. <a href="guide/#sonos">Stand der Sonos-Tests →</a></p>
 </details>
 </div>
 <div class="actions"><a class="button primary" href="guide/" ><svg aria-hidden="true"><use href="#i-book"></use></svg>Vollständige Anleitung</a><a class="button secondary" href="guide/#support" ><svg aria-hidden="true"><use href="#i-arrow"></use></svg>Hilfe bei Problemen</a><a class="button secondary" href="https://github.com/mermayer/DialCaptain" ><svg aria-hidden="true"><use href="#i-github"></use></svg>GitHub home</a>

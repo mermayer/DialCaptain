@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#07090a"><meta name="robots" content="noindex,nofollow"><meta name="description" content="USB installation, Wi-Fi, first pairing, Roon, BluOS, WiiM, infrared, RME Bridge, Sonos and backup restoration."><title>DialCaptain — Complete setup guide</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/foundation.css"><link rel="stylesheet" href="../assets/project.css?v=dc-0302"><script src="../assets/navigation.js" defer></script><script src="../assets/project.js" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#07090a"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Set up and use DialCaptain. USB updates, Wi-Fi, Tap Dial pairing, profiles, quick selection, input testing, backup and recovery."><title>DialCaptain — Complete setup guide</title><link rel="icon" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/foundation.css"><link rel="stylesheet" href="../assets/project.css?v=dc-0601"><script src="../assets/navigation.js" defer></script><script src="../assets/project.js" defer></script></head>
 <body class="project-page guide-page"><a class="skip-link" href="#main">Skip to content</a><svg class="icon-sprite" aria-hidden="true"><symbol id="i-usb" viewBox="0 0 24 24"><path d="M12 3v15M9 6l3-3 3 3M12 11l-5 4H4M12 14l5 4h3"/><circle cx="4" cy="15" r="1"/><rect x="19" y="17" width="2" height="2"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v16M12 5C8 2 4 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-1-1-5-2-9 1Z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19v2h16v-2"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 21v-4c-4 1-4-2-6-2M15 21v-4c0-1-.5-2-1-2 4-.5 6-2 6-6 0-1-.5-3-1-3 .5-1 .5-3 0-3-2 0-3 1-4 1-2-.5-4-.5-6 0-1 0-2-1-4-1-.5 0-.5 2 0 3-.5 0-1 2-1 3 0 4 2 5.5 6 6-.5 0-1 1-1 2"/></symbol></svg>
 <header class="site-header">
 <div class="header-inner"><a class="brand" href="../" aria-label="DialCaptain"><img src="../assets/favicon.svg" alt="" width="30" height="30"><span>Dial<em>Captain</em></span></a>
@@ -13,7 +13,7 @@
 <div class="header-actions"><a class="language-link" href="../de/guide/" lang="de">Deutsch</a><a class="header-link" href="https://github.com/mermayer/DialCaptain" aria-label="GitHub home"><svg aria-hidden="true"><use href="#i-github"></use></svg><span>GitHub home</span></a>
 <details class="mobile-menu">
 <summary>Menu</summary>
-<div class="mobile-links"><a href="#ready">Before you start</a><a href="#usb">Install over USB</a><a href="#wifi">Wi-Fi & server</a><a href="#pair">Pair the Tap Dial</a><a href="#roon">Roon control</a><a href="#bluos">BluOS control</a><a href="#wiim">WiiM control</a><a href="#infrared">Infrared control</a><a href="#rme">RME Bridge control</a><a href="#sonos">Sonos control</a><a href="#web">Web configuration</a><a href="#backup">Backup & updates</a><a href="#support">Troubleshooting</a>
+<div class="mobile-links"><a href="#ready">Before you start</a><a href="#usb">Install over USB</a><a href="#wifi">Wi-Fi & server</a><a href="#pair">Pair the Tap Dial</a><a href="#roon">Roon control</a><a href="#bluos">BluOS control</a><a href="#wiim">WiiM control</a><a href="#infrared">Infrared control</a><a href="#rme">RME Bridge control</a><a href="#sonos">Sonos control</a><a href="#split">Combine devices</a><a href="#quick">Quick selection</a><a href="#limits">Volume limits</a><a href="#activity">Input test &amp; diagnostics</a><a href="#web">Web configuration</a><a href="#backup">Backup & updates</a><a href="#support">Troubleshooting</a>
 </div>
 </details>
 </div>
@@ -25,13 +25,13 @@
 <div class="breadcrumbs"><a class="button secondary" href="../" ><svg aria-hidden="true"><use href="#i-arrow"></use></svg>Project overview</a><a class="button secondary" href="https://github.com/mermayer/DialCaptain" ><svg aria-hidden="true"><use href="#i-github"></use></svg>GitHub home</a>
 </div>
 <h1>Your start with DialCaptain.</h1>
-<p>From your first USB connection to your own button mappings. Step by step for Roon, BluOS, WiiM, infrared, RME Bridge and Sonos.</p>
-<div class="actions"><a class="button secondary video-guide-link" href="../video/dialcaptain-installation-en.html"><span aria-hidden="true">▶</span>Watch the installation video</a></div>
+<p>From the first USB connection to your own button assignments. Learn how to combine devices, switch profiles on the Tap Dial and restore a backup.</p>
+<div class="actions"><a class="button secondary video-guide-link" href="../video/dialcaptain-installation-en.html"><span aria-hidden="true">▶</span>Watch the installation video</a><a class="button primary" href="../firmware/"><svg aria-hidden="true"><use href="#i-usb"></use></svg>USB installer · Preview</a></div>
 <aside class="project-support" aria-label="Support DialCaptain"><p>An entirely optional thank you for the work on DialCaptain.</p><div class="support-links support-links-prominent"><a class="button" href="https://buy.stripe.com/6oU3cw0eV0hC5nbdlX2Fa00"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8h13v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4ZM17 9h2a3 3 0 0 1 0 6h-2M7 3v2m4-3v3m4-2v2"/></svg>Send Me a Coffee</a><a class="button" href="https://buymeacoffee.com/mermayer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8h13v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4ZM17 9h2a3 3 0 0 1 0 6h-2M7 3v2m4-3v3m4-2v2"/></svg>Buy Me a Coffee</a></div></aside>
 </div>
 <div class="guide-layout">
 <aside class="guide-nav" aria-label="Table of contents">
-<h2>On this page</h2><a href="#ready">Before you start</a><a href="#usb">Install over USB</a><a href="#wifi">Wi-Fi & server</a><a href="#pair">Pair the Tap Dial</a><a href="#roon">Roon control</a><a href="#bluos">BluOS control</a><a href="#wiim">WiiM control</a><a href="#infrared">Infrared control</a><a href="#rme">RME Bridge control</a><a href="#sonos">Sonos control</a><a href="#web">Web configuration</a><a href="#backup">Backup & updates</a><a href="#support">Troubleshooting</a>
+<h2>On this page</h2><a href="#ready">Before you start</a><a href="#usb">Install over USB</a><a href="#wifi">Wi-Fi & server</a><a href="#pair">Pair the Tap Dial</a><a href="#roon">Roon control</a><a href="#bluos">BluOS control</a><a href="#wiim">WiiM control</a><a href="#infrared">Infrared control</a><a href="#rme">RME Bridge control</a><a href="#sonos">Sonos control</a><a href="#split">Combine devices</a><a href="#quick">Quick selection</a><a href="#limits">Volume limits</a><a href="#activity">Input test &amp; diagnostics</a><a href="#web">Web configuration</a><a href="#backup">Backup & updates</a><a href="#support" data-rail-title="Help">Troubleshooting</a>
 </aside>
 <article class="guide-article">
 <section id="ready">
@@ -45,27 +45,24 @@
 </ul>
 <p class="media-caption">The <a class="inline-link" href="https://www.philips-hue.com/en-gb/p/hue-tap-dial-switch/8719514440999">battery-life figure is a manufacturer specification for the Tap Dial</a> and depends on use. No DialCaptain long-term measurement is available yet. The ESP’s actual power consumption has not been measured either.</p>
 <p>No Hue Bridge, RoonPilot, Home Assistant or extra computer service is required. A Tap Dial belongs to one Zigbee network; it cannot be paired with a Hue Bridge and DialCaptain simultaneously.</p>
-<h3>More devices and future extensions</h3><p>Network audio equipment from other manufacturers could be supported through an additional integration if its reachable REST API provides suitable commands and allows the required access. Each integration must be implemented and tested on the device; suitable test devices are currently missing. The development build contains six profiles: Roon, BluOS, WiiM, infrared, RME Bridge and Sonos. <a class="inline-link" href="../#future-integrations">Read about future extensions</a>.</p>
-<div class="notice"><strong>Development preview 0.5.0-dev.4.</strong> Sonos is in device testing; the Sonos chapter explains the current test status. Complete first pairing of a new remote and restoring after a real factory flash still need separate hardware acceptance. This preview is not a stable release.</div>
+<h3>More devices and future extensions</h3><p>Network audio equipment from other manufacturers could be supported through an additional integration if its reachable REST API provides suitable commands and allows the required access. Each integration must be implemented and tested on the device; suitable test devices are currently missing. The six individual profiles and five combinations are described below. <a class="inline-link" href="../#future-integrations">Read about future extensions</a>.</p>
+<div class="notice"><strong>Development preview 0.6.0-dev.1 · Installation locked.</strong> The following steps describe the process after release. The new features, first pairing with a new controller and full restoration after a clean installation still need further device testing.</div>
 </section>
 <section id="usb">
 <h2>02 · Install over USB</h2>
-<p>The Web Installer writes firmware over USB. The same assistant then guides you through Wi-Fi, server selection or restoration. You do not need a development environment or speculative driver downloads.</p>
-<ol>
-<li><strong>Prepare for a clean installation:</strong> The current package installs firmware and storage together and removes all settings and Tap Dial pairing. Export a current format 2 backup if you want to restore it afterwards. Old format 1 backups are not imported.</li>
-<li><strong>Connect the ESP directly:</strong> Plug a USB data cable into the computer and ESP32-C6. Close serial monitors and other browser tabs that have opened this device.</li>
-<li><strong>Open the installer:</strong> Use the button below in Chrome or Edge on your computer. A hosted page needs HTTPS; the local preview on <code>localhost</code> also works. Do not open the HTML file by double-clicking it.</li>
-</ol>
-<div class="actions"><a class="button primary" href="../firmware/?lang=en" ><svg aria-hidden="true"><use href="#i-usb"></use></svg>Open USB Web Installer</a>
-</div>
-<ol start="4">
-<li>Choose <strong>“Install firmware”</strong>. The browser opens its USB device chooser. Select your connected ESP and click <strong>Connect</strong>. Its name is often <strong>USB JTAG/serial debug unit</strong> or similar. <code>COM…</code> on Windows and <code>cu.usbmodem…</code> on macOS are port names and may differ.</li>
-<li>Select <strong>“Install DialCaptain”</strong> and confirm the clean installation. All settings are removed; firmware and the current storage layout are installed together.</li>
-<li><strong>Confirm installation and wait.</strong> Do not disconnect the cable or close the browser. Wait for the completion message, not merely a progress bar.</li>
-<li><strong>Close the installer dialog.</strong> This releases the serial connection. If the firmware does not start after flashing, release BOOT and press RESET once. Wait for the USB device to reappear.</li>
-<li>Choose <strong>“Start setup”</strong> below, select the ESP again and connect. Now choose <strong>“Set up as new”</strong> or <strong>“Restore backup”</strong>. Restoration can start immediately, before Wi-Fi has been configured.</li>
-</ol>
-<div class="notice"><strong>Wrong chip?</strong> This installer is for ESP32-C6 only. If it reports another ESP, stop and select the correct board. Unlike the RoonPilot display, this board has no second Companion processor. Turning the USB-C plug does not select another ESP.</div>
+<p>Use Chrome or Edge on a computer, a stable power supply and a USB data cable. After release the same assistant will guide you through Wi-Fi, server selection and restoration. The public preview has no access to devices or files.</p>
+<div class="actions"><a class="button primary" href="../firmware/"><svg aria-hidden="true"><use href="#i-usb"></use></svg>USB installer · Preview</a></div>
+<h3>Which option should I choose?</h3>
+<ul><li><strong>Update firmware only</strong> is for an existing compatible DialCaptain. It keeps Wi-Fi, Tap Dial pairing, profiles and learned IR commands. The check stops if it cannot recognise or update the installation. It never switches to erasing the device automatically.</li>
+<li><strong>Clean installation</strong> is for a new ESP or a deliberate fresh start. Once confirmed, it erases everything on the ESP, including Wi-Fi and pairing. If your device is already set up, <a href="#backup">make a backup</a> first.</li></ul>
+<h3>How to install after release</h3>
+<ol><li>Pause playback. Close other apps and browser tabs using the USB port. Connect the ESP32-C6 Zero with 8 MB directly to the computer and open the installer over HTTPS.</li>
+<li>Choose the installation type. For a clean installation, you can select a current JSON backup from <strong>the same ESP</strong> before checking the device. The browser checks the file locally. Selecting a file does not restore it yet.</li>
+<li>Choose <strong>Check device</strong> and select the correct ESP in the browser. The port might appear as <strong>USB JTAG/serial debug unit</strong>, <code>COM…</code> on Windows or <code>cu.usbmodem…</code> on macOS. The check briefly restarts the ESP in installation mode.</li>
+<li>Review the device, installed version, target firmware and intended action. Stop if the chip, flash size or backup does not match your device. If you do not confirm within 90 seconds, start the check again.</li>
+<li>Choose <strong>Update firmware</strong>. Only for a deliberate clean installation, confirm the full erase and choose <strong>Erase and install</strong>. Keep the cable connected and the browser open until verification and restart are complete.</li>
+<li>After an update, carry on with the saved settings. After a clean installation, select <strong>Start setup</strong> or, if you have already selected a file, <strong>Check backup on the device</strong>. Follow the <a href="#backup">restore steps</a> or set up <a href="#wifi">Wi-Fi and your server</a>.</li></ol>
+<div class="notice"><strong>Just changing Wi-Fi?</strong> In the released assistant, use <strong>Start setup</strong> to connect a working DialCaptain that supports USB setup. You can do this without reinstalling.</div>
 <h3>No device listed or connection failing?</h3>
 <ol>
 <li>Try another USB data cable and a direct USB port. Check that Chrome or Edge is allowed to show the USB chooser and no other program owns the serial port.</li>
@@ -73,9 +70,7 @@
 <li>After successful flashing, leave BOOT released; press RESET once if necessary and start USB setup again.</li>
 </ol>
 <p>This sequence follows the <a class="inline-link" href="https://docs.waveshare.com/ESP32-C6-Zero/FAQ">Waveshare C6 Zero instructions</a>. It differs from holding BOOT for three seconds when DialCaptain firmware is already running.</p>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/usb-installer-en.webp" alt="USB Web Installer: install firmware" loading="lazy" width="752" height="318"><span>Click to enlarge</span></button>
-<figcaption class=media-caption>The first step of the actual browser assistant. Setup starts separately afterwards.</figcaption>
-</figure>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/usb-installer-en.webp?v=0601" alt="Locked USB installer showing both DialCaptain installation options" width="969" height="830" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Public preview. Device checks and installation are locked.</figcaption></figure>
 </section>
 <section id="wifi">
 <h2>03 · Wi-Fi & server</h2>
@@ -109,9 +104,7 @@
 <h3>Set up again or replace</h3>
 <p><strong>“Set up the current Tap Dial again”</strong> repairs setup for the same remote; normally a brief press to wake it is enough. <strong>“Pair a different Tap Dial”</strong> asks for confirmation and only replaces the existing assignment after complete success. One ESP uses one assigned Tap Dial. Cancellation or expiry does not erase your current assignment or audio settings.</p>
 <p>References: <a class="inline-link" href="https://www.assets.signify.com/is/content/PhilipsLighting/8719514440999">Philips Hue manual</a> and <a class="inline-link" href="https://www.philips-hue.com/en-gb/p/hue-tap-dial-switch/8719514440999">product FAQ</a>.</p>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/pairing-en.webp" alt="Tap Dial pairing section on the connected DialCaptain" loading="lazy" width="812" height="297"><span>Click to enlarge</span></button>
-<figcaption class=media-caption>The image shows the existing, already assigned remote. Pairing was not started for the screenshot.</figcaption>
-</figure>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/pairing-en.webp?v=0601" alt="Paired Tap Dial with battery level and time of the latest report" width="812" height="413" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">After the first battery report, the device page shows the latest value and its age. The reading here is an example.</figcaption></figure>
 </section>
 <section id="roon">
 <h2>05 · Roon control</h2>
@@ -127,7 +120,7 @@
 </ol>
 <p>The screenshot shows an example zone with two native Roon steps per click. An RME Bridge can act as the volume provider in Roon; DialCaptain does not need its own RME or IR connection. A fixed-volume output may not be controllable with the ring.</p>
 <figure><button class="media-button" type="button" data-enlarge><img src="../assets/roon-settings.webp" alt="Roon extension: zone, dial, buttons and favourites" loading="lazy" width="745" height="1000"><span>Click to enlarge</span></button>
-<figcaption class=media-caption>Screenshot supplied by the developer. Names and available lists depend on your Roon library.</figcaption>
+<figcaption class="media-caption">Example from an earlier version of the Roon extension. The lists depend on your Roon library.</figcaption>
 </figure>
 </section>
 <section id="bluos">
@@ -137,13 +130,11 @@
 <li>Choose your player from network discovery. It shows names, models and addresses. If the list is empty, enter its IP address or hostname manually; the default port is <strong>11000</strong>. Use <strong>“Check player & load presets”</strong> to confirm the device. Discovery and checking do not start playback.</li>
 <li>Select three <strong>presets</strong> already stored on the player. Set up desired stations, playlists or other content as BluOS presets first; DialCaptain does not manage their contents.</li>
 <li>Assign short and long actions: Play/Pause, play, pause, previous/next, toggle mute, stop, preset 1–3 or no action. The player’s current source determines which transport actions are supported.</li>
-<li>Choose sensitivity and <strong>0.5 / 1 / 2 dB per click</strong>. Player limits and actual resolution still apply. A fixed output level is respected.</li>
+<li>Choose sensitivity and <strong>0.5 / 1 / 2 dB per click</strong>. Player limits and actual resolution still apply. A fixed output level is respected. <a href="#limits">Optional upper limit in dB</a>.</li>
 <li><strong>Save settings</strong>. Saving activates your selection. The Roon and WiiM profiles remain stored.</li>
 </ol>
 <p>Volume commands address the chosen BluOS player without explicitly adjusting its other group members. Failed or old commands are not replayed later. Tested examples do not imply that every BluOS model, source and grouping combination has been tested.</p>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/bluos-en.webp" alt="BluOS form on the real DialCaptain" loading="lazy" width="812" height="1492"><span>Click to enlarge</span></button>
-<figcaption class=media-caption>Captured before saving; this does not change the active profile.</figcaption>
-</figure>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/bluos-en.webp?v=0601" alt="BluOS player with 0.5 dB steps and an optional upper limit" width="812" height="798" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
 </section>
 <section id="wiim">
 <h2>07 · WiiM control</h2>
@@ -152,14 +143,12 @@
 <li>Open the device webpage and select <strong>Control mode → WiiM control</strong>.</li>
 <li>Select your discovered WiiM or enter its IP address. The local HTTPS API normally uses <strong>port 443</strong>. <strong>“Check player & load presets”</strong> verifies the device and reads up to twelve presets.</li>
 <li>Choose three favourites from those presets and assign short/long button actions. Previous/next only work with sources that support them.</li>
-<li>If you want to control <strong>the WiiM’s own volume</strong>, enable <strong>“Control WiiM volume with the dial”</strong>. It is initially disabled for a new profile. Set 1 / 2 / 5 percentage points per click and sensitivity independently.</li>
+<li>If you want to control <strong>the WiiM’s own volume</strong>, enable <strong>“Control WiiM volume with the dial”</strong>. It is initially disabled for a new profile. Set 1 / 2 / 5 percentage points per click and sensitivity independently. <a href="#limits">Optional percentage limit</a>.</li>
 <li><strong>Save settings</strong>. Other mode profiles stay stored.</li>
 </ol>
 <div class="notice">Direct WiiM volume is not the volume of an external DAC. For a Roon zone using an RME volume provider, use <strong>Roon mode</strong>. DialCaptain does not change the WiiM output type automatically; configure a fixed/variable output yourself in WiiM Home as needed.</div>
 <p>DialCaptain does not browse entire streaming-service catalogues; presets are managed in WiiM Home. According to the WiiM API, mute may also affect members of an existing WiiM group. DialCaptain does not create groups. Integration has been tested with a WiiM Ultra; other models and sources may behave differently.</p>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/wiim-en.webp" alt="WiiM form with separate dial-volume option" loading="lazy" width="812" height="1535"><span>Click to enlarge</span></button>
-<figcaption class=media-caption>Captured from the real device before saving.</figcaption>
-</figure>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/wiim-en.webp?v=0601" alt="WiiM with ring control enabled and a limit of 45%" width="812" height="780" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
 </section>
 <section id="infrared">
 <h2>08 · Infrared control</h2>
@@ -174,29 +163,78 @@
 <ol><li>Open temporary web configuration and choose <strong>Infrared control</strong>.</li><li>Enter a command name, such as Volume up, and choose <strong>Learn</strong>. Aim the original remote at the receiver from about 10–30 cm away.</li><li>Following the first prompt, briefly press and release the desired button. Wait for the second prompt, then briefly press the same button again. Each capture allows 15 seconds. Do not hold the button.</li><li>Matching captures are saved together. Mismatch, timeout or cancellation preserves the previous command. The board LED blinks amber during learning, then briefly green on success or red on error.</li><li><strong>Test</strong> sends one real button step. Keep the audio output low while testing. Learn volume down and any playback, input or power commands provided by your remote.</li><li>Assign commands to the ring and the four short/long button actions. Choose sensitivity and <strong>1–3 IR button steps per click</strong>. Select <strong>Save IR assignments</strong>, then <strong>Save settings</strong> below to activate the mode.</li></ol>
 <p>The IR Bridge's proven volume cadence is retained. Fast rotation uses a small fresh queue; reversing direction discards the old backlog. IR cannot provide an absolute dB reading or acknowledgement from the player. Normal IR operation needs neither Roon nor working Wi-Fi; learning uses web configuration.</p>
 <p>Defaults are 38 kHz and 33% duty. A demodulating receiver cannot measure the carrier. Change advanced settings only for a remote needing another carrier. NEC/extended NEC and suitable repeatable RAW frames are supported; changing toggle/rolling codes and very long or multi-frame appliance signals are not generally guaranteed. Learned commands and assignments are included in current backups.</p>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/ir-en.png?v=0601" alt="Infrared assignments for volume up, volume down and mute" width="812" height="924" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
 </section>
 <section id="rme">
 <h2>09 · RME Bridge control</h2>
 <p>Control the RME DAC directly through an RME Bridge on your home Wi-Fi. Neither Roon nor RoonPilot is needed for this profile. The ring follows the DAC’s currently active output; this mode does not control music playback or playlists.</p>
-<ol><li>Open web configuration and select <strong>Control mode → RME Bridge</strong>.</li><li>Enter the bridge’s IP address or hostname and HTTP port, normally <strong>80</strong>. Choose <strong>Check bridge</strong>; this reads status without changing the DAC. The bridge needs compatible firmware, <strong>0.3.0-dev.12 or later</strong>.</li><li>Choose sensitivity, <strong>0.5 / 1 / 2 dB per click</strong> and optional limited acceleration. An optional volume ceiling limits levels requested by DialCaptain.</li><li>Assign short/long buttons to mute, DAC power, AutoDark or output switching. Power commands use the <strong>RME Bridge’s IR emitter</strong>; DialCaptain does not need its own IR module for this.</li><li><strong>Save settings</strong>, then test at a safe, low listening level. Other profiles remain saved.</li></ol>
-<p>Higher output levels are reduced once to <strong>−60 dB</strong> on first contact and after a new DAC USB connection; quieter levels remain unchanged. Brief Wi-Fi interruptions do not repeat this protection. The optional operating ceiling is an additional setting.</p>
+<ol><li>Open web configuration and select <strong>Control mode → RME Bridge</strong>.</li><li>Enter the bridge’s IP address or hostname and HTTP port, normally <strong>80</strong>. Choose <strong>Check bridge</strong>; this reads status without changing the DAC. The bridge needs compatible firmware, <strong>0.3.0-dev.15 or later</strong>.</li><li>Choose sensitivity, <strong>0.5 / 1 / 2 dB per click</strong> and optional limited acceleration. An optional volume ceiling limits levels requested by DialCaptain.</li><li>Assign short/long buttons to mute, DAC power, AutoDark or output switching. Power commands use the <strong>RME Bridge’s IR emitter</strong>; DialCaptain does not need its own IR module for this.</li><li><strong>Save settings</strong>, then test at a safe, low listening level. Other profiles remain saved.</li></ol>
+<p>Higher output levels are reduced once to <strong>−60 dB</strong> on first contact and after a new DAC USB connection; quieter levels remain unchanged. Brief Wi-Fi interruptions do not repeat this protection. The optional operating ceiling is an additional setting.</p><p>If another controller changes the level and the bridge explicitly rejects a stale request, DialCaptain recalculates once from the current DAC level. Your <a href="#limits">volume ceiling</a> still applies.</p>
 <p>The DAC remains the source of the displayed volume. If the bridge also connects to Roon, a DialCaptain volume change appears there too. Direct DAC on/off does not send Play/Pause to Roon. IR cannot confirm the physical power state. Direct control has been tested with the <strong>ADI-2 DAC FS</strong>; other RME models are not covered by this test.</p>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/rme-en.png" alt="RME Bridge settings: address, dial steps, ceiling and button assignments" width="812" height="1167" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Current device interface rendered with example data.</figcaption></figure>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/rme-en.png?v=0601" alt="RME Bridge volume ceiling with mute on button 4" width="812" height="1168" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
 </section>
 <section id="sonos">
 <h2>10 · Sonos control</h2>
 <p>Control a Sonos room directly over your home Wi-Fi, using either an <strong>S1 or S2 system</strong>. Roon is not required, and you do not enter Sonos cloud credentials into DialCaptain. Configure the player and any music services in the appropriate Sonos app first.</p>
-<ol><li>Activate and open the temporary web configuration. Select <strong>Control mode → Sonos control</strong>.</li><li>Choose the desired room from network discovery. If it is missing, check the shared home network, choose <strong>Search again</strong> or enter the local address manually. The usual port is <strong>1400</strong>.</li><li>Select <strong>Check device</strong> to confirm the target. Discovery, checking and loading lists only read information; saving activates the new profile.</li><li>Choose <strong>1 / 2 / 5 percentage points per click</strong> and dial sensitivity. These are percentage points, not dB. The default is volume control for the selected room only. A fixed-level output cannot be adjusted with the ring.</li><li>Optionally enable <strong>Control volume of the entire existing Sonos group</strong>. Playback and favourites already apply to the selected room’s existing group. DialCaptain does not create or split groups; S1 and S2 remain separate systems.</li><li>For each of three favourite slots choose <strong>Sonos favourites</strong> or <strong>Saved Sonos playlists</strong>, then <strong>Load list</strong> and select an entry. Use Previous/Next for lists longer than four entries. Save the desired content in the Sonos app first.</li><li>Assign short and long button actions. Defaults: button 1 short <strong>Play/Pause</strong>, long <strong>Toggle mute</strong>; buttons 2–4 short <strong>Favourite 1–3</strong>. Play, Pause, Stop, Next, Previous and No action are also available. The separate eight-second web shortcut remains available.</li><li><strong>Save settings</strong>. Test one quieter click first, then playback at a safe level. The other five profiles and their settings remain stored; the Sonos profile is included in settings export and restoration.</li></ol>
-<figure><button class="media-button" type="button" data-enlarge><img src="../assets/sonos-en.png" alt="Sonos profile: room selection, volume steps and optional group volume" width="812" height="765" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Current device interface rendered with example room and favourite names.</figcaption></figure>
+<ol><li>Activate and open the temporary web configuration. Select <strong>Control mode → Sonos control</strong>.</li><li>Choose the desired room from network discovery. If it is missing, check the shared home network, choose <strong>Search again</strong> or enter the local address manually. The usual port is <strong>1400</strong>.</li><li>Select <strong>Check device</strong> to confirm the target. Discovery, checking and loading lists only read information; saving activates the new profile.</li><li>Choose <strong>1 / 2 / 5 percentage points per click</strong> and dial sensitivity. These are percentage points, not dB. The default is volume control for the selected room only. A fixed-level output cannot be adjusted with the ring.</li><li>Optionally enable <strong>Control volume of the entire existing Sonos group</strong>. Playback and favourites already apply to the selected room’s existing group. DialCaptain does not create or split groups; S1 and S2 remain separate systems.</li><li>For each of three favourite slots choose <strong>Sonos favourites</strong> or <strong>Saved Sonos playlists</strong>, then <strong>Load list</strong> and select an entry. Use Previous/Next for lists longer than four entries. Save the desired content in the Sonos app first.</li><li>Assign short and long button actions. Defaults: button 1 short <strong>Play/Pause</strong>, long <strong>Toggle mute</strong>; buttons 2–4 short <strong>Favourite 1–3</strong>. Play, Pause, Stop, Next, Previous and No action are also available. The separate eight-second web shortcut remains available.</li><li><strong>Save settings</strong>. Test one quieter click first, then playback at a safe level. The other profiles and their settings remain stored; the Sonos profile is included in settings export and restoration.</li></ol>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/sonos-en.png?v=0601" alt="Sonos room with volume steps and optional group control" width="812" height="915" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
 <h3>Playback, playlists and groups</h3>
-<p>Starting a saved playlist <strong>replaces the existing group’s queue</strong>. Next/Previous depend on the source. Radio sources that offer Stop instead of Pause are stopped by the pause action and can be resumed with Play. Sonos power on/off is not offered. Music-service availability and any subscription requirements remain those of Sonos and the service.</p>
+<p>Under <strong>Sonos queue items</strong>, choose what happens when you select a saved playlist. Both options keep the tracks already in the queue.</p>
+<ul><li><strong>Append and play</strong> is the default. Playback starts at the first track you have just added.</li><li><strong>Append only</strong> adds tracks without changing current playback.</li></ul>
+<p>If the result is unclear, check the queue in the Sonos app before pressing again. The tracks may already have been added. Another press could create duplicates.</p>
+<p>A playable radio favourite switches the source. Next and Previous depend on the source. For a station that cannot pause, Pause stops the stream and Play starts it again. Content and subscriptions depend on the music service. Power control is unavailable in this profile.</p>
+<h3>Volume and changes of address</h3>
+<p>The ring requests relative steps for the room or existing group. If another app has just changed the volume, the next turn should start from that new level. If Sonos rejects the request, DialCaptain never sends a replacement value based on the old reading. You can set a <a href="#limits">volume limit</a>.</p>
+<p>After repeated failures to identify the player, DialCaptain searches for its saved device identity. It uses a new address only if there is a unique match. This lasts until a restart or profile change. To keep it, choose <strong>Use new address</strong> and save.</p>
 <p>Changing the target address requires another device check. Selecting a different Sonos device clears the Sonos favourite assignments in the form, so selections from different S1/S2 systems are not mixed. Select the appropriate content again and save.</p>
 <h3>A favourite is listed but will not play</h3>
 <p>A saved entry can remain in Sonos even when its stream URL or music service no longer works, especially after years without use. Test the same entry in the appropriate Sonos app, then save a current, working station or playlist and load the list again. A service folder without directly playable content cannot be started as a favourite. Discovery or a visible list alone does not prove that the content can play.</p>
-<div class="notice"><strong>Development test status.</strong> Sonos is in device testing: discovery, lists and volume have been checked on S1 and S2. S2 favourite/playback tests have succeeded; the final S1 favourite test still needs a working, current entry. Group volume has not yet been tested with multiple speakers.</div>
+<div class="notice"><strong>Sonos testing status.</strong> Discovery, lists and volume have been tried on S1 and S2, and favourites and playback on S2. Further device checks are needed with a current S1 favourite, a group of speakers and the features introduced in 0.6.</div>
+</section>
+<section id="split">
+<h2>11 · Combine devices</h2>
+<p>If a player handles playback and a different device sets the volume, choose <strong>Separate playback and volume</strong>. Set up and save both individual profiles first.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Playback</th><th scope="col">Ring volume</th></tr></thead><tbody>
+<tr><td>BluOS</td><td>RME Bridge or infrared</td></tr>
+<tr><td>Sonos</td><td>RME Bridge or infrared</td></tr>
+<tr><td>WiiM</td><td>Infrared</td></tr></tbody></table></div>
+<ol><li>Open <a href="#web">web configuration</a> and select separate playback and volume. Choose a player and a volume device.</li>
+<li>For each short and long press, choose the action assigned to that press in either individual profile. Changes to the original assignment also apply to the combination.</li>
+<li>Save your settings. There is one slot for a combination. Saving a new combination replaces the previous one and keeps the individual profiles.</li></ol>
+<p>The ring controls only the chosen volume device. If it is unavailable, commands are never sent to another device. For infrared, learn <strong>Volume up</strong> and <strong>Volume down</strong> in separate slots and enable <a href="#infrared">ring control</a>.</p>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/split-en.png?v=0601" alt="Sonos playback with RME Bridge volume and mute controls" width="812" height="696" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
+</section>
+<section id="quick">
+<h2>12 · Quick selection</h2>
+<p>Quick selection is off by default. Open <a href="#web">web configuration</a> and find <strong>Switch profiles on the Tap Dial</strong>. Choose a button and two or three different profiles you have already set up. You can include your saved combination. Choose a different button from the one used for web configuration and save your settings.</p>
+<ol><li>Hold the chosen button for <strong>three seconds</strong>, then release it.</li>
+<li>Turn the ring. The <strong>blue LED on the ESP</strong> flashes once for profile 1, twice for profile 2 and three times for profile 3.</li>
+<li>Press the same button briefly. Green confirms the choice, red indicates an error. The chosen profile stays active after a restart.</li></ol>
+<p>Press another button or wait ten seconds to cancel. The original profile stays active until you confirm. Short and long presses under three seconds keep their usual functions. The LED confirms the profile change. Check web configuration to see whether the player is reachable.</p>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/quick-en.png?v=0601" alt="Button 2 with three profiles for quick selection" width="812" height="441" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
+</section>
+<section id="limits">
+<h2>13 · Volume limits</h2>
+<p>A limit applies when you turn up the volume with the Tap Dial. It does not automatically lower a volume that is already higher. Other apps and the controls on your audio equipment work independently.</p>
+<ul><li><strong>BluOS</strong> accepts −80 to −0.5 dB in 0.5 dB steps. With a limit set, DialCaptain raises the volume only if the player reports its current level in dB.</li>
+<li><strong>WiiM and Sonos</strong> accept 1 to 100%. For WiiM, enable volume control on the ring first.</li>
+<li><strong>RME Bridge</strong> has its own optional ceiling. The <a href="#rme">one-off −60 dB safeguard</a> remains active independently.</li></ul>
+<p>To remove a limit for BluOS, WiiM or Sonos, clear the field. For the RME Bridge, untick the volume ceiling option. Save your changes.</p>
+</section>
+<section id="activity">
+<h2>14 · Input test &amp; diagnostics</h2>
+<p>Save your assignments, pause playback and open <strong>Check your Tap Dial</strong> on the device page.</p>
+<ol><li>Select <strong>Start input test</strong>. Wait until <strong>Testing</strong> and the time remaining appear.</li>
+<li>Turn the ring or press a button. The page shows the direction, detected steps, short or long presses and the target of the saved assignment.</li>
+<li>Choose <strong>End test</strong> to resume normal control. The test also ends after two minutes or when web configuration shuts down.</li></ol>
+<p>DialCaptain suppresses Tap Dial commands during the test and discards them afterwards. Other remote controls and apps still work. If the browser loses contact, check whether the test is still running before using the dial again.</p>
+<figure><button class="media-button" type="button" data-enlarge><img src="../assets/activity-en.png?v=0601" alt="Two steps to the left during an input test for the RME Bridge" width="812" height="366" loading="lazy"><span>Click to enlarge</span></button><figcaption class="media-caption">Device interface with sample data.</figcaption></figure>
+<h3>Capture a missed command</h3>
+<p>Select <strong>Download diagnostics</strong> before restarting. The last 48 inputs are kept in memory only. The file shows timings, targets, how each input was handled and any replies. A missing reply alone does not prove that the command failed. Infrared can only confirm that a signal was sent.</p>
+<p>The <code>DialCaptain-Diagnostics-…</code> file excludes Wi-Fi credentials, pairing keys, device names and IP addresses. The separate <a href="#backup">backup file</a> contains sensitive information. Keep it private.</p>
 </section>
 <section id="web">
-<h2>11 · Web configuration</h2>
+<h2>15 · Web configuration</h2>
 <p>The web server is only needed for configuration and normally stays closed. The ESP still retains its network address.</p>
 <div class="table-wrap">
 <table>
@@ -217,33 +255,35 @@
 <p>The RGB LED gently blinks <strong>amber</strong> while web configuration is active. In a normal browser open the address shown by the assistant, for example <code>http://192.168.1.50/</code>. That is only an example; your router assigns the actual address. Your phone or computer must be able to reach the ESP on your home network.</p>
 <p>The page shows the remaining time. <strong>Extend by 10 minutes</strong> gives you more time; <strong>Close now</strong> ends it immediately. After ten minutes without interaction the HTTP service stops; background status polling does not extend the session. Zigbee, Wi-Fi and audio control keep running. Closing the web server does not put the ESP into deep sleep.</p>
 <p>The device page offers German/English, mode selection, pairing and file backup. Roon’s button actions and favourites are still configured through the extension settings gear.</p>
+<p>The pairing section also shows the last reported battery level. If no reading is available yet, wait for the first report. Use the <a href="#activity">input test</a> to check controls without sending audio commands.</p>
 </section>
 <section id="backup">
-<h2>12 · Backup & updates</h2>
+<h2>16 · Backup & updates</h2>
 <h3>Export settings</h3>
 <p>Under <strong>“Back up and restore”</strong> on the device page or USB assistant choose <strong>“Export settings”</strong>. Your browser downloads a JSON file to your computer. It includes the saved state, not unsaved form edits.</p>
 <ul>
 <li>Wi-Fi credentials, active mode and web-access shortcut.</li>
 <li>Roon Server, authorization, zone, language, buttons, favourites, sensitivity and steps.</li>
-<li>Complete BluOS, WiiM, RME Bridge and Sonos profiles, including inactive modes and their favourite assignments.</li><li>All learned IR signals, names, signal settings and IR assignments.</li>
+<li>Complete BluOS, WiiM, RME Bridge and Sonos profiles, including inactive modes and their favourite assignments.</li><li>All learned IR signals, names, signal settings and IR assignments.</li><li>Saved combination, quick selection, volume limits and Sonos queue preference.</li>
 <li>The selected Tap Dial and stored Zigbee network/pairing information for the <strong>same ESP</strong>.</li>
 </ul>
-<p>No extra password or cloud account is required. The file contains Wi-Fi and pairing keys: keep it private on your computer and do not attach it to a public bug report. Importing it onto a different ESP is not supported.</p>
+<p><strong>The <code>DialCaptain-Backup-…</code> file contains Wi-Fi and pairing keys.</strong> Keep it private and use it only on the same ESP. Never attach it to a public report. Use the separate <a href="#activity">diagnostic export</a> for troubleshooting.</p>
 <h3>Restore directly after a clean USB installation</h3>
 <ol>
-<li>Close the installer dialog after flashing.</li>
-<li>Choose <strong>Start setup</strong>, connect the same ESP and choose <strong>Restore backup</strong>. Wi-Fi does not have to be configured yet.</li>
-<li>Select the current format 2 JSON file and review the summary, including its learned IR command count. Uploading and checking it does not yet change active settings.</li>
+<li>If you chose a backup before installation, select <strong>Check backup on the device</strong> after restart. The previously checked file is sent to the ESP for a preview.</li>
+<li>If you have not selected a file yet, choose <strong>Start setup</strong>, connect the same ESP, then choose <strong>Restore backup</strong>. Select a current format 2 JSON file. You can do this before setting up Wi-Fi.</li>
+<li>Review the firmware, profile, Wi-Fi, Tap Dial pairing and number of learned IR commands. The preview has not yet changed any active settings.</li>
 <li>Confirm replacement and choose <strong>Prepare restoration</strong>.</li>
 <li>Use the separate <strong>Restart now</strong> button to apply it. Until then, other settings and audio-button commands are blocked. Keep power connected while restoration is being applied.</li>
 <li>Reconnect USB if necessary, or open the restored network address. Wake a sleeping Tap Dial with a brief button press.</li>
 </ol>
 <h3>Future firmware updates</h3>
-<p>DialCaptain has no dedicated OTA updater. Use the current complete USB package. The installer performs a clean installation and removes settings. A current format 2 backup can be restored immediately afterwards in the USB assistant. Old installations and the previous format 1 are not migrated automatically.</p>
-<div class="notice">Import validates the device, file format, checksum and Zigbee compatibility and uses a resumable application state. Do not make a factory reset your first response to a restore error. Complete restoration after a real factory flash has not yet received physical acceptance in this development version.</div>
+<p>Updates use <a href="#usb">USB</a>. Back up your settings first. Choose <strong>Update firmware only</strong> to keep them. If the check refuses an update, read the reason and check the device. A clean installation erases the device.</p>
+<h3>Interrupted restoration</h3>
+<p>Let the ESP finish any confirmed restoration. If the USB assistant offers <strong>USB repair</strong> after a failure, choose a backup for this exact device. Check the preview before confirming <strong>Replace failed restore</strong>. Then restart. If the device still cannot read its settings, note the error and ask for help before erasing anything.</p>
 </section>
 <section id="support">
-<h2>13 · Troubleshooting</h2>
+<h2>17 · Troubleshooting</h2>
 <div class="table-wrap">
 <table>
 <thead>
@@ -251,9 +291,10 @@
 </tr>
 </thead>
 <tbody>
+<tr><td>“Check device” is locked</td><td>The public preview contains no firmware. It remains locked regardless of the device you connect.</td></tr>
 <tr><td>No USB device / connection fails</td><td>Check a data cable, direct USB port and Chrome/Edge. Close serial monitors. For a factory-new/empty ESP, use the BOOT/RESET sequence above.</td>
 </tr>
-<tr><td>No setup after flashing</td><td>Close the installer dialog, release BOOT, press RESET once, then select “Start setup” and the newly detected ESP.</td>
+<tr><td>Setup unavailable after installation</td><td>Wait for verification to finish. If needed, release BOOT, press RESET once and reconnect the detected ESP with “Start setup”.</td>
 </tr>
 <tr><td>Wi-Fi connection fails</td><td>Check 2.4 GHz, the exact network name and password. Avoid isolated guest Wi-Fi. Retry over USB; a failed connection test does not replace saved credentials.</td>
 </tr>
@@ -267,15 +308,17 @@
 </tr>
 <tr><td>Sonos favourite will not play</td><td>Test the same entry in the appropriate Sonos app. Old streams or unavailable music services may remain in the favourites list. Save current content, reload the list, select it and save. <a class="inline-link" href="#sonos">Sonos help</a>.</td></tr>
 <tr><td>Sonos dial does not change volume</td><td>Check the active profile, verified target room and fixed-level output. Room and group volume are separate options.</td></tr>
+<tr><td>Quick selection does not start</td><td>Save two or three different profiles and choose a separate button. Hold it for three seconds, release it and watch the ESP LED.</td></tr>
+<tr><td>Ring or button has no effect</td><td>Check whether an <a href="#activity">input test</a> is running. Check the saved assignment, <a href="#limits">limit</a> and availability of the selected target.</td></tr>
 <tr><td>Restore is rejected</td><td>Use the correct format from the same ESP. Preserve the error text. Do not import another coordinator’s pairing data or erase settings hastily.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>When reporting a problem, include the firmware version, mode, board model, failing step and exact error text. The USB installer console can help diagnose it. Do not copy Wi-Fi passwords or backup files into public reports.</p>
+<p>Include the firmware version, control mode, board model, step and exact error in a report. For missed inputs, <a href="#activity">save diagnostics before restarting</a>. Keep backups and Wi-Fi credentials private.</p>
 <div class="actions"><a class="button secondary" href="https://github.com/mermayer/DialCaptain/issues" ><svg aria-hidden="true"><use href="#i-github"></use></svg>GitHub issues</a>
 </div>
-<p class="media-caption">Technical references: <a href="https://esphome.github.io/esp-web-tools/">ESP Web Tools</a>, <a href="https://docs.espressif.com/projects/esp-idf/en/latest/esp32c6/get-started/establish-serial-connection.html">ESP32-C6 USB connection</a>, <a href="https://bluesoundprofessional.com/wp-content/uploads/2025/06/BluOS-Custom-Integration-API_v1.7.pdf">BluOS API</a>, <a href="https://www.wiimhome.com/pdf/HTTP%20API%20for%20WiiM%20Products.pdf">WiiM API</a>.</p>
+<p class="media-caption">Technical references: <a href="https://github.com/espressif/esptool-js">esptool-js</a>, <a href="https://docs.espressif.com/projects/esp-idf/en/latest/esp32c6/get-started/establish-serial-connection.html">ESP32-C6 USB connection</a>, <a href="https://bluesoundprofessional.com/wp-content/uploads/2025/06/BluOS-Custom-Integration-API_v1.7.pdf">BluOS API</a>, <a href="https://www.wiimhome.com/pdf/HTTP%20API%20for%20WiiM%20Products.pdf">WiiM API</a>.</p>
 </section>
 </article>
 </div>

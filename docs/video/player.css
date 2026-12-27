@@ -10,3 +10,11 @@ main{max-width:1200px;margin:auto;padding:28px 28px 48px}h1{font-size:clamp(27px
 .media-links{margin:22px 0}.media-links a{overflow-wrap:anywhere}details{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}summary{min-height:44px;cursor:pointer;font-weight:650}ol{padding-left:25px;max-width:970px}li{padding:10px 0 17px}li p{margin:0;color:var(--muted)}.page-footer{margin-top:25px;border-top:1px solid var(--line);padding-top:22px}.page-footer .project-links{margin-bottom:10px}
 @media(max-width:720px){main{padding:20px 14px 34px}.chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.tools{gap:8px}.tools>.button{flex:1;min-width:130px;font-size:14px}.speed{width:100%;margin:0;justify-content:flex-end}video{border-radius:9px}.top-links{gap:18px}.project-links{align-items:stretch}.project-links .button{width:100%}}
 @media(max-width:380px){.chapters{grid-template-columns:1fr}.speed{justify-content:space-between}.speed select{font-size:14px}}
+.direct{display:flex;align-items:center;gap:14px;margin:0 0 14px;max-width:100%}.direct label{font-weight:650;flex:none}.direct select{min-width:0;width:26rem;max-width:100%;padding-right:20px;overflow:hidden;text-overflow:ellipsis}
+.chapters .button{justify-content:flex-start;min-width:0}.chapters .button span{overflow-wrap:anywhere;min-width:0}.chapters time{min-width:43px}video{scroll-margin:20px}
+@media(max-width:720px){.direct{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}.direct select{width:100%;font-size:15px}.chapters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.chapters{grid-template-columns:1fr}.tools>.button{min-width:0;padding:10px 12px}.speed select{min-width:0}.top-links{margin-bottom:20px}}
+.top-links{justify-content:flex-start}.top-links .project-links{margin:0}.top-links .languages{margin-left:auto}.top-links .primary{padding-inline:16px}
+video::cue{background-color:#0a0d0e;color:#fff;font-size:clamp(12px,1.9vw,22px)}
+video:fullscreen::cue{font-size:min(1.95vw,3.4vh)}
+@media(max-width:720px){.top-links .project-links{order:3;flex:1 0 100%}.top-links{gap:10px 12px}.top-links .languages{gap:13px}.top-links>.button{font-size:14px;padding-inline:12px}.intro{font-size:15px}.preview-note{margin-bottom:16px}.direct{margin-bottom:10px}}

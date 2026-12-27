@@ -1,940 +1,1378 @@
 WEBVTT
 
-00:00:00.600 --> 00:00:04.962
-Willkommen zu Dial Captain In dieser Anleitung siehst du die
+00:00:00.575 --> 00:00:02.710 line:12.5% position:50% align:center
+Willkommen bei DialCaptain.
 
-00:00:04.875 --> 00:00:08.462
-Installation und die anschließende Einrichtung Schritt für Schritt
+00:00:03.338 --> 00:00:07.160 line:12.5% position:50% align:center
+Mit einem Philips Hue Tap Dial kannst du deine Musik steuern,
 
-00:00:09.225 --> 00:00:13.062
-Wir verbinden den kleinen Controller mit dem WLAN koppeln den
+00:00:07.238 --> 00:00:09.885 line:12.5% position:50% align:center
+ohne das Smartphone in die Hand zu nehmen.
 
-00:00:12.975 --> 00:00:16.425
-Philips Hue Tap Dial und richten Roon Blu OS oder
+00:00:10.512 --> 00:00:14.250 line:12.5% position:50% align:center
+Ich zeige dir, wie du den kleinen Empfänger einrichtest,
 
-00:00:16.337 --> 00:00:22.375
-WiiM ein Du brauchst keine Programmierkenntnisse Pausiere das Video
+00:00:14.275 --> 00:00:17.660 line:12.5% position:50% align:center
+den Regler koppelst und die Tasten belegst.
 
-00:00:22.288 --> 00:00:27.288
-jederzeit um einen Schritt in Ruhe nachzumachen Über die Kapitel
+00:00:18.300 --> 00:00:24.060 line:12.5% position:50% align:center
+Das Video zeigt die Entwicklungsversion 0.6.0-dev.1.
 
-00:00:27.200 --> 00:00:30.800
-unter dem Video kannst du direkt zu deiner gewünschten Betriebsart
+00:00:24.688 --> 00:00:27.760 line:12.5% position:50% align:center
+Die öffentliche Installation ist noch gesperrt.
 
-00:00:30.712 --> 00:00:31.338
-springen
+00:00:28.400 --> 00:00:31.710 line:12.5% position:50% align:center
+Du kannst den Ablauf hier schon in Ruhe kennenlernen.
 
-00:00:33.725 --> 00:00:37.825
-Der Tap Dial sendet seine Tasten und Drehbewegungen über Zigbee
+00:00:33.992 --> 00:00:38.714 line:12.5% position:50% align:center
+Der Tap Dial sendet deine Eingaben über Zigbee an den ESP.
 
-00:00:37.738 --> 00:00:43.738
-an den ESP Der ESP übersetzt sie in WLAN-Steuerbefehle Es
+00:00:39.342 --> 00:00:41.742 line:12.5% position:50% align:center
+Der gibt die Befehle über dein Heimnetz
 
-00:00:43.650 --> 00:00:47.850
-ist immer genau eine Betriebsart aktiv Roon Blu OS oder
+00:00:41.767 --> 00:00:45.089 line:12.5% position:50% align:center
+oder über einen optionalen Infrarotsender weiter.
 
-00:00:47.762 --> 00:00:53.588
-WiiM Die Einstellungen der anderen bleiben gespeichert Dial Captain
+00:00:45.729 --> 00:00:48.739 line:12.5% position:50% align:center
+Die Musik spielt weiterhin dein Audiosystem.
 
-00:00:53.500 --> 00:00:58.250
-überträgt keine Musik und ist kein Lautsprecher Eine Hue Bridge
+00:00:49.379 --> 00:00:51.454 line:12.5% position:50% align:center
+Du brauchst weder eine Hue Bridge noch
 
-00:00:58.325 --> 00:01:01.788
-Roon Pilot oder ein zusätzlicher Computer-Dienst sind nicht
+00:00:51.479 --> 00:00:54.114 line:12.5% position:50% align:center
+einen zusätzlichen Dienst auf dem Computer.
 
-00:01:01.700 --> 00:01:06.012
-erforderlich Nur für die Betriebsart Roon brauchst du weiterhin
+00:00:54.754 --> 00:00:58.452 line:12.5% position:50% align:center
+Unter dem Video kannst du direkt zu deinem Profil springen.
 
-00:01:05.925 --> 00:01:07.112
-deinen Roon Server
+00:00:59.079 --> 00:01:01.154 line:12.5% position:50% align:center
+Zum Beispiel zu Sonos oder zur
 
-00:01:09.517 --> 00:01:14.692
-Lege einen ESP32 C6 Zero mit acht Megabyte Flash einen
+00:01:01.179 --> 00:01:03.864 line:12.5% position:50% align:center
+Kombination aus Player und Verstärker.
 
-00:01:14.604 --> 00:01:18.817
-Philips Hue Tap Dial mit der Modellnummer RDM002 und ein
+00:01:06.117 --> 00:01:09.392 line:12.5% position:50% align:center
+Lege den Philips Hue Tap Dial mit seiner Knopfzelle
 
-00:01:18.729 --> 00:01:24.792
-USB-Datenkabel bereit Achte auf die genaue Boardbezeichnung Ein
+00:01:09.417 --> 00:01:13.727 line:12.5% position:50% align:center
+und einen Waveshare ESP32-C6 Zero bereit.
 
-00:01:24.704 --> 00:01:30.967
-ähnlich aussehender ESP32 S3 ist nicht dasselbe Gerät Der Tap
+00:01:14.367 --> 00:01:18.352 line:12.5% position:50% align:center
+Achte beim Kauf auf die Variante mit acht Megabyte Speicher.
 
-00:01:30.879 --> 00:01:36.317
-Dial ist batteriebetrieben Der ESP benötigt dagegen dauerhaft Strom
+00:01:18.992 --> 00:01:22.814 line:12.5% position:50% align:center
+Für die Einrichtung brauchst du ein USB-C-Datenkabel.
 
-00:01:36.229 --> 00:01:40.679
-über USB Für die Einrichtung brauchst du außerdem den Namen
+00:01:23.442 --> 00:01:27.464 line:12.5% position:50% align:center
+Ein reines Ladekabel versorgt den ESP zwar mit Strom,
 
-00:01:40.592 --> 00:01:46.729
-und das Passwort deines 2,4-Gigahertz-WLANs Ein reines USB-Ladekabel
+00:01:27.579 --> 00:01:30.389 line:12.5% position:50% align:center
+aber der Browser kann ihn damit nicht erkennen.
 
-00:01:46.642 --> 00:01:48.704
-kann keine Firmware übertragen
+00:01:32.658 --> 00:01:35.618 line:12.5% position:50% align:center
+Öffne Chrome oder Edge auf einem Computer.
 
-00:01:51.100 --> 00:01:55.700
-Öffne Chrome oder Edge auf deinem Computer Für diese Anleitung
+00:01:36.246 --> 00:01:39.196 line:12.5% position:50% align:center
+Schließe andere Programme und Browserfenster,
 
-00:01:55.612 --> 00:01:59.400
-verwenden wir den geprüften USB-Weg in diesen Browsern die
+00:01:39.221 --> 00:01:42.793 line:12.5% position:50% align:center
+die bereits auf den USB-Anschluss des Boards zugreifen.
 
-00:01:59.312 --> 00:02:04.325
-Installation am Smartphone wird hier nicht gezeigt Schließe serielle
+00:01:43.433 --> 00:01:47.031 line:12.5% position:50% align:center
+Halte den Namen und das Passwort deines WLANs bereit.
 
-00:02:04.238 --> 00:02:09.062
-Monitore und andere Browser-Tabs die den ESP bereits geöffnet haben
+00:01:47.671 --> 00:01:51.581 line:12.5% position:50% align:center
+Der ESP braucht ein Netz mit 2,4 Gigahertz.
 
-00:02:09.825 --> 00:02:14.162
-Computer ESP und Player müssen sich im Heimnetz erreichen können
+00:01:52.208 --> 00:01:56.431 line:12.5% position:50% align:center
+Deine Audiogeräte müssen im selben Heimnetz erreichbar sein.
 
-00:02:14.925 --> 00:02:20.388
-Ein isoliertes Gastnetz ist ungeeignet Die spätere Konfiguration im
+00:01:57.058 --> 00:02:00.931 line:12.5% position:50% align:center
+Ein isoliertes Gastnetz verhindert oft die Gerätesuche.
 
-00:02:20.300 --> 00:02:23.088
-Heimnetz kannst du auch vom Smartphone aus öffnen
+00:02:03.200 --> 00:02:05.825 line:12.5% position:50% align:center
+Auf der DialCaptain-Projektseite findest
 
-00:02:25.475 --> 00:02:29.100
-Auf einem fabrikneuen ESP gibt es noch nichts zu sichern
+00:02:05.850 --> 00:02:09.098 line:12.5% position:50% align:center
+du den Knopf für die Vorschau des USB-Installers.
 
-00:02:29.862 --> 00:02:33.850
-Ist Dial Captain bereits eingerichtet exportiere zuerst die
+00:02:09.725 --> 00:02:13.148 line:12.5% position:50% align:center
+Wechsle dort zwischen Update und Neuinstallation.
 
-00:02:33.762 --> 00:02:38.188
-Einstellungen über seine Gerätewebseite oder den USB-Assistenten
+00:02:13.775 --> 00:02:16.375 line:12.5% position:50% align:center
+Die Erklärung unter der Auswahl zeigt,
 
-00:02:38.962 --> 00:02:43.212
-Eine vollständige Löschung entfernt auch WLAN Tastenbelegung und
+00:02:16.400 --> 00:02:18.360 line:12.5% position:50% align:center
+was mit deinen Daten passiert.
 
-00:02:43.125 --> 00:02:48.662
-Tap-Dial-Kopplung Die Sicherungsdatei gehört zu genau diesem ESP und
+00:02:19.000 --> 00:02:20.860 line:12.5% position:50% align:center
+Solange du das Schloss siehst,
 
-00:02:48.575 --> 00:02:54.800
-enthält private Zugangsdaten Bewahre sie auf deinem Computer auf Wir
+00:02:20.925 --> 00:02:23.772 line:12.5% position:50% align:center
+kannst du kein Gerät prüfen oder beschreiben.
 
-00:02:54.712 --> 00:02:59.225
-zeigen die Wiederherstellung später Ein Firmware-Update ist kein
+00:02:24.412 --> 00:02:26.535 line:12.5% position:50% align:center
+Das liegt nicht an deinem Kabel.
 
-00:02:59.138 --> 00:03:02.438
-Grund den Tap Dial vorsorglich zurückzusetzen
+00:02:27.175 --> 00:02:28.838 line:12.5% position:50% align:center
+Für die nächsten Schritte zeige
 
-00:03:04.850 --> 00:03:09.788
-Beginne auf der Dial-Captain-Projektseite bei GitHub Dort findest du
+00:02:28.862 --> 00:02:31.572 line:12.5% position:50% align:center
+ich dir den Assistenten mit Beispieldaten.
 
-00:03:09.700 --> 00:03:14.650
-die Anleitung und den Einstieg zur USB-Installation Wichtig zum
+00:02:33.825 --> 00:02:37.922 line:12.5% position:50% align:center
+Bei einem fabrikneuen Board kannst du dieses Kapitel überspringen.
 
-00:03:14.562 --> 00:03:18.075
-Stand dieses Videos Ein öffentlicher Firmware-Release und
+00:02:38.562 --> 00:02:41.862 line:12.5% position:50% align:center
+Hast du schon einen eingerichteten DialCaptain,
 
-00:03:17.988 --> 00:03:22.962
-Online-Installer sind noch nicht freigegeben Die folgenden Aufnahmen
+00:02:41.888 --> 00:02:44.198 line:12.5% position:50% align:center
+pausiere zuerst die Wiedergabe.
 
-00:03:22.875 --> 00:03:26.762
-zeigen den vorhandenen lokalen Entwicklungsinstaller damit du den
+00:02:44.838 --> 00:02:48.460 line:12.5% position:50% align:center
+Speichere offene Änderungen auf der Gerätewebseite.
 
-00:03:26.675 --> 00:03:30.912
-Ablauf kennenlernen kannst Eine Hinweisseite ist kein
+00:02:49.088 --> 00:02:52.088 line:12.5% position:50% align:center
+Öffne dort den Bereich „Sichern und wiederherstellen“
 
-00:03:30.825 --> 00:03:35.838
-Installationsfehler Sobald der öffentliche Installer freigegeben ist
+00:02:52.112 --> 00:02:54.398 line:12.5% position:50% align:center
+und wähle „Einstellungen exportieren“.
 
-00:03:35.975 --> 00:03:40.775
-erfolgt der Einstieg über die Projektseite Das Video veröffentlicht
+00:02:55.025 --> 00:02:58.472 line:12.5% position:50% align:center
+Bewahre die heruntergeladene Datei privat auf.
 
-00:03:40.688 --> 00:03:42.162
-selbst keine Firmware
+00:02:59.112 --> 00:03:03.622 line:12.5% position:50% align:center
+Sie enthält auch die WLAN-Daten und die Zuordnung deines Tap Dial.
 
-00:03:44.558 --> 00:03:49.508
-Verbinde nur den vorgesehenen ESP32 C6 per USB mit dem
+00:03:04.250 --> 00:03:07.110 line:12.5% position:50% align:center
+Verwende sie nur auf demselben ESP.
 
-00:03:49.421 --> 00:03:54.921
-Computer Trenne andere ESP-Boards vorübergehend vom Computer damit
+00:03:09.367 --> 00:03:12.264 line:12.5% position:50% align:center
+Verbinde den ESP mit dem Computer.
 
-00:03:54.833 --> 00:03:59.683
-du sie nicht verwechselst Ein direkter USB-Port ist bei Problemen
+00:03:12.904 --> 00:03:15.879 line:12.5% position:50% align:center
+Wenn du mehrere ähnliche Boards angeschlossen hast,
 
-00:03:59.596 --> 00:04:03.333
-besser als ein Hub Merke dir die Lage der beiden
+00:03:15.904 --> 00:03:18.814 line:12.5% position:50% align:center
+prüfe genau, welches du einrichten willst.
 
-00:04:03.246 --> 00:04:07.958
-kleinen Taster BOOT und RESET auf deinem Board Ihre Position
+00:03:19.454 --> 00:03:21.604 line:12.5% position:50% align:center
+Im Zweifel ziehe den vorgesehenen
 
-00:04:07.871 --> 00:04:12.671
-kann je nach Platinenvariante abweichen Die Darstellung hier ist
+00:03:21.629 --> 00:03:24.539 line:12.5% position:50% align:center
+ESP kurz ab und stecke ihn wieder an.
 
-00:04:12.583 --> 00:04:16.121
-eine Erklärung ihrer Funktion keine maßstabsgetreue
+00:03:25.167 --> 00:03:28.714 line:12.5% position:50% align:center
+So erkennst du später den richtigen Anschluss in der Liste.
 
-00:04:16.033 --> 00:04:17.421
-Bestückungszeichnung
+00:03:29.342 --> 00:03:33.127 line:12.5% position:50% align:center
+Achte während der Installation auf eine stabile Stromversorgung.
 
-00:04:19.808 --> 00:04:23.696
-Für die erste Installation kann der manuelle Downloadmodus nötig
+00:03:35.408 --> 00:03:37.856 line:12.5% position:50% align:center
+Der Assistent hat zwei Bereiche.
 
-00:04:23.608 --> 00:04:30.583
-sein Der ESP bleibt am USB-Kabel Halte BOOT gedrückt Drücke
+00:03:38.483 --> 00:03:42.393 line:12.5% position:50% align:center
+Unter „Firmware über USB“ wählst du die Installationsart.
 
-00:04:30.496 --> 00:04:35.183
-zusätzlich RESET einmal kurz und lasse RESET wieder los Lasse
+00:03:43.021 --> 00:03:45.808 line:12.5% position:50% align:center
+Zum Aktualisieren eines kompatiblen Geräts
 
-00:04:35.096 --> 00:04:40.421
-danach BOOT los Öffne anschließend die USB-Auswahl im Browser erneut
+00:03:45.833 --> 00:03:48.181 line:12.5% position:50% align:center
+bleibt die erste Option ausgewählt.
 
-00:04:41.183 --> 00:04:44.958
-Während die Firmware geschrieben wird drückst du keine der Tasten
+00:03:48.821 --> 00:03:51.593 line:12.5% position:50% align:center
+Für ein neues Board nimmst du die zweite.
 
-00:04:45.721 --> 00:04:49.346
-Anders als beim runden Roon Pilot wird bei diesem separaten
+00:03:52.233 --> 00:03:55.546 line:12.5% position:50% align:center
+Läuft DialCaptain bereits und du möchtest nur das WLAN
 
-00:04:49.258 --> 00:04:53.546
-C6-Board kein zweiter Prozessor durch Drehen des USB-Steckers
+00:03:55.571 --> 00:03:59.981 line:12.5% position:50% align:center
+oder den Roon Server wechseln, gehe direkt zu „Einrichtung starten“.
 
-00:04:53.458 --> 00:04:54.346
-ausgewählt
+00:04:00.608 --> 00:04:03.156 line:12.5% position:50% align:center
+Dafür musst du keine Firmware schreiben.
 
-00:04:56.725 --> 00:05:01.150
-Wähle im lokalen Installer Firmware installieren oder aktualisieren
+00:04:05.408 --> 00:04:08.658 line:12.5% position:50% align:center
+Bei „Nur Firmware aktualisieren“ bleiben das WLAN,
 
-00:05:01.925 --> 00:05:07.150
-Der Browser öffnet eine eigene Geräteauswahl Klicke den Eintrag des
+00:04:08.683 --> 00:04:13.131 line:12.5% position:50% align:center
+die Kopplung, die Profile und gelernte Infrarotbefehle erhalten.
 
-00:05:07.063 --> 00:05:12.088
-angeschlossenen ESP an und danach auf Verbinden Häufig heißt er
+00:04:13.758 --> 00:04:18.046 line:12.5% position:50% align:center
+Wähle „Gerät prüfen“. Der Assistent kontrolliert,
 
-00:05:12.000 --> 00:05:16.825
-USB JTAG oder Serial Debug Unit Unter Windows steht oft
+00:04:18.071 --> 00:04:21.093 line:12.5% position:50% align:center
+ob das vorhandene System zum Update passt.
 
-00:05:16.738 --> 00:05:21.638
-eine COM-Nummer dahinter Unter macOS sieht der Name anders aus
+00:04:21.733 --> 00:04:25.206 line:12.5% position:50% align:center
+Wird die Installation abgelehnt, lies den Grund.
 
-00:05:21.550 --> 00:05:26.525
-und es gibt keine Windows-COM-Nummer Namen und Nummern im Video
+00:04:25.846 --> 00:04:28.756 line:12.5% position:50% align:center
+Wechsle nicht einfach zur Neuinstallation,
 
-00:05:26.438 --> 00:05:30.863
-sind Beispiele Wenn du unsicher bist brich ab und prüfe
+00:04:28.821 --> 00:04:31.106 line:12.5% position:50% align:center
+denn dabei würdest du deine Daten löschen.
 
-00:05:30.775 --> 00:05:33.625
-durch Abziehen welcher Eintrag verschwindet
+00:04:33.367 --> 00:04:36.439 line:12.5% position:50% align:center
+Für ein neues Board wählst du „Neu installieren“.
 
-00:05:36.017 --> 00:05:41.117
-Nach der USB-Freigabe erscheint der Installationsdialog Wähle dort
+00:04:37.079 --> 00:04:40.114 line:12.5% position:50% align:center
+Damit richtest du den gesamten Speicher neu ein.
 
-00:05:41.029 --> 00:05:45.954
-Install Dial Captain Der Name und die angezeigte Version müssen
+00:04:40.754 --> 00:04:43.952 line:12.5% position:50% align:center
+Beim ersten Mal lässt du das Feld für die Sicherung leer.
 
-00:05:45.867 --> 00:05:51.467
-zum vorgesehenen Gerät passen Der Installer ist für den ESP32
+00:04:44.579 --> 00:04:47.604 line:12.5% position:50% align:center
+Wenn du denselben ESP neu einrichtest,
 
-00:05:51.379 --> 00:05:56.442
-C6 eingerichtet Wird ein anderer Chip gemeldet oder das Board
+00:04:47.629 --> 00:04:51.127 line:12.5% position:50% align:center
+kannst du hier seine aktuelle Sicherungsdatei auswählen.
 
-00:05:56.354 --> 00:06:00.142
-nicht unterstützt installiere nicht einfach eine beliebige andere
+00:04:51.754 --> 00:04:54.239 line:12.5% position:50% align:center
+Wähle anschließend „Gerät prüfen“.
 
-00:06:00.054 --> 00:06:05.517
-Firmware Schließe den Dialog und kontrolliere zuerst Board Kabel und
+00:04:54.867 --> 00:04:58.039 line:12.5% position:50% align:center
+Eine ausgewählte Datei wird lokal geprüft.
 
-00:06:05.429 --> 00:06:10.492
-ausgewählten USB-Port Die folgenden Dialoge können auch auf einer
+00:04:58.679 --> 00:05:00.692 line:12.5% position:50% align:center
+Sie wird erst nach dem Neustart
 
-00:06:10.404 --> 00:06:12.692
-deutschen Seite englisch beschriftet sein
+00:05:00.717 --> 00:05:03.264 line:12.5% position:50% align:center
+und deiner Bestätigung wiederhergestellt.
 
-00:06:15.058 --> 00:06:19.508
-Für eine saubere Neuinstallation wählst du Erase Device also Gerät
+00:05:05.533 --> 00:05:09.193 line:12.5% position:50% align:center
+Jetzt öffnet der Browser seine eigene Geräteauswahl.
 
-00:06:19.421 --> 00:06:24.458
-löschen und dann Next Damit werden vorhandene Daten im ESP
+00:05:09.821 --> 00:05:12.908 line:12.5% position:50% align:center
+Der ESP erscheint häufig als USB-Gerät
 
-00:06:24.371 --> 00:06:29.146
-entfernt Das betrifft auch ein bereits eingerichtetes WLAN und die
+00:05:12.933 --> 00:05:15.406 line:12.5% position:50% align:center
+mit dem Zusatz „Serial Debug Unit“.
 
-00:06:29.058 --> 00:06:33.271
-Kopplungsdaten des Tap Dial Auf einem neuen Board ist das
+00:05:16.033 --> 00:05:19.443 line:12.5% position:50% align:center
+Unter Windows kann dahinter eine COM-Nummer stehen.
 
-00:06:33.183 --> 00:06:37.833
-der klare Ausgangspunkt Bei einem bestehenden Gerät muss deine
+00:05:20.071 --> 00:05:23.618 line:12.5% position:50% align:center
+Markiere den Eintrag und klicke auf „Verbinden“.
 
-00:06:37.746 --> 00:06:42.658
-Sicherungsdatei vorher fertig sein Ohne Löschen kann ein passendes
+00:05:24.246 --> 00:05:28.218 line:12.5% position:50% align:center
+Auf dem Mac kann der Anschluss auch als USB-Modem erscheinen.
 
-00:06:42.571 --> 00:06:46.833
-Update Einstellungen erhalten das ist aber keine allgemeine Garantie
+00:05:28.846 --> 00:05:30.931 line:12.5% position:50% align:center
+Die Namen hier sind Beispiele.
 
-00:06:46.746 --> 00:06:49.208
-für jedes Firmware und Speicherlayout
+00:05:31.558 --> 00:05:36.556 line:12.5% position:50% align:center
+Wenn du unsicher bist, brich ab und prüfe das Kabel und das Gerät.
 
-00:06:51.600 --> 00:06:56.250
-Lies die letzte Bestätigung Kontrolliere noch einmal dass du
+00:05:38.825 --> 00:05:42.798 line:12.5% position:50% align:center
+Ist dein ESP erreichbar, überspringe diesen Schritt.
 
-00:06:56.163 --> 00:07:00.100
-wirklich Dial Captain auf dem richtigen C6-Board installieren
+00:05:43.412 --> 00:05:45.962 line:12.5% position:50% align:center
+Falls ein neues Board nicht antwortet,
 
-00:07:00.013 --> 00:07:06.000
-möchtest Klicke erst dann auf Install Halte das USB-Kabel während
+00:05:45.988 --> 00:05:49.798 line:12.5% position:50% align:center
+prüfe zuerst das Datenkabel und den USB-Anschluss.
 
-00:07:05.913 --> 00:07:10.813
-des gesamten Vorgangs eingesteckt Schließe das Browserfenster nicht
+00:05:50.425 --> 00:05:52.872 line:12.5% position:50% align:center
+Lass den ESP angeschlossen.
 
-00:07:10.725 --> 00:07:15.288
-und lasse den Computer nicht schlafen Der gezeigte Fortschritt im
+00:05:53.500 --> 00:05:55.585 line:12.5% position:50% align:center
+Halte die Taste BOOT gedrückt.
 
-00:07:15.200 --> 00:07:20.000
-Video ist verkürzt Du musst keine Dateien auswählen keine
+00:05:56.212 --> 00:05:59.560 line:12.5% position:50% align:center
+Drücke kurz RESET und lasse RESET wieder los.
 
-00:07:19.913 --> 00:07:23.388
-Speicheradressen eingeben und keine Entwicklungsumgebung
+00:06:00.188 --> 00:06:02.410 line:12.5% position:50% align:center
+Halte BOOT dabei weiter gedrückt.
 
-00:07:23.300 --> 00:07:24.225
-installieren
+00:06:03.038 --> 00:06:05.085 line:12.5% position:50% align:center
+Jetzt lässt du auch BOOT los.
 
-00:07:26.642 --> 00:07:30.554
-Der Installer bereitet das Board vor löscht bei gewählter Option
+00:06:05.712 --> 00:06:08.922 line:12.5% position:50% align:center
+Warte, bis der Computer das Board erkennt.
 
-00:07:30.467 --> 00:07:34.654
-den Speicher und schreibt die Firmware Der Prozentwert kann
+00:06:09.550 --> 00:06:12.198 line:12.5% position:50% align:center
+Starte die Geräteprüfung erneut.
 
-00:07:34.567 --> 00:07:38.404
-zwischendurch stehen bleiben Warte auf die ausdrückliche
+00:06:14.492 --> 00:06:19.127 line:12.5% position:50% align:center
+Die Geräteprüfung startet den ESP kurz im Installationsmodus.
 
-00:07:38.317 --> 00:07:43.154
-Abschlussmeldung Hundert Prozent allein sind noch kein Grund das
+00:06:19.754 --> 00:06:22.602 line:12.5% position:50% align:center
+Bis hierher wurde keine Firmware geschrieben.
 
-00:07:43.067 --> 00:07:48.254
-Kabel abzuziehen Wenn der Browser einen Fehler meldet notiere den
+00:06:23.229 --> 00:06:25.304 line:12.5% position:50% align:center
+Prüfe die installierte Version,
 
-00:07:48.167 --> 00:07:53.154
-genauen Text Prüfe Kabel direkten USB-Anschluss und den
+00:06:25.329 --> 00:06:28.664 line:12.5% position:50% align:center
+die Zielfirmware und die angezeigte Aktion.
 
-00:07:53.067 --> 00:07:58.579
-Downloadmodus bevor du es erneut versuchst Eine Videoanimation ist
+00:06:29.304 --> 00:06:33.589 line:12.5% position:50% align:center
+Für ein Update mit Datenerhalt muss die Speicheraufteilung passen.
 
-00:07:58.492 --> 00:08:01.604
-natürlich kein Nachweis eines echten Flashvorgangs
+00:06:34.229 --> 00:06:37.552 line:12.5% position:50% align:center
+Stimmt alles, wähle „Firmware aktualisieren“.
 
-00:08:03.975 --> 00:08:07.775
-Nach dem erfolgreichen Abschluss schließt du den Installationsdialog
+00:06:38.192 --> 00:06:39.814 line:12.5% position:50% align:center
+Andernfalls brich ab.
 
-00:08:08.538 --> 00:08:13.200
-Damit wird der USB-Port für den nächsten Schritt freigegeben BOOT
+00:06:40.442 --> 00:06:43.154 line:12.5% position:50% align:center
+Nach neunzig Sekunden ohne Bestätigung musst
 
-00:08:13.113 --> 00:08:17.938
-muss jetzt losgelassen sein Wenn das Board im Downloadmodus bleibt
+00:06:43.179 --> 00:06:45.327 line:12.5% position:50% align:center
+du die Geräteprüfung wiederholen.
 
-00:08:18.025 --> 00:08:22.738
-drücke RESET einmal kurz ohne BOOT zu halten Warte einen
+00:06:47.617 --> 00:06:51.602 line:12.5% position:50% align:center
+Bei einer Neuinstallation erscheint eine zusätzliche Warnung.
 
-00:08:22.650 --> 00:08:27.938
-Moment bis die neue Firmware gestartet ist Der USB-Eintrag kann
+00:06:52.242 --> 00:06:56.277 line:12.5% position:50% align:center
+Auf einem neuen Board kann die bisherige Version unbekannt sein.
 
-00:08:27.850 --> 00:08:32.488
-dabei kurz verschwinden und wieder auftauchen Es ist nicht nötig
+00:06:56.904 --> 00:07:00.277 line:12.5% position:50% align:center
+Prüfe, ob du das richtige Board gewählt hast.
 
-00:08:32.575 --> 00:08:36.038
-das WLAN erst mit einem anderen Programm einzurichten
+00:07:00.904 --> 00:07:02.592 line:12.5% position:50% align:center
+Das Häkchen bestätigt,
 
-00:08:38.433 --> 00:08:43.333
-Klicke unter dem Installer auf Einrichtung starten Wähle denselben
+00:07:02.617 --> 00:07:05.564 line:12.5% position:50% align:center
+dass der gesamte Speicher gelöscht werden darf.
 
-00:08:43.246 --> 00:08:47.596
-ESP noch einmal in der USB-Auswahl und bestätige die Verbindung
+00:07:06.204 --> 00:07:09.614 line:12.5% position:50% align:center
+Fehlt dir noch eine wichtige Sicherung, brich hier ab.
 
-00:08:48.358 --> 00:08:52.333
-Das ist beabsichtigt Zuerst hat der Installer den Port benutzt
+00:07:10.242 --> 00:07:12.917 line:12.5% position:50% align:center
+Nur wenn du wirklich neu beginnen möchtest,
 
-00:08:52.496 --> 00:08:56.133
-jetzt spricht der Einrichtungsassistent mit der laufenden Firmware
+00:07:12.942 --> 00:07:15.089 line:12.5% position:50% align:center
+wähle „Löschen und installieren“.
 
-00:08:56.896 --> 00:09:00.346
-Bleibt die Verbindung blockiert prüfe ob der alte
+00:07:15.729 --> 00:07:19.214 line:12.5% position:50% align:center
+Diesen Schritt brauchst du bei einem normalen Update nicht.
 
-00:09:00.258 --> 00:09:05.608
-Installationsdialog oder ein serieller Monitor noch geöffnet ist Für
+00:07:21.450 --> 00:07:24.200 line:12.5% position:50% align:center
+Nach deiner Bestätigung prüft der Assistent noch
 
-00:09:05.521 --> 00:09:08.533
-diesen Schritt braucht der ESP noch kein WLAN und du
+00:07:24.225 --> 00:07:27.348 line:12.5% position:50% align:center
+einmal das Gerät und die Installationsdateien.
 
-00:09:08.446 --> 00:09:11.908
-musst auch kein besonderes Setup-Netz am Computer auswählen
+00:07:27.988 --> 00:07:29.998 line:12.5% position:50% align:center
+Jetzt schreibt er die Firmware.
 
-00:09:14.308 --> 00:09:18.858
-Jetzt hast du zwei Wege Bei der allerersten Einrichtung wählst
+00:07:30.638 --> 00:07:32.850 line:12.5% position:50% align:center
+Lass die Stromversorgung angeschlossen
 
-00:09:18.771 --> 00:09:23.533
-du Neu einrichten Hast du eine Sicherungsdatei von genau diesem
+00:07:32.875 --> 00:07:34.972 line:12.5% position:50% align:center
+und drücke keine Taste am Board.
 
-00:09:23.446 --> 00:09:27.621
-ESP kannst du stattdessen Sicherung wiederherstellen wählen schon
+00:07:35.612 --> 00:07:39.322 line:12.5% position:50% align:center
+Anschließend liest der Assistent die Daten zur Kontrolle zurück.
 
-00:09:27.533 --> 00:09:32.483
-bevor WLAN eingerichtet ist Wir gehen zunächst den neuen Weg durch
+00:07:39.962 --> 00:07:41.925 line:12.5% position:50% align:center
+Warte auf die Erfolgsmeldung,
 
-00:09:33.246 --> 00:09:37.933
-Der Restore wird in einem eigenen Kapitel erklärt Ein Backup
+00:07:41.950 --> 00:07:44.335 line:12.5% position:50% align:center
+auch wenn der Balken schon voll aussieht.
 
-00:09:37.846 --> 00:09:41.746
-von einem anderen ESP ist nicht der richtige Weg einen zweiten
+00:07:44.962 --> 00:07:47.235 line:12.5% position:50% align:center
+Der ESP startet neu.
 
-00:09:41.658 --> 00:09:45.521
-Controller zu klonen oder einen Tap Dial gleichzeitig an zwei
+00:07:47.862 --> 00:07:51.522 line:12.5% position:50% align:center
+Warte kurz, bis der Computer ihn wieder erkennt.
 
-00:09:45.433 --> 00:09:46.733
-Geräte zu koppeln
+00:07:53.783 --> 00:07:55.656 line:12.5% position:50% align:center
+Hast du nur aktualisiert,
 
-00:09:49.100 --> 00:09:53.950
-Der Assistent sucht nach WLANs in Reichweite des ESP Öffne
+00:07:55.683 --> 00:07:58.931 line:12.5% position:50% align:center
+kannst du mit deinem bisherigen Profil weiterarbeiten.
 
-00:09:53.863 --> 00:09:59.613
-die Liste und wähle dein eigenes 2,4-Gigahertz-Netz aus Verwechsle
+00:07:59.558 --> 00:08:01.871 line:12.5% position:50% align:center
+Auf einem neuen Gerät klickst du nach dem
 
-00:09:59.525 --> 00:10:02.750
-es nicht mit einem ähnlich benannten Nachbarnetz oder einem
+00:08:01.896 --> 00:08:04.031 line:12.5% position:50% align:center
+Neustart auf „Einrichtung starten“.
 
-00:10:02.663 --> 00:10:08.275
-isolierten Gastnetz Wird dein WLAN nicht angezeigt suche erneut oder
+00:08:04.658 --> 00:08:08.431 line:12.5% position:50% align:center
+Wähle bei Bedarf denselben ESP noch einmal aus.
 
-00:10:08.188 --> 00:10:13.788
-nutze die manuelle Eingabe des exakten Namens Wichtig Dein Computer
+00:08:09.071 --> 00:08:11.446 line:12.5% position:50% align:center
+Der Assistent bietet „Neu einrichten“
 
-00:10:13.700 --> 00:10:18.188
-bleibt im normalen Heimnetz Dial Captain erzeugt für diesen
+00:08:11.471 --> 00:08:13.556 line:12.5% position:50% align:center
+und „Sicherung wiederherstellen“ an.
 
-00:10:18.100 --> 00:10:23.213
-Einrichtungsweg kein eigenes Setup-WLAN Die Daten werden direkt über
+00:08:14.196 --> 00:08:16.246 line:12.5% position:50% align:center
+Ohne Sicherung nimmst du den ersten
 
-00:10:23.125 --> 00:10:25.925
-das USB-Kabel an den ESP übertragen
+00:08:16.271 --> 00:08:18.868 line:12.5% position:50% align:center
+Weg und springst im Video zum WLAN.
 
-00:10:28.308 --> 00:10:33.183
-Gib dein WLAN-Passwort ein Im Video verwenden wir ausschließlich
+00:08:19.496 --> 00:08:21.658 line:12.5% position:50% align:center
+Für eine vorhandene Datei zeige ich
 
-00:10:33.096 --> 00:10:38.246
-erfundene Beispieldaten Prüfe bei Bedarf mit Anzeigen ob du dich
+00:08:21.683 --> 00:08:24.206 line:12.5% position:50% align:center
+dir jetzt beide Einstiegsmöglichkeiten.
 
-00:10:38.158 --> 00:10:42.633
-vertippt hast und verdecke das Passwort danach wieder Wähle
+00:08:26.492 --> 00:08:29.789 line:12.5% position:50% align:center
+Hast du die Datei schon vor der Installation ausgewählt,
 
-00:10:42.546 --> 00:10:47.533
-Verbindung testen und speichern Die neuen Zugangsdaten werden erst
+00:08:29.854 --> 00:08:32.852 line:12.5% position:50% align:center
+klicke jetzt auf „Sicherung auf dem Gerät prüfen“.
 
-00:10:47.446 --> 00:10:51.083
-gespeichert wenn die Verbindung erfolgreich hergestellt wurde
+00:08:33.492 --> 00:08:37.129 line:12.5% position:50% align:center
+Ansonsten wählst du in der Einrichtung „Sicherung wiederherstellen“
 
-00:10:51.846 --> 00:10:57.108
-Scheitert der Test kontrolliere Namen Passwort und 2,4 Gigahertz
+00:08:37.154 --> 00:08:40.339 line:12.5% position:50% align:center
+und öffnest die passende Datei auf deinem Computer.
 
-00:10:57.883 --> 00:11:01.771
-Bereits gespeicherte Zugangsdaten werden durch einen erfolglosen
+00:08:40.979 --> 00:08:44.289 line:12.5% position:50% align:center
+Das funktioniert auch ohne eingerichtetes WLAN.
 
-00:11:01.683 --> 00:11:03.108
-Versuch nicht ersetzt
+00:08:44.917 --> 00:08:47.177 line:12.5% position:50% align:center
+Beide Wege führen zur Vorschau.
 
-00:11:05.475 --> 00:11:09.038
-Nach erfolgreicher WLAN-Verbindung kannst du einen Roon Server
+00:08:47.817 --> 00:08:49.992 line:12.5% position:50% align:center
+Prüfe Profil, WLAN,
 
-00:11:08.950 --> 00:11:13.963
-auswählen oder direkt die Gerätewebseite öffnen Für Blu OS und
+00:08:50.017 --> 00:08:53.789 line:12.5% position:50% align:center
+Kopplung und die Anzahl gelernter Infrarotbefehle.
 
-00:11:13.875 --> 00:11:16.700
-WiiM brauchst du keine Freigabe in Roon und kannst die
+00:08:54.417 --> 00:08:56.227 line:12.5% position:50% align:center
+Noch ist nichts übernommen.
 
-00:11:16.613 --> 00:11:21.325
-Serverwahl überspringen Merke dir die vom Assistenten angezeigte
+00:08:58.492 --> 00:09:01.617 line:12.5% position:50% align:center
+Ist die Vorschau korrekt, bestätige das Ersetzen
 
-00:11:21.238 --> 00:11:25.600
-Geräteadresse Sie stammt von deinem Router und ist bei dir
+00:09:01.642 --> 00:09:05.214 line:12.5% position:50% align:center
+der Einstellungen und wähle „Wiederherstellung vorbereiten“.
 
-00:11:25.513 --> 00:11:33.113
-anders als im Video Die bekannte Adresse 192 Punkt 168 Punkt 4 Punkt
+00:09:05.854 --> 00:09:09.839 line:12.5% position:50% align:center
+Erst mit „Jetzt neu starten“ übernimmt der ESP die Daten.
 
-00:11:33.025 --> 00:11:37.063
-1 aus anderen Geräte-Anleitungen wird bei dieser USB-Einrichtung
+00:09:10.467 --> 00:09:13.702 line:12.5% position:50% align:center
+Unterbrich währenddessen nicht die Stromversorgung.
 
-00:11:36.975 --> 00:11:38.013
-nicht verwendet
+00:09:14.329 --> 00:09:16.379 line:12.5% position:50% align:center
+War deine Kopplung enthalten,
 
-00:11:40.392 --> 00:11:45.642
-Wähle im Assistenten Webkonfiguration aktivieren Sobald der Dienst
+00:09:16.404 --> 00:09:19.764 line:12.5% position:50% align:center
+wecke den Tap Dial anschließend ganz normal auf.
 
-00:11:45.554 --> 00:11:52.054
-bereit ist erscheint Webkonfiguration öffnen Klicke darauf Der neue
+00:09:20.404 --> 00:09:22.214 line:12.5% position:50% align:center
+Setze ihn nicht zurück.
 
-00:11:51.967 --> 00:11:56.604
-Tab zeigt die Webseite des ESP nicht eine Cloud-Konfiguration
+00:09:22.842 --> 00:09:26.314 line:12.5% position:50% align:center
+Waren auch die WLAN-Daten enthalten und stimmen noch,
 
-00:11:57.367 --> 00:12:01.504
-Computer oder Smartphone müssen diesen ESP im Heimnetz erreichen
+00:09:26.342 --> 00:09:28.927 line:12.5% position:50% align:center
+kannst du gleich zur Gerätewebseite gehen.
 
-00:12:01.417 --> 00:12:06.692
-können Während der Webserver aktiv ist blinkt die RGB-LED auf
+00:09:31.200 --> 00:09:34.522 line:12.5% position:50% align:center
+Für eine neue Einrichtung wählst du „Neu einrichten“.
 
-00:12:06.604 --> 00:12:11.579
-dem Board sanft bernsteinfarben Das Öffnen funktioniert auch wenn
+00:09:35.150 --> 00:09:38.835 line:12.5% position:50% align:center
+Der ESP sucht nach den WLANs in seiner Umgebung.
 
-00:12:11.492 --> 00:12:14.567
-noch gar kein Tap Dial gekoppelt und kein Roon Server
+00:09:39.462 --> 00:09:42.285 line:12.5% position:50% align:center
+Wähle dein eigenes Netzwerk aus der Liste.
 
-00:12:14.479 --> 00:12:15.579
-ausgewählt ist
+00:09:42.912 --> 00:09:46.560 line:12.5% position:50% align:center
+Für ein verborgenes Netz kannst du den Namen selbst eingeben.
 
-00:12:17.975 --> 00:12:22.300
-Gehe zum Abschnitt Philips Hue Tap Dial koppeln Bei einem
+00:09:47.188 --> 00:09:51.210 line:12.5% position:50% align:center
+Dein Computer bleibt dabei mit deinem normalen Heimnetz verbunden.
 
-00:12:22.213 --> 00:12:26.888
-neuen Gerät ist noch kein Regler zugeordnet Klicke auf Tap
+00:09:51.838 --> 00:09:54.700 line:12.5% position:50% align:center
+Du brauchst weder ein separates Einrichtungsnetz
 
-00:12:26.800 --> 00:12:31.225
-Dial erstmals koppeln Die Suche ist nun für drei Minuten
+00:09:54.725 --> 00:09:57.060 line:12.5% position:50% align:center
+noch eine feste Einrichtungsadresse.
 
-00:12:31.138 --> 00:12:35.900
-geöffnet Lege den vorgesehenen Tap Dial nah an den ESP
+00:09:59.325 --> 00:10:01.435 line:12.5% position:50% align:center
+Gib das WLAN-Passwort ein.
 
-00:12:36.663 --> 00:12:39.475
-Du brauchst dafür weder eine Hue Bridge noch einen bereits
+00:10:02.062 --> 00:10:04.685 line:12.5% position:50% align:center
+Achte auf Groß- und Kleinschreibung.
 
-00:12:39.388 --> 00:12:44.488
-gekoppelten Regler Das bloße Einschalten des ESP öffnet die Kopplung
+00:10:05.312 --> 00:10:08.272 line:12.5% position:50% align:center
+Klicke auf „Verbindung testen und speichern“.
 
-00:12:44.400 --> 00:12:48.950
-nicht dauerhaft Die Suche wird hier bewusst von dir gestartet
+00:10:08.912 --> 00:10:11.748 line:12.5% position:50% align:center
+Erst wenn sich der ESP verbinden kann,
 
-00:12:51.350 --> 00:12:54.250
-Bei einem neuen Tap Dial hältst du die Taste mit
+00:10:11.800 --> 00:10:14.235 line:12.5% position:50% align:center
+speichert er die neuen Zugangsdaten.
 
-00:12:54.163 --> 00:12:58.150
-einem Punkt etwa drei Sekunden gedrückt bis seine LED blinkt
+00:10:14.875 --> 00:10:18.912 line:12.5% position:50% align:center
+Nach erfolgreicher Verbindung siehst du die Netzwerkadresse des ESP.
 
-00:12:58.913 --> 00:13:02.150
-Der Browser sollte nun von Suchen zu Prüfen und Einrichten
+00:10:18.938 --> 00:10:21.210 line:12.5% position:50% align:center
+Notiere dir deine eigene Adresse.
 
-00:13:02.063 --> 00:13:06.750
-wechseln Drücke während dieser Einrichtung gelegentlich eine Taste
+00:10:21.850 --> 00:10:24.935 line:12.5% position:50% align:center
+Die Zahlen im Video sind nur ein Beispiel.
 
-00:13:06.663 --> 00:13:11.538
-kurz damit der batteriebetriebene Regler wach bleibt Während der
+00:10:27.200 --> 00:10:29.275 line:12.5% position:50% align:center
+Für die Roon-Steuerung wählst du hier
 
-00:13:11.450 --> 00:13:16.350
-Kopplung werden daraus keine Musikbefehle Ist dein Tap Dial schon
+00:10:29.300 --> 00:10:32.760 line:12.5% position:50% align:center
+deinen laufenden Server aus und speicherst die Auswahl.
 
-00:13:16.263 --> 00:13:20.288
-mit einer Hue Bridge oder einem anderen ESP gekoppelt beachte
+00:10:33.388 --> 00:10:35.138 line:12.5% position:50% align:center
+Fehlt er in der Liste,
 
-00:13:20.200 --> 00:13:21.800
-zuerst den nächsten Schritt
+00:10:35.162 --> 00:10:38.872 line:12.5% position:50% align:center
+suche erneut oder füge ihn über seine Adresse hinzu.
 
-00:13:24.183 --> 00:13:28.396
-Ein Tap Dial kann nur zu einem Zigbee-Netz gehören War
+00:10:39.500 --> 00:10:43.085 line:12.5% position:50% align:center
+Bei allen anderen Profilen überspringst du diesen Schritt.
 
-00:13:28.308 --> 00:13:31.696
-er vorher mit einer Hue Bridge oder einem anderen ESP
+00:10:43.712 --> 00:10:47.198 line:12.5% position:50% align:center
+Die Webkonfiguration ist auch ohne Roon verfügbar.
 
-00:13:31.608 --> 00:13:35.746
-gekoppelt setze nur diesen Regler zurück Halte SETUP auf seiner
+00:10:47.838 --> 00:10:51.072 line:12.5% position:50% align:center
+Wir richten zuerst gemeinsam den Tap Dial ein.
 
-00:13:35.658 --> 00:13:40.483
-Rückseite länger als zehn Sekunden Das hebt seine alte Kopplung
+00:10:51.712 --> 00:10:54.672 line:12.5% position:50% align:center
+Danach zeige ich dir die einzelnen Profile.
 
-00:13:40.396 --> 00:13:45.446
-auf Starte anschließend bei offener Suche mit Taste eins erneut
+00:10:56.908 --> 00:10:59.968 line:12.5% position:50% align:center
+Klicke auf „Webkonfiguration aktivieren“.
 
-00:13:46.208 --> 00:13:50.858
-Setze dafür nicht den ESP auf Werkseinstellungen zurück Beim
+00:11:00.608 --> 00:11:04.381 line:12.5% position:50% align:center
+Die LED am ESP blinkt jetzt bernsteinfarben.
 
-00:13:50.771 --> 00:13:54.708
-Wiederherstellen einer passenden Sicherung auf demselben ESP ist
+00:11:05.021 --> 00:11:08.156 line:12.5% position:50% align:center
+Klicke danach auf „Webkonfiguration öffnen“.
 
-00:13:54.621 --> 00:13:57.033
-dieser Regler-Reset nicht der normale Weg
+00:11:08.796 --> 00:11:13.281 line:12.5% position:50% align:center
+Der Browser lädt die Seite direkt von deinem ESP im Heimnetz.
 
-00:13:59.433 --> 00:14:03.946
-Warte bis die Webseite Fertig meldet Erst dann ist die
+00:11:13.908 --> 00:11:17.806 line:12.5% position:50% align:center
+Auf dieser Seite koppelst du den Regler und wählst deine Steuerung.
 
-00:14:03.858 --> 00:14:08.796
-Zuordnung gespeichert Die gezeigten Fortschrittszustände sind eine
+00:11:18.446 --> 00:11:20.696 line:12.5% position:50% align:center
+Du kannst dieselbe Adresse später auch
 
-00:14:08.708 --> 00:14:13.746
-Demonstration des Bedienablaufs Die vollständige Erstkopplung eines
+00:11:20.721 --> 00:11:23.356 line:12.5% position:50% align:center
+auf deinem Smartphone im Heimnetz öffnen.
 
-00:14:13.658 --> 00:14:17.221
-neuen Reglers ist in diesem Entwicklungsstand noch nicht physisch
+00:11:25.617 --> 00:11:28.502 line:12.5% position:50% align:center
+Du brauchst keinen bereits gekoppelten Regler,
 
-00:14:17.133 --> 00:14:21.596
-abgenommen Für denselben vorhandenen Regler gibt es Erneut
+00:11:28.592 --> 00:11:30.514 line:12.5% position:50% align:center
+um die Einrichtung zu starten.
 
-00:14:21.508 --> 00:14:26.246
-einrichten Ein anderer Tap Dial wird erst nach erfolgreicher
+00:11:31.142 --> 00:11:34.189 line:12.5% position:50% align:center
+Lege den Tap Dial neben den ESP.
 
-00:14:26.333 --> 00:14:31.071
-bestätigter Einrichtung übernommen Ein Abbruch oder Zeitablauf
+00:11:34.817 --> 00:11:37.442 line:12.5% position:50% align:center
+Im Abschnitt „Philips Hue Tap Dial koppeln“
 
-00:14:30.983 --> 00:14:35.821
-löscht keine bisherige Zuordnung Prüfe bei Problemen Batterie und
+00:11:37.467 --> 00:11:39.877 line:12.5% position:50% align:center
+wählst du „Tap Dial erstmals koppeln“.
 
-00:14:35.733 --> 00:14:38.471
-Wachzustand bevor du etwas zurücksetzt
+00:11:40.517 --> 00:11:42.739 line:12.5% position:50% align:center
+Die Suche läuft drei Minuten.
 
-00:14:40.850 --> 00:14:45.625
-Wähle unter Betriebsart was der Tap Dial steuern soll Roon
+00:11:43.379 --> 00:11:47.264 line:12.5% position:50% align:center
+Wechsle jetzt zum Regler und lass die Gerätewebseite offen,
 
-00:14:45.538 --> 00:14:50.088
-steuert eine Zone deines Roon Servers Blu OS steuert einen
+00:11:47.329 --> 00:11:49.464 line:12.5% position:50% align:center
+damit du den Fortschritt sehen kannst.
 
-00:14:50.000 --> 00:14:54.875
-Blu-OS-Player direkt WiiM steuert einen WiiM direkt über dessen
+00:11:51.742 --> 00:11:54.577 line:12.5% position:50% align:center
+Suche die Taste mit einem einzigen Punkt.
 
-00:14:54.788 --> 00:14:59.550
-lokale Schnittstelle Es läuft immer nur eine dieser Betriebsarten
+00:11:55.204 --> 00:11:57.877 line:12.5% position:50% align:center
+Halte sie etwa drei Sekunden gedrückt,
 
-00:15:00.313 --> 00:15:04.375
-Speichern aktiviert deine Auswahl ohne die anderen Profile zu
+00:11:57.942 --> 00:12:02.327 line:12.5% position:50% align:center
+bis die LED am Tap Dial blinkt. Lass dann los.
 
-00:15:04.288 --> 00:15:09.963
-löschen Die folgenden Kapitel zeigen alle drei Wege Du brauchst
+00:12:02.967 --> 00:12:06.829 line:12.5% position:50% align:center
+Sobald die Webseite zur Prüfung wechselt, drücke gelegentlich
 
-00:15:09.875 --> 00:15:13.513
-nur den Weg einzurichten den du gerade verwenden möchtest
+00:12:06.854 --> 00:12:11.089 line:12.5% position:50% align:center
+eine Taste kurz, damit der batteriebetriebene Regler wach bleibt.
 
-00:15:15.892 --> 00:15:19.454
-Für Roon wählst du in der Gerätewebseite die Betriebsart Roon
+00:12:11.729 --> 00:12:15.889 line:12.5% position:50% align:center
+Während der Kopplung sendet DialCaptain keine Musikbefehle.
 
-00:15:19.367 --> 00:15:25.367
-und speicherst Gehe im USB-Assistenten zur Roon-Serverwahl Wähle
+00:12:16.529 --> 00:12:20.314 line:12.5% position:50% align:center
+Wird dein Regler erkannt, überspringe den nächsten Schritt.
 
-00:15:25.279 --> 00:15:29.604
-deinen laufenden Server aus der Liste und speichere Falls die
+00:12:22.575 --> 00:12:26.085 line:12.5% position:50% align:center
+Ein Tap Dial kann nur zu einem Zigbee-Netz gehören.
 
-00:15:29.517 --> 00:15:33.342
-Suche leer bleibt prüfe zuerst ob der Server läuft und
+00:12:26.725 --> 00:12:31.472 line:12.5% position:50% align:center
+War er vorher mit einer Hue Bridge oder einem anderen ESP gekoppelt,
 
-00:15:33.254 --> 00:15:38.104
-im selben erreichbaren Netz ist Als Alternative kannst du seine
+00:12:31.550 --> 00:12:34.472 line:12.5% position:50% align:center
+musst du diese Zuordnung zum Wechseln lösen.
 
-00:15:38.017 --> 00:15:43.929
-Adresse mit dem üblichen API-Port 9330 prüfen Wähle nicht
+00:12:35.112 --> 00:12:37.500 line:12.5% position:50% align:center
+Halte dazu den kleinen SETUP-Taster
 
-00:15:43.842 --> 00:15:48.579
-versehentlich einen zweiten Server Ein anderer Server braucht seine
+00:12:37.525 --> 00:12:40.660 line:12.5% position:50% align:center
+auf der Rückseite länger als zehn Sekunden gedrückt.
 
-00:15:48.492 --> 00:15:51.554
-eigene Freigabe und eine neue Zonenauswahl
+00:12:41.288 --> 00:12:43.860 line:12.5% position:50% align:center
+Das entfernt die bisherige Kopplung.
 
-00:15:53.933 --> 00:15:59.108
-Öffne nun Roon dann Einstellungen und Erweiterungen Suche Dial
+00:12:44.500 --> 00:12:47.138 line:12.5% position:50% align:center
+Öffne die Suche erneut und halte die Taste
 
-00:15:59.021 --> 00:16:03.883
-Captain und klicke auf Aktivieren Danach öffnest du das Zahnrad
+00:12:47.162 --> 00:12:49.660 line:12.5% position:50% align:center
+mit einem Punkt etwa drei Sekunden.
 
-00:16:03.796 --> 00:16:08.783
-der Erweiterung Die Darstellung hier erklärt den Weg schematisch die
+00:12:50.300 --> 00:12:54.660 line:12.5% position:50% align:center
+Eine erfolgreich wiederhergestellte Kopplung lässt du unangetastet.
 
-00:16:08.696 --> 00:16:13.508
-genaue Anordnung kann je nach Roon-Version anders aussehen Im
+00:12:56.908 --> 00:13:00.131 line:12.5% position:50% align:center
+Auf die Suche folgen Prüfung und Einrichtung.
 
-00:16:13.421 --> 00:16:17.058
-USB-Assistenten kannst du mit Verbindung prüfen sehen ob die
+00:13:00.771 --> 00:13:03.656 line:12.5% position:50% align:center
+Warte, bis die Seite „Fertig“ meldet.
 
-00:16:16.971 --> 00:16:22.221
-Freigabe angekommen ist Die Lautstärke und Tasten werden im Zahnrad
+00:13:04.283 --> 00:13:06.718 line:12.5% position:50% align:center
+Jetzt ist der Regler zugeordnet.
 
-00:16:22.133 --> 00:16:25.633
-eingerichtet nicht auf der allgemeinen Gerätewebseite
+00:13:07.346 --> 00:13:11.206 line:12.5% position:50% align:center
+Der Batteriestand erscheint nach der ersten Batteriemeldung.
 
-00:16:28.017 --> 00:16:32.804
-Wähle deine Roon-Zone Stelle die Sprache der Erweiterung bei Bedarf
+00:13:11.846 --> 00:13:15.843 line:12.5% position:50% align:center
+Ein noch fehlender Wert ist kein Grund, erneut zu koppeln.
 
-00:16:32.717 --> 00:16:37.104
-auf Deutsch oder Englisch Sie ist unabhängig von der Sprache
+00:13:16.483 --> 00:13:19.893 line:12.5% position:50% align:center
+Möchtest du später denselben Regler neu einrichten,
 
-00:16:37.017 --> 00:16:40.879
-der Roon-App Empfindlichkeit und Schritte pro Rastung sind getrennte
+00:13:20.008 --> 00:13:22.618 line:12.5% position:50% align:center
+verwende die dafür vorgesehene Taste.
 
-00:16:40.792 --> 00:16:46.329
-Einstellungen Ein bis vier native Roon-Schritte sind möglich Bei
+00:13:23.246 --> 00:13:27.181 line:12.5% position:50% align:center
+„Anderen Tap Dial koppeln“ ist für einen Ersatzregler gedacht.
 
-00:16:46.242 --> 00:16:49.604
-einem Ausgang mit einem halben dB pro Schritt ergeben zwei
+00:13:29.450 --> 00:13:31.685 line:12.5% position:50% align:center
+In der Betriebsart legst du fest,
 
-00:16:49.517 --> 00:16:53.929
-Schritte ein dB pro Rastung Jede der vier Tasten kann
+00:13:31.775 --> 00:13:34.248 line:12.5% position:50% align:center
+welche Geräte der Tap Dial steuert.
 
-00:16:53.842 --> 00:16:57.617
-eine kurze und eine lange Aktion bekommen zum Beispiel Play
+00:13:34.888 --> 00:13:37.548 line:12.5% position:50% align:center
+Es gibt sechs Einzelprofile.
 
-00:16:57.729 --> 00:17:00.254
-Pause Vor Zurück oder Stumm
+00:13:38.175 --> 00:13:40.100 line:12.5% position:50% align:center
+Außerdem kannst du Wiedergabe
 
-00:17:02.642 --> 00:17:06.379
-Für jeden der drei Favoriten wählst du zuerst Roon-Playlist oder
+00:13:40.125 --> 00:13:42.985 line:12.5% position:50% align:center
+und Lautstärke auf zwei Geräte verteilen.
 
-00:17:06.292 --> 00:17:09.942
-Roon-Radiosender und dann den gewünschten Eintrag aus der Liste
+00:13:43.612 --> 00:13:46.998 line:12.5% position:50% align:center
+Die Auswahl im Formular allein schaltet noch nicht um.
 
-00:17:10.704 --> 00:17:15.504
-Radiosender stammen aus Meine Live-Radiosender Bei langen Listen
+00:13:47.638 --> 00:13:50.885 line:12.5% position:50% align:center
+Erst „Einstellungen speichern“ aktiviert das Profil.
 
-00:17:15.417 --> 00:17:19.954
-kannst du weiterblättern Ordne die Favoriten einer Taste zu und
+00:13:51.512 --> 00:13:54.198 line:12.5% position:50% align:center
+Die übrigen Belegungen bleiben erhalten.
 
-00:17:19.867 --> 00:17:24.917
-speichere alles Prüfe zuerst bei geringer Lautstärke einen einzelnen
+00:13:54.825 --> 00:13:58.585 line:12.5% position:50% align:center
+Wähle unter dem Video das Kapitel für dein Audiosystem.
 
-00:17:24.829 --> 00:17:29.667
-Tastendruck und eine kleine Drehung Die Statuszeile kann nach einer
+00:13:59.212 --> 00:14:03.235 line:12.5% position:50% align:center
+Danach geht es mit der Schnellwahl und dem Eingabetest weiter.
 
-00:17:29.579 --> 00:17:34.367
-Rückmeldung auch den Batteriestand des Tap Dial zeigen Ein fester
+00:14:05.492 --> 00:14:08.277 line:12.5% position:50% align:center
+Wähle die Betriebsart Roon und speichere.
 
-00:17:34.279 --> 00:17:37.242
-Roon-Ausgang ist möglicherweise nicht regelbar
+00:14:08.904 --> 00:14:12.827 line:12.5% position:50% align:center
+Hast du im USB-Assistenten noch keinen Server festgelegt,
 
-00:17:39.642 --> 00:17:42.992
-Für einen Blu-OS-Player wählst du auf der Gerätewebseite
+00:14:12.879 --> 00:14:15.152 line:12.5% position:50% align:center
+kehre zur Serverauswahl zurück.
 
-00:17:42.904 --> 00:17:48.292
-Blu-OS-Steuerung Die Suche zeigt erreichbare Geräte mit Namen Modell
+00:14:15.779 --> 00:14:19.227 line:12.5% position:50% align:center
+Wähle deinen Roon Server und speichere die Auswahl.
 
-00:17:48.204 --> 00:17:53.754
-und Adresse Wähle deinen Player bewusst aus Falls er fehlt
+00:14:19.854 --> 00:14:22.867 line:12.5% position:50% align:center
+Wenn du auf einen anderen Server wechselst, musst
 
-00:17:53.854 --> 00:17:57.717
-kannst du die Adresse manuell eintragen der übliche Port ist
+00:14:22.892 --> 00:14:26.827 line:12.5% position:50% align:center
+du die Erweiterung dort wieder aktivieren und deine Zone wählen.
 
-00:17:57.629 --> 00:18:02.767
-11000 Player prüfen und Presets laden bestätigt das Ziel und
+00:14:27.467 --> 00:14:30.202 line:12.5% position:50% align:center
+Die Tap-Dial-Kopplung bleibt erhalten.
 
-00:18:02.679 --> 00:18:07.092
-lädt seine gespeicherten Presets Dabei wird noch keine Musik
+00:14:32.450 --> 00:14:36.348 line:12.5% position:50% align:center
+Öffne in Roon die Einstellungen und gehe zu „Erweiterungen“.
 
-00:18:07.004 --> 00:18:11.792
-gestartet Der Modus gilt für Blu OS allgemein nicht nur
+00:14:36.988 --> 00:14:40.710 line:12.5% position:50% align:center
+Suche den Eintrag DialCaptain von Senior Coder.
 
-00:18:11.704 --> 00:18:13.492
-für ein bestimmtes NODE-Modell
+00:14:41.350 --> 00:14:43.110 line:12.5% position:50% align:center
+Klicke auf „Aktivieren“.
 
-00:18:15.892 --> 00:18:19.979
-Lege gewünschte Sender oder Playlists zuerst in der Blu-OS-App als
+00:14:43.750 --> 00:14:47.285 line:12.5% position:50% align:center
+Öffne anschließend das Zahnrad neben der Erweiterung.
 
-00:18:19.892 --> 00:18:25.617
-Presets an Wähle hier drei davon als Favoriten aus Ordne
+00:14:47.912 --> 00:14:51.810 line:12.5% position:50% align:center
+Hier legst du die Zone und die Tastenbelegung für Roon fest.
 
-00:18:25.529 --> 00:18:29.504
-kurze und lange Tastenaktionen zu und stelle die Empfindlichkeit
+00:14:54.075 --> 00:14:56.798 line:12.5% position:50% align:center
+Wähle zuerst die Sprache der Erweiterung.
 
-00:18:29.417 --> 00:18:32.979
-sowie ein halbes ein oder zwei dB pro Rastung ein
+00:14:57.425 --> 00:15:00.412 line:12.5% position:50% align:center
+Sie ist unabhängig von der Sprache deiner Roon-App.
 
-00:18:33.742 --> 00:18:38.692
-Speichere die Einstellungen Bei fest eingestelltem Ausgangspegel
+00:15:00.438 --> 00:15:03.260 line:12.5% position:50% align:center
+Wähle dann die Zone, in der du Musik hörst.
 
-00:18:38.604 --> 00:18:42.642
-bleibt der Ring ohne Wirkung Vor und Zurück hängen von
+00:15:03.900 --> 00:15:06.462 line:12.5% position:50% align:center
+Die Empfindlichkeit des Rings und die Schritte
 
-00:18:42.554 --> 00:18:47.042
-der aktuellen Quelle ab Dial Captain pflegt keine eigene
+00:15:06.488 --> 00:15:09.210 line:12.5% position:50% align:center
+pro Rastung lassen sich getrennt einstellen.
 
-00:18:46.954 --> 00:18:50.629
-Streamingbibliothek und verändert durch seine Lautstärkebefehle
+00:15:09.838 --> 00:15:12.510 line:12.5% position:50% align:center
+Roon erlaubt hier einen bis vier Schritte.
 
-00:18:50.542 --> 00:18:53.029
-nicht ausdrücklich weitere Gruppenmitglieder
+00:15:13.138 --> 00:15:15.635 line:12.5% position:50% align:center
+Die Einheit hängt vom Ausgang ab.
 
-00:18:55.433 --> 00:18:58.846
-Für WiiM legst du die gewünschten Inhalte zuerst in WiiM
+00:15:16.262 --> 00:15:20.298 line:12.5% position:50% align:center
+In unserem Beispiel entspricht ein Schritt einem halben Dezibel.
 
-00:18:58.758 --> 00:19:04.008
-Home als Presets an Wähle auf der Gerätewebseite WiiM-Steuerung und
+00:15:20.938 --> 00:15:22.625 line:12.5% position:50% align:center
+Mit zwei Schritten ändert eine
 
-00:19:03.921 --> 00:19:08.933
-den gefundenen Player Alternativ trägst du seine Adresse ein die
+00:15:22.650 --> 00:15:25.348 line:12.5% position:50% align:center
+Rastung die Lautstärke um ein Dezibel.
 
-00:19:08.846 --> 00:19:14.558
-lokale HTTPS-Schnittstelle nutzt normalerweise Port 443. Prüfe den
+00:15:27.617 --> 00:15:30.504 line:12.5% position:50% align:center
+Für jeden der drei Favoriten wählst du zuerst
 
-00:19:14.471 --> 00:19:19.183
-Player und lade seine Presets Bis zu zwölf Einträge können
+00:15:30.529 --> 00:15:33.564 line:12.5% position:50% align:center
+die Quelle und dann einen Eintrag aus der Liste.
 
-00:19:19.096 --> 00:19:25.271
-angezeigt werden Drei davon werden deine Favoriten Ordne sie kurzen
+00:15:34.204 --> 00:15:36.829 line:12.5% position:50% align:center
+Für Radiosender verwendet die Erweiterung
 
-00:19:25.183 --> 00:19:29.833
-oder langen Tastendrücken zu Welche Inhalte und Sprungbefehle
+00:15:36.854 --> 00:15:39.014 line:12.5% position:50% align:center
+„Meine Live-Radiosender“ in Roon.
 
-00:19:29.746 --> 00:19:32.621
-funktionieren hängt von Dienst und Quelle ab
+00:15:39.642 --> 00:15:42.167 line:12.5% position:50% align:center
+Lege zum Beispiel Favorit eins auf Taste
 
-00:19:35.017 --> 00:19:38.529
-Der Drehring für die eigene WiiM-Lautstärke ist bei einem neuen
+00:15:42.192 --> 00:15:44.802 line:12.5% position:50% align:center
+zwei und Favorit zwei auf Taste drei.
 
-00:19:38.442 --> 00:19:43.767
-Profil zunächst ausgeschaltet Aktiviere ihn nur wenn du genau diese
+00:15:45.442 --> 00:15:47.679 line:12.5% position:50% align:center
+Taste eins kann mit einem kurzen Druck
 
-00:19:43.679 --> 00:19:49.217
-Lautstärke steuern möchtest Wähle ein zwei oder fünf Prozentpunkte
+00:15:47.704 --> 00:15:50.264 line:12.5% position:50% align:center
+die Wiedergabe starten oder pausieren.
 
-00:19:49.129 --> 00:19:53.879
-pro Rastung und speichere Ein externer DAC wird dadurch nicht
+00:15:50.904 --> 00:15:53.477 line:12.5% position:50% align:center
+Speichere die Einstellungen in Roon.
 
-00:19:53.792 --> 00:19:58.867
-direkt geregelt Für eine Roon-Zone mit RME-Lautstärkeanbieter
+00:15:54.104 --> 00:15:57.702 line:12.5% position:50% align:center
+Probiere die Belegung zuerst bei geringer Lautstärke aus.
 
-00:19:58.779 --> 00:20:03.804
-verwendest du die Betriebsart Roon Die Ausgangskonfiguration in WiiM
+00:15:59.950 --> 00:16:03.375 line:12.5% position:50% align:center
+Für BluOS legst du deine Lieblingssender oder Playlists
 
-00:20:03.717 --> 00:20:08.779
-Home wird nicht automatisch geändert Beachte außerdem dass Stumm
+00:16:03.400 --> 00:16:06.335 line:12.5% position:50% align:center
+zunächst in der BluOS-App als Presets ab.
 
-00:20:08.692 --> 00:20:12.104
-laut WiiM-Schnittstelle auch bestehende Gruppenmitglieder betreffen
+00:16:06.975 --> 00:16:10.212 line:12.5% position:50% align:center
+Wähle auf der Gerätewebseite die BluOS-Steuerung
 
-00:20:12.017 --> 00:20:12.479
-kann
+00:16:10.238 --> 00:16:12.248 line:12.5% position:50% align:center
+und deinen Player aus der Liste.
 
-00:20:14.850 --> 00:20:19.488
-Im Alltag ist der Webserver normalerweise geschlossen Halte
+00:16:12.875 --> 00:16:16.785 line:12.5% position:50% align:center
+Fehlt er, suche erneut oder gib seine Adresse ein.
 
-00:20:19.400 --> 00:20:23.812
-standardmäßig Taste vier am Tap Dial mindestens acht Sekunden und
+00:16:17.412 --> 00:16:19.750 line:12.5% position:50% align:center
+Mit „Player prüfen und Presets laden“
 
-00:20:23.725 --> 00:20:29.200
-lasse los Die bernsteinfarbene LED zeigt Die Konfiguration ist
+00:16:19.775 --> 00:16:22.210 line:12.5% position:50% align:center
+rufst du die verfügbaren Einträge ab.
 
-00:20:29.112 --> 00:20:34.362
-erreichbar Derselbe extra lange Tastendruck schließt sie wieder ohne
+00:16:24.450 --> 00:16:27.150 line:12.5% position:50% align:center
+Wähle bis zu drei Presets und ordne sie
 
-00:20:34.275 --> 00:20:39.262
-eine normale Tastenaktion auszulösen Alternativ hältst du am
+00:16:27.175 --> 00:16:29.772 line:12.5% position:50% align:center
+den kurzen oder langen Tastendrücken zu.
 
-00:20:39.175 --> 00:20:43.575
-laufenden ESP BOOT drei Sekunden ohne RESET zu drücken oder
+00:16:30.400 --> 00:16:33.298 line:12.5% position:50% align:center
+Stelle ein, ob eine Rastung einem halben,
 
-00:20:43.488 --> 00:20:48.262
-öffnest den Zugang über USB Nach zehn Minuten ohne Bedienung
+00:16:33.362 --> 00:16:36.022 line:12.5% position:50% align:center
+einem oder zwei Dezibel entspricht.
 
-00:20:48.175 --> 00:20:53.900
-schließt die Webseite Verlängern gibt weitere zehn Minuten Die
+00:16:36.662 --> 00:16:39.212 line:12.5% position:50% align:center
+Ein fest eingestellter Ausgangspegel lässt
 
-00:20:53.812 --> 00:20:55.788
-Musiksteuerung läuft dabei weiter
+00:16:39.238 --> 00:16:40.848 line:12.5% position:50% align:center
+sich am Ring nicht ändern.
 
-00:20:58.183 --> 00:21:01.546
-Öffne Sichern und wiederherstellen und wähle Einstellungen
+00:16:41.462 --> 00:16:44.785 line:12.5% position:50% align:center
+Optional kannst du einen Höchstpegel eintragen.
 
-00:21:01.458 --> 00:21:06.583
-exportieren Dein Browser speichert eine JSON-Datei auf dem Computer
+00:16:45.425 --> 00:16:49.335 line:12.5% position:50% align:center
+Mit gesetzter Grenze erhöht DialCaptain die Lautstärke nur,
 
-00:21:07.346 --> 00:21:12.521
-Enthalten sind WLAN Roon-Freigabe und Zone Tasten und Favoriten alle
+00:16:49.388 --> 00:16:52.672 line:12.5% position:50% align:center
+wenn der Player einen aktuellen Dezibelwert meldet.
 
-00:21:12.433 --> 00:21:16.746
-Blu-OS und WiiM-Profile sowie die Tap-Dial und Zigbee-Daten für
+00:16:53.312 --> 00:16:55.810 line:12.5% position:50% align:center
+Speichere jetzt deine Einstellungen.
 
-00:21:16.658 --> 00:21:21.858
-denselben ESP Ungespeicherte Formularänderungen gehören nicht zum
+00:16:58.075 --> 00:17:00.622 line:12.5% position:50% align:center
+Lege deine Presets in WiiM Home an.
 
-00:21:21.771 --> 00:21:28.233
-Export Ein zusätzliches Passwort oder Cloudkonto ist nicht nötig Da
+00:17:01.250 --> 00:17:03.475 line:12.5% position:50% align:center
+Wähle dann auf der Gerätewebseite
 
-00:21:28.146 --> 00:21:32.083
-Zugangsdaten enthalten sind gehört die Datei nicht in öffentliche
+00:17:03.500 --> 00:17:06.198 line:12.5% position:50% align:center
+die WiiM-Steuerung und den passenden Player.
 
-00:21:31.996 --> 00:21:35.896
-Fehlerberichte Sichere sie vor einer vollständigen
+00:17:06.825 --> 00:17:09.898 line:12.5% position:50% align:center
+Prüfe den Player und lade seine Presets.
 
-00:21:35.808 --> 00:21:37.471
-USB-Neuinstallation
+00:17:10.537 --> 00:17:13.285 line:12.5% position:50% align:center
+Wähle drei davon für deine Tasten aus.
 
-00:21:39.850 --> 00:21:43.612
-Nach der Neuinstallation schließt du den Installer startest die
+00:17:13.925 --> 00:17:18.122 line:12.5% position:50% align:center
+Kurze und lange Tastendrücke lassen sich unabhängig belegen.
 
-00:21:43.525 --> 00:21:48.500
-USB-Einrichtung und wählst Sicherung wiederherstellen Nimm die Datei
+00:17:18.762 --> 00:17:22.372 line:12.5% position:50% align:center
+Ob der nächste oder vorherige Titel verfügbar ist,
 
-00:21:48.412 --> 00:21:54.550
-von genau diesem ESP Prüfe die Zusammenfassung Erst das bewusste
+00:17:22.438 --> 00:17:24.572 line:12.5% position:50% align:center
+hängt von der jeweiligen Quelle ab.
 
-00:21:54.462 --> 00:21:58.462
-Bestätigen und Vorbereiten speichert den Wiederherstellungsauftrag
+00:17:26.825 --> 00:17:29.725 line:12.5% position:50% align:center
+Möchtest du die Lautstärke direkt am WiiM ändern,
 
-00:21:59.225 --> 00:22:03.250
-Wähle anschließend Jetzt neu starten und lasse die Stromversorgung
+00:17:29.750 --> 00:17:33.422 line:12.5% position:50% align:center
+aktiviere ausdrücklich die Lautstärkeregelung am Drehring.
 
-00:22:03.162 --> 00:22:09.512
-bestehen Danach verbindest du USB bei Bedarf erneut Der vollständige
+00:17:34.050 --> 00:17:38.372 line:12.5% position:50% align:center
+Wähle einen, zwei oder fünf Prozentpunkte pro Rastung.
 
-00:22:09.425 --> 00:22:13.162
-Restore nach echtem Factory-Flash ist in diesem Entwicklungsstand
+00:17:39.012 --> 00:17:43.072 line:12.5% position:50% align:center
+Falls gewünscht, setze eine Obergrenze und speichere.
 
-00:22:13.075 --> 00:22:17.762
-noch nicht physisch abgenommen Dieser Film zeigt den vorgesehenen
+00:17:43.712 --> 00:17:46.348 line:12.5% position:50% align:center
+Die Option steuert den Player selbst.
 
-00:22:17.675 --> 00:22:21.800
-und im Assistenten vorhandenen Ablauf keine Release-Freigabe
+00:17:46.975 --> 00:17:51.285 line:12.5% position:50% align:center
+Bei festem Ausgangspegel prüfe die Einstellung in WiiM Home.
 
-00:22:24.183 --> 00:22:28.558
-Nach der Einrichtung brauchst du den Computer nicht mehr Versorge
+00:17:51.912 --> 00:17:55.810 line:12.5% position:50% align:center
+Starte deinen Test mit einer einzelnen Rastung nach links.
 
-00:22:28.471 --> 00:22:32.446
-den ESP mit einem geeigneten USB-Netzteil und lasse ihn im
+00:17:58.075 --> 00:18:00.950 line:12.5% position:50% align:center
+Für eine klassische Fernbedienung mit Infrarot
 
-00:22:32.358 --> 00:22:37.983
-WLAN Der Tap Dial bleibt an seiner Batterie Roon benötigt
+00:18:00.975 --> 00:18:03.335 line:12.5% position:50% align:center
+kannst du bis zu zehn Befehle lernen.
 
-00:22:37.896 --> 00:22:41.758
-weiterhin einen laufenden Roon Server Blu OS und WiiM werden
+00:18:03.962 --> 00:18:06.125 line:12.5% position:50% align:center
+Dafür brauchst du einen Empfänger zum
 
-00:22:41.671 --> 00:22:46.708
-direkt gesteuert Die geschlossene Webkonfiguration ist normal und
+00:18:06.150 --> 00:18:08.610 line:12.5% position:50% align:center
+Lernen und einen Sender zur Bedienung.
 
-00:22:46.621 --> 00:22:51.333
-bedeutet nicht dass der Controller offline ist Es gibt keinen
+00:18:09.238 --> 00:18:12.525 line:12.5% position:50% align:center
+Die vollständige Anleitung auf der Projektseite zeigt
 
-00:22:51.246 --> 00:22:56.333
-eigenen OTA-Updater Spätere Firmware-Updates erfolgen wieder über
+00:18:12.550 --> 00:18:17.798 line:12.5% position:50% align:center
+die vorgesehenen Module und ihre Anschlüsse am ESP32-C6.
 
-00:22:56.246 --> 00:23:00.158
-USB Behalte deshalb deine Sicherungsdatei
+00:18:18.438 --> 00:18:21.448 line:12.5% position:50% align:center
+Die Oberfläche zeige ich mit Beispieldaten.
 
-00:23:02.558 --> 00:23:08.183
-Kein USB-Gerät Prüfe Datenkabel direkten Port geschlossene Monitore
+00:18:22.075 --> 00:18:25.760 line:12.5% position:50% align:center
+Die Erprobung der Module am echten Gerät steht noch aus.
 
-00:23:08.096 --> 00:23:13.446
-und BOOT mit RESET Kein WLAN Prüfe Namen Passwort und
+00:18:27.992 --> 00:18:30.127 line:12.5% position:50% align:center
+Wähle die Infrarot-Steuerung.
 
-00:23:13.358 --> 00:23:19.621
-2,4 Gigahertz Keine Gerätewebseite Aktiviere zuerst den zeitlich
+00:18:30.767 --> 00:18:34.852 line:12.5% position:50% align:center
+Gib einem freien Platz den Namen „Lauter“ und klicke auf „Lernen“.
 
-00:23:19.533 --> 00:23:24.271
-begrenzten Server und verwende die tatsächliche IP Keine
+00:18:35.479 --> 00:18:38.317 line:12.5% position:50% align:center
+Richte die Originalfernbedienung aus zehn bis
 
-00:23:24.183 --> 00:23:29.008
-Musiksteuerung Prüfe aktive Betriebsart Player oder Roon-Zone und
+00:18:38.342 --> 00:18:41.639 line:12.5% position:50% align:center
+dreißig Zentimetern Entfernung auf den Empfänger.
 
-00:23:28.921 --> 00:23:34.708
-gespeicherte Tasten Keine Lautstärke Prüfe festen Ausgangspegel und
+00:18:42.279 --> 00:18:45.539 line:12.5% position:50% align:center
+Drücke die gewünschte Taste kurz und lasse sie los.
 
-00:23:34.621 --> 00:23:39.608
-bei WiiM die Ring-Option Notiere bei einem Fehler Version Schritt
+00:18:46.179 --> 00:18:48.242 line:12.5% position:50% align:center
+Warte auf die zweite Aufforderung
 
-00:23:39.521 --> 00:23:44.521
-und genauen Meldungstext Ein Werksreset ist nicht der erste Versuch
+00:18:48.267 --> 00:18:50.877 line:12.5% position:50% align:center
+und drücke dieselbe Taste erneut kurz.
 
-00:23:46.933 --> 00:23:50.796
-Das war der vollständige Weg durch Installation und Einrichtung von
+00:18:51.517 --> 00:18:55.677 line:12.5% position:50% align:center
+Stimmen beide Aufnahmen überein, wird der Befehl gespeichert.
 
-00:23:50.708 --> 00:23:56.208
-Dial Captain Du weißt jetzt wie USB-Auswahl und Downloadmodus
+00:18:56.317 --> 00:18:58.252 line:12.5% position:50% align:center
+Wiederhole das für „Leiser“.
 
-00:23:56.121 --> 00:24:00.608
-funktionieren wie du WLAN einrichtest den Tap Dial koppelst und
+00:18:58.879 --> 00:19:02.164 line:12.5% position:50% align:center
+Die Funktion „Testen“ sendet einen echten Befehl.
 
-00:24:00.521 --> 00:24:05.521
-deine Audiosteuerung auswählst Nutze die Kapitel um einzelne
+00:19:02.804 --> 00:19:06.089 line:12.5% position:50% align:center
+Stelle die Lautstärke dafür vorher niedrig ein.
 
-00:24:05.433 --> 00:24:09.746
-Schritte zu wiederholen Zur aktuellen Anleitung und zum
+00:19:08.367 --> 00:19:11.139 line:12.5% position:50% align:center
+Aktiviere den Ring für die Lautstärke.
 
-00:24:09.658 --> 00:24:13.608
-Freigabestand kommst du über den großen Knopf zur Projektseite unter
+00:19:11.779 --> 00:19:15.964 line:12.5% position:50% align:center
+Wähle für „Lauter“ und „Leiser“ zwei verschiedene gelernte Befehle.
 
-00:24:13.521 --> 00:24:17.733
-dem Video Viel Freude mit deinem eigenen Musikregler
+00:19:16.592 --> 00:19:19.064 line:12.5% position:50% align:center
+Beginne mit einem Schritt pro Rastung.
+
+00:19:19.692 --> 00:19:23.714 line:12.5% position:50% align:center
+Lege weitere Befehle auf die kurzen und langen Tastendrücke.
+
+00:19:24.354 --> 00:19:27.702 line:12.5% position:50% align:center
+Im Beispiel schaltet Taste eins den Verstärker stumm.
+
+00:19:28.329 --> 00:19:31.239 line:12.5% position:50% align:center
+Klicke zuerst auf „IR-Belegung speichern“.
+
+00:19:31.879 --> 00:19:34.904 line:12.5% position:50% align:center
+Aktiviere danach die Betriebsart mit „Einstellungen
+
+00:19:34.929 --> 00:19:37.252 line:12.5% position:50% align:center
+speichern“ ganz unten auf der Seite.
+
+00:19:39.533 --> 00:19:42.146 line:12.5% position:50% align:center
+Beim Profil RME Bridge regelt der Ring
+
+00:19:42.171 --> 00:19:44.693 line:12.5% position:50% align:center
+den aktiven Ausgang deines Wandlers.
+
+00:19:45.333 --> 00:19:48.243 line:12.5% position:50% align:center
+Du brauchst dafür weder Roon noch RoonPilot.
+
+00:19:48.883 --> 00:19:50.918 line:12.5% position:50% align:center
+Gib die Adresse der Bridge ein.
+
+00:19:51.558 --> 00:19:54.793 line:12.5% position:50% align:center
+Den Port kannst du in der Regel auf achtzig lassen.
+
+00:19:55.433 --> 00:19:59.993 line:12.5% position:50% align:center
+„Bridge prüfen“ liest den Zustand aus, ohne den Pegel zu verändern.
+
+00:20:00.633 --> 00:20:03.433 line:12.5% position:50% align:center
+Wähle die Schrittweite und bei Bedarf die begrenzte
+
+00:20:03.458 --> 00:20:05.656 line:12.5% position:50% align:center
+Beschleunigung für schnelles Drehen.
+
+00:20:07.950 --> 00:20:12.275 line:12.5% position:50% align:center
+Beim ersten Kontakt und nach einer neuen USB-Verbindung zum Wandler
+
+00:20:12.300 --> 00:20:16.998 line:12.5% position:50% align:center
+werden höhere Pegel einmalig auf minus sechzig Dezibel abgesenkt.
+
+00:20:17.625 --> 00:20:20.935 line:12.5% position:50% align:center
+Ein bereits leiserer Ausgang bleibt unverändert.
+
+00:20:21.562 --> 00:20:25.898 line:12.5% position:50% align:center
+Zusätzlich kannst du einen Höchstpegel für DialCaptain festlegen.
+
+00:20:26.538 --> 00:20:29.622 line:12.5% position:50% align:center
+Der aktuelle Wert am Wandler ist maßgeblich.
+
+00:20:30.250 --> 00:20:33.212 line:12.5% position:50% align:center
+Für die Tasten stehen unter anderem Stummschaltung,
+
+00:20:33.238 --> 00:20:35.848 line:12.5% position:50% align:center
+AutoDark und Ein oder Aus zur Wahl.
+
+00:20:36.475 --> 00:20:40.348 line:12.5% position:50% align:center
+Den Einschaltbefehl sendet der Infrarotsender der Bridge.
+
+00:20:40.988 --> 00:20:45.235 line:12.5% position:50% align:center
+Speichere die Einstellungen und prüfe zuerst eine Rastung leiser.
+
+00:20:47.492 --> 00:20:49.804 line:12.5% position:50% align:center
+Wähle die Sonos-Steuerung und suche
+
+00:20:49.829 --> 00:20:51.964 line:12.5% position:50% align:center
+den gewünschten Raum im Heimnetz.
+
+00:20:52.604 --> 00:20:57.002 line:12.5% position:50% align:center
+DialCaptain erkennt Geräte aus S eins und S zwei getrennt.
+
+00:20:57.629 --> 00:20:59.689 line:12.5% position:50% align:center
+Klicke auf „Gerät prüfen“.
+
+00:21:00.329 --> 00:21:02.117 line:12.5% position:50% align:center
+Bei einem fest eingestellten
+
+00:21:02.142 --> 00:21:04.827 line:12.5% position:50% align:center
+Ausgangspegel hat der Ring keine Wirkung.
+
+00:21:05.467 --> 00:21:07.539 line:12.5% position:50% align:center
+Wähle die Schritte pro Rastung.
+
+00:21:08.167 --> 00:21:12.339 line:12.5% position:50% align:center
+Standardmäßig änderst du die Lautstärke des ausgewählten Raums.
+
+00:21:12.979 --> 00:21:16.977 line:12.5% position:50% align:center
+Für die gesamte bestehende Gruppe setze das Häkchen darunter.
+
+00:21:17.604 --> 00:21:21.039 line:12.5% position:50% align:center
+DialCaptain erstellt oder trennt keine Gruppen.
+
+00:21:23.325 --> 00:21:25.225 line:12.5% position:50% align:center
+Wähle für jeden der drei Plätze
+
+00:21:25.250 --> 00:21:28.472 line:12.5% position:50% align:center
+Sonos-Favoriten oder gespeicherte Playlists.
+
+00:21:29.100 --> 00:21:32.810 line:12.5% position:50% align:center
+Klicke auf „Liste laden“ und wähle den gewünschten Eintrag.
+
+00:21:33.438 --> 00:21:36.275 line:12.5% position:50% align:center
+Bei Playlists beginnt „Anfügen und starten“
+
+00:21:36.300 --> 00:21:38.660 line:12.5% position:50% align:center
+mit dem ersten hinzugefügten Titel.
+
+00:21:39.288 --> 00:21:43.098 line:12.5% position:50% align:center
+„Nur anfügen“ lässt die aktuelle Wiedergabe weiterlaufen.
+
+00:21:43.725 --> 00:21:46.735 line:12.5% position:50% align:center
+Belege anschließend die Tasten und speichere.
+
+00:21:47.375 --> 00:21:49.675 line:12.5% position:50% align:center
+Fehlt beim Start die Rückmeldung,
+
+00:21:49.700 --> 00:21:52.960 line:12.5% position:50% align:center
+prüfe zuerst die Warteschlange in der Sonos-App.
+
+00:21:53.588 --> 00:21:57.622 line:12.5% position:50% align:center
+Ein weiterer Tastendruck könnte die Titel doppelt hinzufügen.
+
+00:21:59.867 --> 00:22:03.004 line:12.5% position:50% align:center
+Wenn dein Player die Musik abspielt und dein Verstärker
+
+00:22:03.029 --> 00:22:07.277 line:12.5% position:50% align:center
+die Lautstärke regelt, kannst du beide mit einem Tap Dial bedienen.
+
+00:22:07.904 --> 00:22:12.564 line:12.5% position:50% align:center
+Richte zuerst beide Einzelprofile ein und speichere jedes Profil.
+
+00:22:13.204 --> 00:22:16.967 line:12.5% position:50% align:center
+Für BluOS und Sonos kannst du jeweils die RME Bridge
+
+00:22:16.992 --> 00:22:19.589 line:12.5% position:50% align:center
+oder Infrarot für die Lautstärke wählen.
+
+00:22:20.229 --> 00:22:22.517 line:12.5% position:50% align:center
+Die WiiM-Wiedergabe kannst du mit einer
+
+00:22:22.542 --> 00:22:25.427 line:12.5% position:50% align:center
+Infrarot-Lautstärkeregelung kombinieren.
+
+00:22:26.067 --> 00:22:28.652 line:12.5% position:50% align:center
+So stehen fünf Kombinationen zur Wahl.
+
+00:22:29.279 --> 00:22:31.464 line:12.5% position:50% align:center
+Eine davon kannst du speichern.
+
+00:22:33.742 --> 00:22:36.852 line:12.5% position:50% align:center
+Wähle „Getrennte Wiedergabe und Lautstärke“.
+
+00:22:37.479 --> 00:22:40.002 line:12.5% position:50% align:center
+Im Beispiel spielt Sonos die Musik.
+
+00:22:40.629 --> 00:22:43.114 line:12.5% position:50% align:center
+Der Ring steuert die RME Bridge.
+
+00:22:43.754 --> 00:22:46.429 line:12.5% position:50% align:center
+Für jeden kurzen und langen Tastendruck wählst
+
+00:22:46.454 --> 00:22:49.052 line:12.5% position:50% align:center
+du eine der beiden gespeicherten Belegungen.
+
+00:22:49.692 --> 00:22:52.777 line:12.5% position:50% align:center
+Taste eins startet oder pausiert Sonos.
+
+00:22:53.404 --> 00:22:55.739 line:12.5% position:50% align:center
+Taste vier schaltet den Wandler stumm.
+
+00:22:56.367 --> 00:22:58.579 line:12.5% position:50% align:center
+Zum Ändern der eigentlichen Funktion
+
+00:22:58.604 --> 00:23:01.277 line:12.5% position:50% align:center
+öffnest du das zugehörige Einzelprofil.
+
+00:23:01.917 --> 00:23:04.614 line:12.5% position:50% align:center
+Die Kombination übernimmt diese Änderung.
+
+00:23:05.254 --> 00:23:07.214 line:12.5% position:50% align:center
+Speichere deine Auswahl.
+
+00:23:07.842 --> 00:23:10.592 line:12.5% position:50% align:center
+Ist das Lautstärkegerät nicht erreichbar,
+
+00:23:10.617 --> 00:23:12.577 line:12.5% position:50% align:center
+bleibt der Ring ohne Wirkung.
+
+00:23:14.825 --> 00:23:17.600 line:12.5% position:50% align:center
+Für BluOS kannst du zwischen minus achtzig
+
+00:23:17.625 --> 00:23:20.498 line:12.5% position:50% align:center
+und minus null Komma fünf Dezibel wählen.
+
+00:23:21.138 --> 00:23:23.350 line:12.5% position:50% align:center
+Bei WiiM und Sonos liegt die Grenze
+
+00:23:23.375 --> 00:23:25.572 line:12.5% position:50% align:center
+zwischen einem und hundert Prozent.
+
+00:23:26.200 --> 00:23:30.022 line:12.5% position:50% align:center
+Zum Abschalten der Grenze lässt du das Feld leer und speicherst.
+
+00:23:30.650 --> 00:23:34.485 line:12.5% position:50% align:center
+Eine Obergrenze beschränkt das Lauterdrehen am Tap Dial.
+
+00:23:35.125 --> 00:23:38.522 line:12.5% position:50% align:center
+Sie senkt einen schon höheren Pegel nicht von selbst.
+
+00:23:39.150 --> 00:23:41.700 line:12.5% position:50% align:center
+Andere Apps und die Lautstärkeregelung
+
+00:23:41.725 --> 00:23:44.885 line:12.5% position:50% align:center
+direkt am Gerät arbeiten unabhängig davon.
+
+00:23:47.158 --> 00:23:49.943 line:12.5% position:50% align:center
+Wenn du öfter zwischen Profilen wechselst,
+
+00:23:50.033 --> 00:23:52.593 line:12.5% position:50% align:center
+öffne „Profile am Tap Dial wechseln“.
+
+00:23:53.221 --> 00:23:55.581 line:12.5% position:50% align:center
+Die Schnellwahl ist anfangs aus.
+
+00:23:56.221 --> 00:23:58.143 line:12.5% position:50% align:center
+Lege eine Taste fest.
+
+00:23:58.783 --> 00:24:01.231 line:12.5% position:50% align:center
+Im Beispiel ist es Taste zwei.
+
+00:24:01.871 --> 00:24:05.256 line:12.5% position:50% align:center
+Taste vier bleibt für den Webzugang reserviert.
+
+00:24:05.883 --> 00:24:10.731 line:12.5% position:50% align:center
+Wähle zwei oder drei verschiedene, bereits eingerichtete Profile.
+
+00:24:11.371 --> 00:24:16.068 line:12.5% position:50% align:center
+Hier stehen Roon, BluOS und die gespeicherte Kombination zur Wahl.
+
+00:24:16.696 --> 00:24:20.481 line:12.5% position:50% align:center
+Merke dir die Reihenfolge und speichere die Einstellungen.
+
+00:24:22.742 --> 00:24:26.577 line:12.5% position:50% align:center
+Halte deine Schnellwahltaste drei Sekunden und lass sie los.
+
+00:24:27.204 --> 00:24:31.514 line:12.5% position:50% align:center
+Kurze und normale lange Tastendrücke behalten ihre Funktion.
+
+00:24:32.154 --> 00:24:37.014 line:12.5% position:50% align:center
+Drehe am Ring. Achte auf die blaue LED am ESP.
+
+00:24:37.642 --> 00:24:40.367 line:12.5% position:50% align:center
+Ein Blinkzeichen bedeutet Profil eins,
+
+00:24:40.392 --> 00:24:44.227 line:12.5% position:50% align:center
+zwei stehen für Profil zwei und drei für Profil drei.
+
+00:24:44.854 --> 00:24:46.952 line:12.5% position:50% align:center
+Drücke dieselbe Taste kurz.
+
+00:24:47.579 --> 00:24:49.552 line:12.5% position:50% align:center
+Grün bestätigt den Wechsel.
+
+00:24:50.179 --> 00:24:51.952 line:12.5% position:50% align:center
+Rot meldet einen Fehler.
+
+00:24:52.592 --> 00:24:56.614 line:12.5% position:50% align:center
+Die bestätigte Auswahl bleibt auch nach einem Neustart erhalten.
+
+00:24:57.242 --> 00:25:01.789 line:12.5% position:50% align:center
+Zum Abbrechen drücke eine andere Taste oder warte zehn Sekunden.
+
+00:25:04.075 --> 00:25:07.675 line:12.5% position:50% align:center
+Für die Webkonfiguration hältst du standardmäßig Taste vier
+
+00:25:07.700 --> 00:25:11.398 line:12.5% position:50% align:center
+am Tap Dial mindestens acht Sekunden und lässt sie los.
+
+00:25:12.025 --> 00:25:16.198 line:12.5% position:50% align:center
+Alternativ halte BOOT am laufenden ESP drei Sekunden.
+
+00:25:16.825 --> 00:25:19.022 line:12.5% position:50% align:center
+Lass RESET dabei in Ruhe.
+
+00:25:19.650 --> 00:25:23.498 line:12.5% position:50% align:center
+Sobald die LED am ESP bernsteinfarben blinkt,
+
+00:25:23.600 --> 00:25:25.848 line:12.5% position:50% align:center
+öffne seine Adresse im Heimnetz.
+
+00:25:26.488 --> 00:25:30.060 line:12.5% position:50% align:center
+Mit demselben langen Tastendruck schließt du die Seite wieder.
+
+00:25:30.700 --> 00:25:34.710 line:12.5% position:50% align:center
+Nach zehn Minuten ohne Bedienung schließt sie automatisch.
+
+00:25:36.950 --> 00:25:40.610 line:12.5% position:50% align:center
+Speichere deine Belegung und pausiere die Wiedergabe.
+
+00:25:41.238 --> 00:25:45.110 line:12.5% position:50% align:center
+Unter „Tap Dial prüfen“ klickst du auf „Eingabetest starten“.
+
+00:25:45.738 --> 00:25:49.498 line:12.5% position:50% align:center
+Warte, bis „Test aktiv“ und die Restzeit erscheinen.
+
+00:25:50.138 --> 00:25:53.660 line:12.5% position:50% align:center
+Drehe erst jetzt am Ring oder drücke eine Taste.
+
+00:25:54.288 --> 00:25:58.122 line:12.5% position:50% align:center
+Die Seite zeigt die erkannten Schritte und das vorgesehene Ziel.
+
+00:25:58.762 --> 00:26:02.572 line:12.5% position:50% align:center
+Mit „Test beenden“ kehrst du zur normalen Bedienung zurück.
+
+00:26:03.212 --> 00:26:05.650 line:12.5% position:50% align:center
+Der Test endet auch nach zwei Minuten
+
+00:26:05.675 --> 00:26:08.285 line:12.5% position:50% align:center
+oder wenn die Webkonfiguration schließt.
+
+00:26:08.925 --> 00:26:11.948 line:12.5% position:50% align:center
+Die Eingaben werden anschließend verworfen.
+
+00:26:14.200 --> 00:26:17.800 line:12.5% position:50% align:center
+Wenn eine Taste oder der Ring manchmal nicht reagiert,
+
+00:26:17.825 --> 00:26:21.960 line:12.5% position:50% align:center
+öffne die Gerätewebseite und wähle „Diagnose herunterladen“.
+
+00:26:22.600 --> 00:26:25.188 line:12.5% position:50% align:center
+Mach das vor dem Neustart, denn die letzten
+
+00:26:25.212 --> 00:26:28.648 line:12.5% position:50% align:center
+achtundvierzig Eingaben liegen nur im Arbeitsspeicher.
+
+00:26:29.288 --> 00:26:31.272 line:12.5% position:50% align:center
+Die Datei hilft zu erkennen,
+
+00:26:31.300 --> 00:26:35.072 line:12.5% position:50% align:center
+welche Eingabe ankam und ob das Ziel geantwortet hat.
+
+00:26:35.700 --> 00:26:39.272 line:12.5% position:50% align:center
+Bei Infrarot lässt sich nur das Senden bestätigen.
+
+00:26:39.900 --> 00:26:42.860 line:12.5% position:50% align:center
+Verwechsle die Diagnose nicht mit der Sicherung.
+
+00:26:43.488 --> 00:26:46.700 line:12.5% position:50% align:center
+Die Sicherungsdatei enthält private Zugangsdaten
+
+00:26:46.725 --> 00:26:49.622 line:12.5% position:50% align:center
+und gehört nie in einen öffentlichen Fehlerbericht.
+
+00:26:51.908 --> 00:26:55.483 line:12.5% position:50% align:center
+Öffnet sich die Gerätewebseite nicht, prüfe zuerst das
+
+00:26:55.508 --> 00:26:59.493 line:12.5% position:50% align:center
+bernsteinfarbene Blinken und die aktuelle Adresse im Router.
+
+00:27:00.133 --> 00:27:04.031 line:12.5% position:50% align:center
+Fehlt ein Player, überprüfe das gemeinsame Heimnetz.
+
+00:27:04.671 --> 00:27:07.433 line:12.5% position:50% align:center
+Bei einem wiedergefundenen Sonos-Gerät kannst
+
+00:27:07.458 --> 00:27:10.343 line:12.5% position:50% align:center
+du die neue Adresse übernehmen und speichern.
+
+00:27:10.971 --> 00:27:15.143 line:12.5% position:50% align:center
+Meldet der USB-Assistent eine unterbrochene Wiederherstellung,
+
+00:27:15.196 --> 00:27:17.668 line:12.5% position:50% align:center
+folge den Hinweisen im Assistenten.
+
+00:27:18.308 --> 00:27:20.871 line:12.5% position:50% align:center
+Verwende für eine angebotene Reparatur
+
+00:27:20.896 --> 00:27:23.556 line:12.5% position:50% align:center
+nur eine Sicherung genau dieses Geräts.
+
+00:27:24.183 --> 00:27:27.556 line:12.5% position:50% align:center
+Ein vorschnelles Löschen macht die Fehlersuche schwieriger.
+
+00:27:29.825 --> 00:27:31.600 line:12.5% position:50% align:center
+Wenn deine Belegung stimmt,
+
+00:27:31.625 --> 00:27:34.760 line:12.5% position:50% align:center
+exportiere noch einmal eine aktuelle Sicherung.
+
+00:27:35.400 --> 00:27:37.538 line:12.5% position:50% align:center
+Schließe dann die Webkonfiguration
+
+00:27:37.562 --> 00:27:40.485 line:12.5% position:50% align:center
+und trenne die USB-Verbindung zum Computer.
+
+00:27:41.125 --> 00:27:44.888 line:12.5% position:50% align:center
+Für den täglichen Betrieb genügt dem ESP ein kleines,
+
+00:27:44.912 --> 00:27:47.435 line:12.5% position:50% align:center
+stabiles Fünf-Volt-USB-Netzteil.
+
+00:27:48.075 --> 00:27:51.010 line:12.5% position:50% align:center
+Der Tap Dial läuft mit seiner Knopfzelle.
+
+00:27:51.650 --> 00:27:55.548 line:12.5% position:50% align:center
+Für die Roon-Steuerung muss dein Roon Server weiterhin laufen.
+
+00:27:56.188 --> 00:27:58.825 line:12.5% position:50% align:center
+Dein Einrichtungscomputer kann aus sein,
+
+00:27:58.850 --> 00:28:03.060 line:12.5% position:50% align:center
+sofern er keine andere Aufgabe in deinem Audiosystem übernimmt.
+
+00:28:05.325 --> 00:28:08.325 line:12.5% position:50% align:center
+Jetzt kennst du den Weg von der USB-Installation
+
+00:28:08.350 --> 00:28:10.922 line:12.5% position:50% align:center
+bis zur ersten eigenen Tastenbelegung.
+
+00:28:11.562 --> 00:28:13.100 line:12.5% position:50% align:center
+Über die Kapitel unter dem
+
+00:28:13.125 --> 00:28:15.710 line:12.5% position:50% align:center
+Video kannst du jeden Schritt wiederholen.
+
+00:28:16.338 --> 00:28:19.288 line:12.5% position:50% align:center
+Die vollständige Anleitung und den aktuellen
+
+00:28:19.312 --> 00:28:23.072 line:12.5% position:50% align:center
+Freigabestand findest du auf der DialCaptain-Projektseite.
+
+00:28:23.712 --> 00:28:25.772 line:12.5% position:50% align:center
+Viel Freude mit deiner Musik!
